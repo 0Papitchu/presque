@@ -1,0 +1,410 @@
+[
+  {
+    "id": "25",
+    "slug": "auteur",
+    "name": "Auteur",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Médias & édition",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Le moteur des contenus dont on peut prouver qu’ils sont humains.",
+    "pitch": "Auteur est le moteur et l’API qui alimentent médias et marques en contenus créés par des humains : reportages, billets, portraits, newsletters, fiches produit. Chaque texte est commandé à un auteur identifié, relu, signé, puis tracé avec sa provenance C2PA et son historique de création. Les rédactions publient un contenu qu’elles peuvent défendre, les marques affichent un label vérifiable et les lecteurs savent qui a écrit.",
+    "whyNow": [
+      "Le public et les annonceurs se méfient des textes générés en masse, et les plateformes imposent de plus en plus de signaler les contenus synthétiques.",
+      "Le règlement européen sur l’IA et le standard C2PA donnent enfin un cadre technique et juridique pour prouver l’origine d’un contenu.",
+      "Les rédactions ont réduit leurs effectifs et sous-traitent : il leur manque un guichet fiable pour commander, relire et vérifier des textes humains."
+    ],
+    "whyNotYet": "Les banques d’articles et les places de marché de rédaction vendent des textes sans tracer leur production, et les labels « humain » restent déclaratifs. Un moteur qui relie auteurs, commande, relecture et preuve cryptographique n’existait pas, faute de standard de provenance largement adopté et de modèles capables de contrôler un processus complet.",
+    "customer": {
+      "who": "Rédactions, studios de marque, agences et directions de la communication qui publient régulièrement et doivent montrer que leurs contenus sont humains.",
+      "trigger": "Avant une campagne, un appel d’offres ou une crise de confiance, quand un client, un annonceur ou un régulateur demande des preuves."
+    },
+    "model": {
+      "lines": [
+        "API — 130 $/mois, 20 contenus tracés et signature de provenance",
+        "Rédaction — 0,25 $ par mot, auteur identifié, relecture et journal de création",
+        "Label — 490 $/mois, page de certification et vérification publique des contenus"
+      ],
+      "motion": "Vente directe aux rédactions et aux directions de communication, puis partenariats avec les agences, les annonceurs et les éditeurs de CMS."
+    },
+    "math": {
+      "units": 8000,
+      "unitsLabel": "entreprises abonnées",
+      "rate": 130,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 600 000 entreprises médias et marques concernées en Europe et en Amérique du Nord."
+    },
+    "months": 30,
+    "score": 84,
+    "moat": "Le registre des auteurs, des commandes et des preuves de provenance, et l’historique des contenus certifiés que les clients ne peuvent pas recréer ailleurs.",
+    "competition": "Banques d’articles, plateformes de rédaction freelance, agences de contenu et grands cabinets de relations publiques : aucun ne fournit de preuve de création humaine vérifiable.",
+    "mvp": [
+      "Commande d’un texte et signature par un auteur identifié, avec journal de révision.",
+      "Empreinte C2PA apposée à chaque contenu et vérifiable par un lien public.",
+      "Intégration aux principaux CMS et export vers les réseaux sociaux."
+    ],
+    "risks": [
+      "Le label peut être contourné si un concurrent propose la même certification moins cher, et la vérification d’un humain reste déclarative à la source.",
+      "Les rédactions ont des budgets serrés : l’argument de preuve doit devenir une exigence commerciale, pas une option."
+    ],
+    "twist": "Commencer par les marques, pas par les médias : une direction marketing qui craint un bad buzz paie plus vite qu’une rédaction en crise de modèle."
+  },
+  {
+    "id": "26",
+    "slug": "meridien",
+    "name": "Méridien",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Santé",
+    "market": "B2B2C",
+    "year": 2028,
+    "tagline": "Le second avis médical qui ne vous laisse pas seul face à un diagnostic.",
+    "pitch": "Méridien rassemble votre dossier médical — comptes rendus, imagerie, analyses, traitements —, le structure, le compare aux recommandations en vigueur et aux cas similaires, puis vous met en relation avec un spécialiste indépendant pour un second avis. Vous recevez un rapport clair, les questions à poser et, si nécessaire, une téléconsultation avec un médecin qui connaît déjà votre dossier. En cas de décision lourde, vous n’êtes plus seul.",
+    "whyNow": [
+      "Les délais pour obtenir un avis spécialisé s’allongent et les déserts médicaux poussent les patients à chercher une réponse ailleurs.",
+      "Les dossiers médicaux sont dématérialisés et les API de santé permettent de récupérer comptes rendus et imagerie avec le consentement du patient.",
+      "Les modèles savent résumer un dossier complexe, repérer les examens manquants et confronter un diagnostic à la littérature médicale."
+    ],
+    "whyNotYet": "Les services de second avis existants sont hospitaliers, lents et réservés à quelques spécialités, et les plateformes de téléconsultation vendent un rendez-vous, pas une analyse contradictoire. Il manquait l’orchestration du dossier et un réseau de spécialistes indépendants rémunérés à l’acte.",
+    "customer": {
+      "who": "Patients confrontés à un diagnostic grave, une chirurgie, un traitement lourd ou une maladie rare, et leurs proches qui cherchent une réponse.",
+      "trigger": "Quand un médecin propose une opération, prescrit un traitement lourd ou annonce un diagnostic qui fait peur."
+    },
+    "model": {
+      "lines": [
+        "Dossier — 290 $ par second avis, dossier structuré et rapport comparatif",
+        "Suivi — 39 $/mois, relances, questions au spécialiste et mise à jour du dossier",
+        "Employeurs et mutuelles — 12 $ par salarié et par an pour l’accès au service"
+      ],
+      "motion": "Partenariats avec les mutuelles, les employeurs, les associations de patients et les médecins traitants."
+    },
+    "math": {
+      "units": 3800,
+      "unitsLabel": "dossiers par mois",
+      "rate": 290,
+      "rateLabel": "$ par dossier",
+      "share": "≈ 0,05 % des 90 millions de consultations spécialisées annuelles en France, avec une ambition européenne."
+    },
+    "months": 30,
+    "score": 85,
+    "moat": "La base des cas comparés et des rapports produits, le réseau de spécialistes indépendants et les accords avec les payeurs, difficiles à reconstituer.",
+    "competition": "Services hospitaliers de second avis, plateformes de téléconsultation, cabinets de conseil médical et associations de patients : aucun n’orchestre le dossier et l’avis indépendant de bout en bout.",
+    "mvp": [
+      "Import et structuration du dossier depuis les comptes rendus et l’imagerie.",
+      "Rapport de second avis avec questions à poser et examens manquants.",
+      "Téléconsultation avec un spécialiste partenaire et compte rendu partagé."
+    ],
+    "risks": [
+      "La responsabilité médicale impose que le rapport reste un outil d’aide : le spécialiste signe l’avis, la plateforme organise.",
+      "Le recrutement de spécialistes disponibles et le remboursement par les mutuelles sont lents à obtenir."
+    ],
+    "twist": "Commencer par l’orthopédie et la cancérologie, où une décision chirurgicale ou thérapeutique pèse lourd et où les patients cherchent activement un deuxième avis."
+  },
+  {
+    "id": "27",
+    "slug": "apres",
+    "name": "Après",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Succession & famille",
+    "market": "B2C",
+    "year": 2028,
+    "tagline": "La succession, sans les dossiers qui traînent pendant des années.",
+    "pitch": "Après prend en charge une succession de bout en bout : il inventorie les biens, comptes, contrats et dettes, répartit la masse entre les héritiers, prépare les démarches auprès des banques, des assurances et des administrations, et coordonne le notaire avec l’étude partenaire. Chaque héritier voit qui doit fournir quoi, les délais et les sommes en jeu ; vous savez où en est le dossier sans passer des heures au téléphone.",
+    "whyNow": [
+      "Le nombre de successions augmente avec le vieillissement de la population, et les familles sont plus dispersées géographiquement.",
+      "Les banques, assureurs et administrations se sont ouverts aux échanges numériques, et les documents se dématérialisent.",
+      "Les modèles savent lire un acte notarié, un contrat d’assurance vie et un relevé bancaire, puis reconstituer la masse successorale."
+    ],
+    "whyNotYet": "Les notaires et les généalogistes travaillent sur des dossiers papier, et les plateformes juridiques vendent des modèles ou des informations. Aucun service ne prend en charge l’inventaire, le partage et la coordination avec le notaire pour 39 $/mois.",
+    "customer": {
+      "who": "Héritiers de 30 à 65 ans, souvent deux à quatre dans la fratrie, qui doivent régler une succession en France ou en Europe.",
+      "trigger": "Au décès d’un proche, quand la première lettre de la banque ou du notaire arrive."
+    },
+    "model": {
+      "lines": [
+        "Famille — 39 $/mois par succession active, inventaire et partage",
+        "Démarches — 19 $ par courrier ou dossier envoyé à un organisme",
+        "Notaire — coordination partagée avec les études partenaires, sans frais supplémentaire"
+      ],
+      "motion": "Partenariats avec les notaires, les pompes funèbres, les assureurs et les réseaux de généalogistes."
+    },
+    "math": {
+      "units": 27000,
+      "unitsLabel": "successions actives",
+      "rate": 39,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 2,7 millions de successions ouvertes chaque année en France et en Europe, sur une durée moyenne de douze mois."
+    },
+    "months": 30,
+    "score": 87,
+    "moat": "Le mode opératoire des successions, les modèles de courriers et la base de ce que chaque organisme exige, plus la confiance des familles.",
+    "competition": "Notaires, plateformes de droit en ligne, généalogistes, banques et assureurs : chacun traite sa part, aucun n’orchestre l’ensemble pour la famille.",
+    "mvp": [
+      "Inventaire guidé des biens, comptes, contrats et dettes, héritier par héritier.",
+      "Courriers et demandes de pièces envoyés aux banques, assureurs et administrations.",
+      "Tableau de partage avec quote-parts, délais et documents à signer."
+    ],
+    "risks": [
+      "Le périmètre du notaire est encadré par la loi : le service doit s’articuler avec l’étude, pas s’y substituer.",
+      "Chaque succession combine des cas particuliers (donation, remariage, entreprise) qui demandent une expertise humaine."
+    ],
+    "twist": "Commencer par les successions bloquées depuis plus d’un an : la douleur est déjà là, la famille cherche un responsable et accepte de payer pour débloquer."
+  },
+  {
+    "id": "28",
+    "slug": "rang",
+    "name": "Rang",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Intelligence artificielle",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Le banc d’essai indépendant qui dit si un agent IA tient ses promesses.",
+    "pitch": "Rang teste les agents IA en conditions réelles pour les PME : un jeu de tâches issues de votre activité (devis, relances, comptabilité, service client), des scénarios d’erreur et de panne, puis un classement argumenté, publié et mis à jour. L’abonnement comprend la supervision en production, l’alerte en cas de dérive et une garantie de performance : si l’agent n’atteint pas le seuil promis, Rang le remplace.",
+    "whyNow": [
+      "Les PME achètent des agents IA sans moyen de comparer ce que valent les offres, et les démonstrations commerciales masquent les taux d’erreur.",
+      "Les modèles changent de version tous les mois : un agent performant en janvier peut régresser en mars sans prévenir.",
+      "Les tests automatisés et les jeux d’évaluation sont devenus assez mûrs, et les appels d’offres exigent de plus en plus de preuves."
+    ],
+    "whyNotYet": "Les analystes publient des comparatifs génériques, les intégrateurs vendent une solution unique et les éditeurs notent leurs propres produits. Un banc d’essai continu, indépendant, branché sur les tâches réelles de chaque PME, n’existe pas.",
+    "customer": {
+      "who": "PME de 10 à 500 salariés qui déploient des agents IA dans les ventes, le support, la finance ou les opérations ; et les intégrateurs qui veulent prouver leurs résultats.",
+      "trigger": "Avant de signer un abonnement à un agent, ou après une dérive constatée en production."
+    },
+    "model": {
+      "lines": [
+        "Essai — 160 $/mois, 50 scénarios par mois et classement personnalisé",
+        "Supervision — 490 $/mois, tests en continu, alertes et rapport trimestriel",
+        "Garantie — 2 000 $ par agent certifié et pris en charge en cas de sous-performance"
+      ],
+      "motion": "Partenariats avec les intégrateurs, les experts-comptables et les fédérations professionnelles, et publication d’un classement public par secteur."
+    },
+    "math": {
+      "units": 6500,
+      "unitsLabel": "PME abonnées",
+      "rate": 160,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,3 % des 2 millions de PME européennes qui auront déployé un agent IA d’ici 2028."
+    },
+    "months": 30,
+    "score": 82,
+    "moat": "La bibliothèque de tâches, de scénarios d’échec et de résultats par agent, actualisée en continu, qui devient la référence contre laquelle les éditeurs se comparent.",
+    "competition": "Cabinets d’analystes, intégrateurs, éditeurs d’agents qui s’auto-évaluent et outils de tests techniques : aucun ne combine test indépendant, supervision et garantie au tarif d’une PME.",
+    "mvp": [
+      "Import des tâches réelles et génération de 50 scénarios de test.",
+      "Rapport comparatif de trois agents avec taux de réussite et coûts.",
+      "Tableau de bord de supervision en production avec alertes de dérive."
+    ],
+    "risks": [
+      "Les éditeurs peuvent refuser d’être testés ou contester la méthode : la neutralité doit être démontrée par des protocoles publics.",
+      "La garantie de performance expose Rang à des coûts de remplacement si les tests sont trop optimistes."
+    ],
+    "twist": "Vendre d’abord aux intégrateurs, qui ont besoin de preuves pour convaincre leurs clients : ils apportent des centaines de PME d’un coup."
+  },
+  {
+    "id": "29",
+    "slug": "itineraire",
+    "name": "Itinéraire",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Voyage",
+    "market": "B2C",
+    "year": 2028,
+    "tagline": "Le voyage sans voiture, planifié, réservé, suivi.",
+    "pitch": "Itinéraire planifie des voyages en Europe sans voiture : trains, vélos, ferries, bus et correspondances locales. L’agent construit un itinéraire réaliste selon vos dates, votre budget et votre rythme, vérifie les horaires et les réservations, achète les billets, réserve les vélos et les logements, puis vous suit pendant le voyage et re-planifie en cas de grève ou de retard.",
+    "whyNow": [
+      "Le rail européen se rouvre à la concurrence et de nouvelles lignes de nuit relient les capitales, mais l’information reste éclatée entre opérateurs.",
+      "Les API de réservation ferroviaire et les données d’horaires (GTFS, Navitia) permettent de composer un voyage multimodal en temps réel.",
+      "Le train et le vélo gagnent une clientèle qui renonce à l’avion, mais aucun service ne réserve l’ensemble du trajet."
+    ],
+    "whyNotYet": "Les planificateurs de voyage produisent des listes de lieux, et les comparateurs de trains vendent un billet à la fois. Personne n’assemblait train, vélo, ferry et bus avec réservation et assistance pendant le voyage.",
+    "customer": {
+      "who": "Voyageurs européens de 25 à 55 ans qui refusent l’avion sur les trajets courts et moyens, familles et couples, cyclistes et télétravailleurs itinérants.",
+      "trigger": "Quand un projet de voyage se précise à moins de trois mois, ou quand une grève ou un retard casse le trajet."
+    },
+    "model": {
+      "lines": [
+        "Membre — 12 $/mois, itinéraires illimités et réservation assistée",
+        "Voyage — 49 $ par voyage, plan complet et billets réservés",
+        "Partenaires — 8 % de commission sur les trains, ferries, vélos et hébergements"
+      ],
+      "motion": "Contenu SEO sur les itinéraires sans voiture, partenariats avec les offices de tourisme, les loueurs de vélos et les compagnies ferroviaires."
+    },
+    "math": {
+      "units": 85000,
+      "unitsLabel": "voyageurs abonnés",
+      "rate": 12,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,3 % des 28 millions de voyageurs européens qui réservent un trajet longue distance sans voiture chaque année."
+    },
+    "months": 30,
+    "score": 77,
+    "moat": "La base des itinéraires testés, des correspondances fiables et des réservations réussies, et le journal des incidents qui améliorent les plans suivants.",
+    "competition": "Plateformes de réservation ferroviaire, planificateurs de voyage génériques, applications de randonnée et de vélo, agences spécialisées : aucun ne couvre le multimodal avec réservation et suivi en direct.",
+    "mvp": [
+      "Planificateur train, vélo, ferry et bus sur trois pays, avec budget et durée.",
+      "Réservation des billets et des vélos avec synchronisation des horaires.",
+      "Assistant en voyage : alertes de grève, retards et itinéraire de repli."
+    ],
+    "risks": [
+      "Les données de réservation ferroviaire restent fermées chez certains opérateurs, ce qui limite la promesse de réservation unique.",
+      "Les grèves et annulations imposent une assistance humaine que le prix de 12 $/mois couvre difficilement."
+    ],
+    "twist": "Commencer par les cyclistes : ils cherchent déjà des itinéraires et des trains équipés, et aucun service ne leur réserve le vélo avec le billet."
+  },
+  {
+    "id": "30",
+    "slug": "piece",
+    "name": "Pièce",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Industrie",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "La pièce qu’il vous faut, fabriquée par l’atelier le plus proche.",
+    "pitch": "Pièce transforme une photo ou un plan en devis de fabrication : l’agent identifie la pièce, choisit le matériau et le procédé, puis interroge les ateliers locaux qualifiés — usinage, impression 3D, tôlerie, découpe — et vous renvoie un devis clair, un délai et un atelier. Vous suivez la commande, le contrôle qualité et la livraison ; l’atelier reçoit un cahier des charges propre.",
+    "whyNow": [
+      "Les industriels subissent des délais d’approvisionnement irréguliers et veulent des fournisseurs locaux, plus proches et plus rapides.",
+      "Les plans techniques et les photos passent désormais par des modèles capables d’en extraire les dimensions et les tolérances.",
+      "Les ateliers artisanaux et les petites usines disposent de capacités sous-utilisées, mal visibles des acheteurs."
+    ],
+    "whyNotYet": "Les plateformes de fabrication sur mesure s’adressent aux grands comptes et imposent des plans CAO standardisés, tandis que les usines locales reçoivent des demandes par téléphone et par courriel. Aucun service ne fait la passerelle entre une photo, un devis et un atelier qualifié.",
+    "customer": {
+      "who": "Services maintenance, bureaux d’études, artisans, laboratoires et PME industrielles qui ont besoin de pièces unitaires ou de petites séries.",
+      "trigger": "Quand une pièce est cassée, introuvable ou que le fournisseur historique annonce huit semaines de délai."
+    },
+    "model": {
+      "lines": [
+        "Accès — 800 $/mois, jusqu’à 10 demandes de devis et suivi de commande",
+        "Projet — 4 % du montant de la commande pour le cahier des charges et le contrôle",
+        "Ateliers — 39 $/mois pour rejoindre le réseau et recevoir des demandes qualifiées"
+      ],
+      "motion": "Vente directe aux services de maintenance et aux bureaux d’études, partenariats avec les chambres des métiers, les fédérations industrielles et les distributeurs."
+    },
+    "math": {
+      "units": 1300,
+      "unitsLabel": "clients abonnés",
+      "rate": 800,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,4 % des 300 000 PME industrielles européennes qui commandent des pièces sur mesure chaque année."
+    },
+    "months": 30,
+    "score": 81,
+    "moat": "Le catalogue des ateliers qualifiés par capacité, matériau et délai, et l’historique des devis et des contrôles qualité.",
+    "competition": "Plateformes de fabrication en ligne, brokerages industriels, usines et ateliers locaux, distributeurs de pièces standard : aucun ne convertit une photo en devis et en atelier proche.",
+    "mvp": [
+      "Analyse d’une photo ou d’un plan et devis indicatif en 15 minutes.",
+      "Appel d’offres à trois ateliers locaux avec cahier des charges.",
+      "Suivi de commande, contrôle qualité et facturation unique."
+    ],
+    "risks": [
+      "Une erreur de cotation ou de matériau peut rendre une pièce inutilisable : la validation de l’atelier reste obligatoire.",
+      "Les ateliers peu connectés risquent de rester hors du réseau, limitant la couverture géographique."
+    ],
+    "twist": "Commencer par les pièces de maintenance d’usine : elles sont urgentes, non standard, et le client paie pour arrêter la ligne le moins longtemps possible."
+  },
+  {
+    "id": "31",
+    "slug": "digue",
+    "name": "Digue",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Climat & collectivités",
+    "market": "B2G",
+    "year": 2028,
+    "tagline": "Le jumeau numérique qui prépare votre ville à l’été 2050.",
+    "pitch": "Digue construit le jumeau numérique d’une ville moyenne : bâtiments, sols, arbres, réseaux, canaux et zones inondables. Le service simule la canicule, les îlots de chaleur, les pluies extrêmes et les crues, compare quatre ou cinq scénarios d’adaptation, chiffre les coûts et les bénéfices, puis produit un plan d’investissement présentable en conseil municipal et aux appels à projets. Vous ne partez plus d’une page blanche.",
+    "whyNow": [
+      "Les canicules et inondations se multiplient, et les villes moyennes n’ont ni géomaticien ni bureau d’études à plein temps.",
+      "Les données d’imagerie, de bâti et de réseaux deviennent accessibles, et les modèles savent simuler une ville à partir de ces couches.",
+      "Les fonds pour l’adaptation climatique augmentent, mais demandent des dossiers chiffrés et des scénarios comparés."
+    ],
+    "whyNotYet": "Les grands bureaux d’études vendent des études lourdes à 100 000 $ et plus, réservées aux grandes agglomérations, et les outils SIG restent des logiciels complexes à opérer. Un jumeau numérique à abonnement, taillé pour une ville de 10 000 à 100 000 habitants, n’existait pas.",
+    "customer": {
+      "who": "Maires et services techniques de villes moyennes, intercommunalités, départements et syndicats de bassin.",
+      "trigger": "Après une inondation ou une canicule, ou avant le dépôt d’un dossier de subvention pour l’adaptation."
+    },
+    "model": {
+      "lines": [
+        "Commune — 2 900 $/mois, jumeau numérique et quatre scénarios",
+        "Agglomération — 7 500 $/mois, multi-communes, simulation de réseaux et suivi",
+        "Étude de plan — 25 000 $ par plan d’investissement présenté aux financeurs"
+      ],
+      "motion": "Vente par les fédérations d’élus, les syndicats de l’eau et de l’énergie, les appels à projets régionaux et le bouche-à-oreille entre maires."
+    },
+    "math": {
+      "units": 350,
+      "unitsLabel": "villes abonnées",
+      "rate": 2900,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 35 000 communes françaises et européennes de plus de 10 000 habitants."
+    },
+    "months": 36,
+    "score": 79,
+    "moat": "Les modèles de ville, les scénarios chiffrés et l’historique des plans financés, réutilisables d’une commune à l’autre.",
+    "competition": "Bureaux d’études climat, éditeurs de SIG, cabinets de conseil, agences de l’eau et de l’énergie : aucun ne propose un jumeau numérique à abonnement pour villes moyennes.",
+    "mvp": [
+      "Jumeau numérique d’une ville à partir des données ouvertes de bâti et de voirie.",
+      "Simulation canicule, îlots de chaleur et inondation avec cartes d’exposition.",
+      "Comparateur de scénarios et plan d’investissement exportable."
+    ],
+    "risks": [
+      "Les cycles d’achat publics sont lents, avec des appels d’offres et des validations budgétaires annuelles.",
+      "La qualité des simulations dépend de données locales souvent incomplètes ou hétérogènes."
+    ],
+    "twist": "Commencer par le risque inondation : il est déjà budgété dans les contrats de rivière et les assurances, ce qui ouvre la porte à la canicule ensuite."
+  },
+  {
+    "id": "32",
+    "slug": "place",
+    "name": "Place",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Agents IA",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Le marché où les agents IA sont essayés, garantis et payés.",
+    "pitch": "Place est la place de marché des agents IA métiers certifiés : chaque agent est testé sur un jeu de tâches de son secteur, documenté par un contrat de niveau de service, et proposé à l’essai avant abonnement. Les entreprises comparent, essaient, signent et paient au même endroit ; Place garantit la performance, gère la facturation et le remplacement en cas de défaillance. Les éditeurs accèdent à des clients qualifiés sans construire leur propre canal.",
+    "whyNow": [
+      "Les agents IA se multiplient par milliers, mais les entreprises n’ont aucun moyen fiable de distinguer un agent robuste d’une démonstration.",
+      "L’AI Act impose aux fournisseurs de documenter leurs systèmes, et les entreprises veulent des garanties contractuelles avant de signer.",
+      "La facturation à l’usage et les API de paiement permettent de prélever une commission sur chaque abonnement sans intégration lourde."
+    ],
+    "whyNotYet": "Les annuaires d’agents sont des catalogues sans test ni contrat, et les places de marché de logiciels vendent des licences sans garantie de résultat. Il manquait un tiers de confiance qui teste, contractualise, facture et garantit les agents.",
+    "customer": {
+      "who": "Directions des opérations et acheteurs de PME et d’ETP qui veulent déployer rapidement un agent sur un métier précis ; éditeurs d’agents et intégrateurs qui cherchent des clients.",
+      "trigger": "Quand un métier est identifié (devis, relances, recrutement, support) et qu’il faut choisir un agent sans se tromper."
+    },
+    "model": {
+      "lines": [
+        "Entreprise — accès gratuit, 15 % de commission sur les abonnements",
+        "Éditeur — 590 $/mois pour l’audit de certification et la mise en avant",
+        "Garantie — 3 % du contrat pour l’assurance de performance et le remplacement"
+      ],
+      "motion": "Référencement par métier et par secteur, partenariats avec les intégrateurs, les cabinets de conseil et les fédérations professionnelles."
+    },
+    "math": {
+      "units": 6000000,
+      "unitsLabel": "$ de volume traité par mois",
+      "rate": 0.18,
+      "rateLabel": "de commission",
+      "share": "6 M$ de volume mensuel, soit ≈ 0,5 % des 1,4 Md$ dépensés chaque mois en logiciels et agents par les PME européennes."
+    },
+    "months": 36,
+    "score": 83,
+    "moat": "Le protocole de certification, les résultats de tests par métier et le flux de clients qualifiés, qui rendent la place incontournable pour les deux camps.",
+    "competition": "Annuaires d’agents IA, places de marché de logiciels, intégrateurs, cabinets de conseil et plateformes d’automatisation : aucun ne certifie, ne garantit et ne facture les agents au même endroit.",
+    "mvp": [
+      "Catalogue de 100 agents certifiés sur cinq métiers, avec fiches de tests.",
+      "Essai encadré de 14 jours avec tâches réelles et score de réussite.",
+      "Contrat type, facturation unique et commission prélevée automatiquement."
+    ],
+    "risks": [
+      "Les grands éditeurs peuvent vendre en direct et contourner la place, qui doit rester le canal le plus rentable.",
+      "La certification d’agents qui changent de version chaque mois impose des tests continus et coûteux."
+    ],
+    "twist": "Commencer par les agents de recouvrement et de relance : le retour sur investissement se mesure en jours, ce qui rend l’essai et la garantie faciles à vendre."
+  }
+]

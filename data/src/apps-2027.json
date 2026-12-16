@@ -1,0 +1,410 @@
+[
+  {
+    "id": "01",
+    "slug": "contre-enquete",
+    "name": "Contre-Enquête",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Assurance",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "L’expert d’assurance qui travaille enfin pour vous.",
+    "pitch": "Un accident, un dégât des eaux, un vol : vous filmez les dégâts avec votre téléphone, l’app reconstitue un dossier d’expertise contradictoire (photos datées, chiffrage des pièces et de la main-d’œuvre, clauses du contrat) et le compare à l’offre de l’assureur. Si l’écart est injustifié, elle rédige la contestation et suit la médiation jusqu’à l’indemnisation.",
+    "whyNow": [
+      "Les modèles de vision savent chiffrer des dommages à partir d’une simple vidéo et retrouver les pièces au prix du marché.",
+      "Les assureurs généralisent leurs propres experts algorithmiques : le particulier a désormais besoin d’une contre-expertise de même niveau.",
+      "La médiation de l’assurance et les recours en ligne sont accessibles, mais restent illisibles pour le grand public."
+    ],
+    "whyNotYet": "Jusqu’en 2026, chiffrer automatiquement un sinistre depuis un smartphone exigeait un expert humain derrière chaque dossier. Les modèles multimodaux de 2027 le font pour quelques centimes, avec un humain en renfort sur les cas complexes.",
+    "customer": {
+      "who": "Automobilistes et propriétaires assurés (auto, multirisque habitation) qui contestent une offre d’indemnisation.",
+      "trigger": "Après un sinistre, au moment où l’assureur propose une indemnité jugée trop basse ou refuse une garantie."
+    },
+    "model": {
+      "lines": [
+        "Protection — 14 $/mois, sinistres illimités",
+        "Contre-expertise ponctuelle — 79 $ par dossier",
+        "Option recours — 15 % de l’indemnité supplémentaire obtenue"
+      ],
+      "motion": "Ciblage des recherches « assurance ne veut pas payer » et partenariats avec les garages et les experts d’assuré indépendants."
+    },
+    "math": {
+      "units": 78000,
+      "unitsLabel": "abonnés",
+      "rate": 14,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,3 % des 30 millions de ménages français, ou 1 % du marché européen à horizon 2029."
+    },
+    "months": 24,
+    "score": 84,
+    "moat": "La base des offres initiales, des contre-chiffrages et des issues de médiation, qui affine le moteur d’estimation sinistre par sinistre.",
+    "competition": "Les cabinets d’experts d’assuré et les services type AirHelp interviennent après coup, sans outil grand public ; les comparateurs d’assurance restent sur la vente de contrats.",
+    "mvp": [
+      "Chiffrage guidé par vidéo sur trois sinistres types : dégât des eaux, choc auto, vol.",
+      "Générateur de courrier de contestation relu par un expert partenaire.",
+      "Test sur 200 sinistres réels avec mesure du gain moyen obtenu."
+    ],
+    "risks": [
+      "Les assureurs peuvent durcir leurs conditions de preuve ou contester la valeur du chiffrage.",
+      "L’acquisition coûte cher si l’app ne devient pas un réflexe avant le sinistre."
+    ],
+    "twist": "Entrer par les garages indépendants : chaque réparation devient une occasion d’installer l’app et de contester l’offre de l’assureur."
+  },
+  {
+    "id": "02",
+    "slug": "relais",
+    "name": "Relais",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Santé & aidants",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "Le coordinateur de soins qui veille sur vos parents quand vous êtes loin.",
+    "pitch": "Relais réunit ordonnances, rendez-vous, comptes rendus et aides à domicile dans un dossier partagé entre la famille et les intervenants. Un agent vocal appelle le parent chaque matin, repère les signaux faibles (chute, confusion, oubli de traitement) et alerte l’aidant avec une synthèse claire et les bons interlocuteurs.",
+    "whyNow": [
+      "Les modèles vocaux comprennent les silences, les hésitations et les accents régionaux ; un appel de suivi coûte désormais moins de 10 centimes.",
+      "Le vieillissement s’accélère : la France compte plus de 15 millions de personnes de 65 ans et plus, et les aidants familiaux sont souvent à distance.",
+      "Montres, capteurs de mouvement et piluliers connectés sont assez fiables et bon marché pour tenir dans un seul tableau de bord."
+    ],
+    "whyNotYet": "Les services de coordination visent les professionnels et les appels de téléassistance se limitent à un bouton d’alerte. Personne n’a encore construit le chef d’orchestre côté famille, car relier voix, santé et données personnelles demande un niveau de confiance et de conformité que les outils de 2025 n’avaient pas.",
+    "customer": {
+      "who": "Enfants d’un parent âgé vivant seul, souvent à plus de 100 km, actifs et prêts à payer pour ne plus gérer dans l’urgence.",
+      "trigger": "Après une hospitalisation, une chute ou un premier signe de fragilité, quand la famille cherche à organiser la suite."
+    },
+    "model": {
+      "lines": [
+        "Famille — 13 $/mois pour un parent, appels quotidiens inclus",
+        "Famille+ — 29 $/mois pour deux parents ou plusieurs aidants",
+        "Mutuelles et cliniques — 4 $ par mois et par bénéficiaire"
+      ],
+      "motion": "Partenariats avec les services de gériatrie à la sortie d’hospitalisation et les plateformes d’aide à domicile."
+    },
+    "math": {
+      "units": 85000,
+      "unitsLabel": "abonnés",
+      "rate": 13,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 8 millions d’aidants français, ou 0,4 % des 20 millions d’aidants européens."
+    },
+    "months": 24,
+    "score": 89,
+    "moat": "La mémoire de chaque personne aidée (habitudes, traitements, intervenants) et la confiance des familles, qui rendent le changement d’outil coûteux.",
+    "competition": "Plateformes d’aide à domicile, logiciels pour professionnels, piluliers connectés, téléassistance : chacun couvre un morceau, aucun ne coordonne l’ensemble côté famille.",
+    "mvp": [
+      "Dossier partagé et import des ordonnances par photo.",
+      "Appels vocaux quotidiens avec détection de mots-clés critiques et escalade vers l’aidant.",
+      "Mode « sortie d’hôpital » : checklist et messages aux intervenants."
+    ],
+    "risks": [
+      "Le sujet est sensible : toute erreur d’orientation médicale détruit la confiance.",
+      "Les aidants âgés eux-mêmes peuvent être difficiles à convaincre sans accompagnement humain."
+    ],
+    "twist": "Vendre d’abord aux mutuelles et aux assureurs dépendance : un appel quotidien qui retarde la perte d’autonomie leur économise des milliers d’euros."
+  },
+  {
+    "id": "03",
+    "slug": "temoin",
+    "name": "Témoin",
+    "type": "App",
+    "format": "App mobile & web",
+    "sector": "Immobilier locatif",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "L’état des lieux qui ne laisse plus de place au litige.",
+    "pitch": "Témoin transforme une visite de 20 minutes en état des lieux opposable : l’agent suit un parcours guidé, filme chaque pièce, et l’IA identifie équipements, défauts et compteurs, puis compare l’entrée et la sortie. Le locataire reçoit un PDF clair ; l’agence garde une preuve horodatée et infalsifiable.",
+    "whyNow": [
+      "La vidéo d’un smartphone est assez bonne pour lire une étiquette de chaudière ou repérer une rayure, et les modèles multimodaux produisent un inventaire structuré.",
+      "Les litiges de dépôt de garantie saturent les commissions de conciliation ; les agences cherchent des preuves opposables.",
+      "Le bail mobilité et la location meublée courte durée multiplient les états des lieux par trois."
+    ],
+    "whyNotYet": "Les applications existantes restent des formulaires avec photos. La reconnaissance fiable des équipements et la comparaison automatique entrée/sortie n’ont atteint un niveau de preuve acceptable qu’avec les modèles de 2026-2027.",
+    "customer": {
+      "who": "Agences immobilières, administrateurs de biens et bailleurs professionnels gérant plus de 50 lots.",
+      "trigger": "À chaque entrée ou sortie de locataire, quand un agent junior passe 45 minutes à cocher des cases."
+    },
+    "model": {
+      "lines": [
+        "Essentiel — 99 $/mois jusqu’à 20 états des lieux",
+        "Agence — 280 $/mois, états des lieux illimités et signature électronique",
+        "Grand parc — 0,40 $ par lot et par mois, intégré au logiciel de gestion"
+      ],
+      "motion": "Vente directe aux réseaux d’agences indépendantes et intégrations avec les logiciels de transaction."
+    },
+    "math": {
+      "units": 3800,
+      "unitsLabel": "agences abonnées",
+      "rate": 280,
+      "rateLabel": "$/mois",
+      "share": "≈ 10 % des agences françaises, ou 2,5 % du parc européen des agences et administrateurs de biens."
+    },
+    "months": 30,
+    "score": 82,
+    "moat": "Le référentiel de défauts par type de logement et la signature électronique intégrée, qui deviennent la preuve par défaut en cas de litige.",
+    "competition": "Applications d’état des lieux (formulaires photo), logiciels de gestion locative et experts humains : la brique de reconnaissance automatique et de comparaison manque.",
+    "mvp": [
+      "Parcours mobile guidé pour trois pièces types avec détection d’équipements.",
+      "PDF comparatif entrée/sortie avec surlignage des écarts.",
+      "Pilote avec deux agences volontaires sur 100 états des lieux."
+    ],
+    "risks": [
+      "Une erreur de reconnaissance peut coûter cher en litige : un mode de validation humaine est indispensable.",
+      "Les grands réseaux d’agences imposent des cycles de vente longs."
+    ],
+    "twist": "Offrir l’outil aux locataires via un lien : chaque état des lieux devient une publicité pour l’agence qui l’utilise."
+  },
+  {
+    "id": "04",
+    "slug": "suite",
+    "name": "Suite",
+    "type": "App",
+    "format": "App web",
+    "sector": "Fiscalité foncière",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "Le fiscaliste dédié des bailleurs, des SCI et du meublé.",
+    "pitch": "Suite tient la comptabilité de vos locations meublées, SCI et multipropriétés, anticipe l’impôt et prépare la déclaration. Elle croise loyers, crédits, travaux, diagnostics et changements de régime, propose les arbitrages (LMNP, bail commercial, démembrement) et fait valider chaque décision par un expert-comptable partenaire.",
+    "whyNow": [
+      "Les agents savent lire un bail, un appel de fonds ou une facture de travaux et les rattacher à chaque bien sans qu’on remplisse un tableur.",
+      "La déclaration de revenus fonciers et le passage au régime réel sont devenus illisibles pour un bailleur particulier.",
+      "Les plateformes de location courte durée et les gestionnaires locatifs exposent leurs données par API."
+    ],
+    "whyNotYet": "Les logiciels de comptabilité foncière sont des outils de saisie pour experts-comptables ; les applications grand public savent cocher une case mais ne savent ni arbitrer un régime fiscal ni justifier une décision.",
+    "customer": {
+      "who": "Bailleurs particuliers et petits investisseurs (1 à 8 biens), souvent en LMNP ou en SCI familiale, qui paient déjà 400 à 1 200 $ de comptable.",
+      "trigger": "Au moment d’acheter un deuxième bien, de passer en location meublée ou de recevoir un contrôle fiscal."
+    },
+    "model": {
+      "lines": [
+        "Bailleur — 34 $/mois, 1 à 3 biens",
+        "Patrimoine — 79 $/mois, biens illimités et SCI",
+        "Revue annuelle avec un expert — 249 $ par dossier"
+      ],
+      "motion": "Contenu SEO et YouTube sur la fiscalité immobilière, puis parrainage par les courtiers en crédit et les agences."
+    },
+    "math": {
+      "units": 32000,
+      "unitsLabel": "abonnés",
+      "rate": 34,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 3 millions de bailleurs particuliers français, avant extension à l’Espagne et à l’Italie."
+    },
+    "months": 24,
+    "score": 87,
+    "moat": "Un moteur de règles fiscales françaises construit et mis à jour en continu, couplé aux décisions et aux justificatifs de chaque bien.",
+    "competition": "Logiciels pour experts-comptables, applications de gestion locative, formations payantes : aucun ne prend en charge l’arbitrage fiscal de bout en bout.",
+    "mvp": [
+      "Import automatique des loyers et des crédits, classement par bien.",
+      "Simulateur LMNP / réel / SCI avec explication en français clair.",
+      "Pré-remplissage de la déclaration et revue par un expert-comptable partenaire."
+    ],
+    "risks": [
+      "La fiscalité change chaque année : la maintenance des règles est un coût fixe important.",
+      "Une erreur peut engager la responsabilité du service : assurance et validation humaine sont indispensables."
+    ],
+    "twist": "Commencer par le LMNP : c’est le régime où le gain fiscal est le plus concret et où les bailleurs sont déjà habitués à payer pour être rassurés."
+  },
+  {
+    "id": "05",
+    "slug": "prepa",
+    "name": "Prépa",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Éducation",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "L’examinateur particulier qui vous prépare aux oraux qui font la différence.",
+    "pitch": "Prépa fait passer des oraux blancs illimités aux lycéens, étudiants et candidats aux concours : un examinateur IA conduit l’entretien, relance, coupe la parole, pousse dans les contradictions, puis évalue l’aisance, la structure et la connaissance du programme. Chaque session se termine par une fiche de progrès et un nouvel oral ciblé.",
+    "whyNow": [
+      "Les modèles vocaux temps réel gèrent les relances, l’ironie et les interruptions pour quelques centimes la minute.",
+      "Les concours et les écoles réintroduisent des oraux pour vérifier qu’un candidat pense par lui-même.",
+      "Les familles paient déjà 40 à 80 $ l’heure pour un oral blanc, souvent difficile à organiser."
+    ],
+    "whyNotYet": "Les chatbots à l’écrit n’entraînent pas à l’oral, et les plateformes de cours particuliers n’ont pas automatisé l’examinateur. Il fallait des voix assez naturelles et un suivi pédagogique aligné sur les programmes.",
+    "customer": {
+      "who": "Lycéens préparant le Grand oral, élèves de prépa et candidats aux concours (Sciences Po, écoles de commerce, santé, fonction publique).",
+      "trigger": "À trois mois d’un oral, ou après une note décevante à un oral blanc."
+    },
+    "model": {
+      "lines": [
+        "Découverte — 14 $/mois, 4 oraux par mois",
+        "Intensif — 39 $/mois, oraux illimités et suivi",
+        "Établissement — 3 $ par élève et par mois, licences groupées"
+      ],
+      "motion": "Bouche-à-oreille dans les lycées et les prépas, créateurs de contenu éducation, offres de fin d’année."
+    },
+    "math": {
+      "units": 78000,
+      "unitsLabel": "abonnés",
+      "rate": 14,
+      "rateLabel": "$/mois",
+      "share": "≈ 1,5 % des 5 millions de lycéens et étudiants français, avant l’Europe et les concours professionnels."
+    },
+    "months": 24,
+    "score": 80,
+    "moat": "Les corpus d’oraux par concours et les traces de progression, qui permettent de personnaliser les relances mieux qu’un chatbot généraliste.",
+    "competition": "Chatbots généralistes, plateformes de cours particuliers, annales corrigées : l’oral blanc illimité avec évaluation vocale reste un angle mort.",
+    "mvp": [
+      "Un examinateur vocal pour trois formats : Grand oral, entretien de personnalité, oral de maths.",
+      "Grille de notation et fiche de progrès envoyée aux parents.",
+      "Test avec 50 élèves sur quatre semaines pour mesurer la progression."
+    ],
+    "risks": [
+      "Un examinateur trop indulgent ou trop sévère ruine la confiance : la calibration pédagogique est le vrai produit.",
+      "La saisonnalité des examens fragilise le revenu si l’offre reste mono-produit."
+    ],
+    "twist": "Vendre d’abord aux prépas et aux lycées privés une licence par classe : l’élève s’entraîne seul, le professeur reçoit les fiches de progression."
+  },
+  {
+    "id": "06",
+    "slug": "mue",
+    "name": "Mue",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Mode & seconde main",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "Votre dressing devient un portefeuille.",
+    "pitch": "Mue scanne votre garde-robe, compose des tenues selon votre style et les occasions, puis achète la pièce manquante au meilleur endroit. En parallèle, elle met en vente les vêtements que vous ne portez plus, répond aux acheteurs, imprime l’étiquette et organise l’enlèvement. Vous portez mieux, vous possédez moins, et votre dressing finance le suivant.",
+    "whyNow": [
+      "La vision par ordinateur reconnaît un vêtement, sa matière et sa coupe à partir d’une simple photo, même froissé.",
+      "Les agents savent publier, négocier et suivre une annonce sur les plateformes de seconde main.",
+      "Le coût du neuf pousse une partie des acheteurs vers la revente et la circularité."
+    ],
+    "whyNotYet": "Les applications de dressing sont des catalogues passifs et les plateformes de seconde main exigent que le vendeur fasse tout à la main. L’agent qui achète, vend et négocie à votre place n’était pas assez fiable avant 2027.",
+    "customer": {
+      "who": "Urbains de 25 à 40 ans, sensibles au style et au budget, avec 80 à 300 pièces et un compte Vinted ou Leboncoin.",
+      "trigger": "Au moment d’un déménagement, d’un changement de travail ou d’une envie de renouveler sa garde-robe sans dépenser."
+    },
+    "model": {
+      "lines": [
+        "Gratuit — scan et tenues, commission de 18 % sur les ventes",
+        "Mue+ — 12 $/mois, commission réduite à 10 % et achats assistés",
+        "Marques partenaires — 20 % des ventes de seconde main de leurs propres pièces"
+      ],
+      "motion": "Partenariats avec des créateurs de contenu mode et des marques qui veulent lancer leur reprise."
+    },
+    "math": {
+      "units": 85000,
+      "unitsLabel": "abonnés",
+      "rate": 12,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,4 % des 20 millions d’acheteurs de mode en ligne français, hors commissions de revente."
+    },
+    "months": 24,
+    "score": 83,
+    "moat": "La connaissance fine de la valeur de revente par marque, matière et état, et l’historique de goûts de chaque utilisateur.",
+    "competition": "Applications de dressing (Whering, Save Your Wardrobe), plateformes de seconde main (Vinted, Vestiaire Collective), personal shoppers : personne ne combine achat, tenue et revente automatisée.",
+    "mvp": [
+      "Scan et fiche de vente automatique pour 20 pièces.",
+      "Composition de 10 tenues à partir de la garde-robe existante.",
+      "Offre de reprise immédiate par des revendeurs professionnels pour les pièces à forte valeur."
+    ],
+    "risks": [
+      "La revente est un métier de logistique : retours et litiges peuvent exploser avec la croissance.",
+      "Les plateformes de seconde main peuvent restreindre les comptes automatisés."
+    ],
+    "twist": "Commencer par les pièces de valeur (sacs, montres, manteaux) avec un service de reprise instantanée : le panier moyen finance l’acquisition."
+  },
+  {
+    "id": "07",
+    "slug": "garde",
+    "name": "Garde",
+    "type": "App",
+    "format": "App web & mobile",
+    "sector": "Santé animale",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "Le triage des urgences vétérinaires, sans faire attendre un chat.",
+    "pitch": "Garde s’installe dans la clinique vétérinaire : le propriétaire décrit les symptômes par chat ou photo, l’IA évalue le niveau d’urgence, prépare une fiche de triage et propose un créneau. La nuit et le week-end, elle filtre les appels, rassure les cas bénins et n’alerte le vétérinaire de garde que lorsque c’est nécessaire.",
+    "whyNow": [
+      "Les propriétaires envoient déjà des photos à leur vétérinaire ; les modèles savent repérer une détresse respiratoire, une plaie ou une intoxication à partir d’une vidéo.",
+      "Les cliniques vétérinaires manquent de personnel et refusent des clients faute de pouvoir décrocher.",
+      "Les jeunes diplômés refusent des gardes mal payées : les cliniques doivent repenser la permanence des soins."
+    ],
+    "whyNotYet": "Un triage vétérinaire engage la vie d’un animal : il fallait des modèles validés, une traçabilité des décisions et un cadre assurantiel que les acteurs de 2026 n’avaient pas encore réunis.",
+    "customer": {
+      "who": "Cliniques et hôpitaux vétérinaires de 3 à 15 praticiens, qui peinent à recruter et à assurer les gardes.",
+      "trigger": "Avant la prochaine saison de gardes, ou après une nuit où un cas grave a été sous-estimé."
+    },
+    "model": {
+      "lines": [
+        "Clinique — 390 $/mois par site, chat et triage illimités",
+        "Réseau — 290 $/mois par site à partir de 5 cliniques",
+        "Commission garde — 4 $ par appel traité la nuit"
+      ],
+      "motion": "Vente directe aux réseaux de cliniques et démonstration lors des congrès vétérinaires."
+    },
+    "math": {
+      "units": 2600,
+      "unitsLabel": "cliniques abonnées",
+      "rate": 390,
+      "rateLabel": "$/mois",
+      "share": "≈ 9 % des 28 000 cliniques vétérinaires d’Europe de l’Ouest, soit environ 15 % du marché français."
+    },
+    "months": 30,
+    "score": 86,
+    "moat": "La base de cas triagés et validés par des vétérinaires, qui devient un protocole de référence et un argument de conformité.",
+    "competition": "Logiciels de gestion de clinique, services de permanence téléphonique, groupes de garde régionaux : le triage multimodal automatisé et supervisé reste à construire.",
+    "mvp": [
+      "Triage chat et photo pour six motifs fréquents, avec drapeaux rouges.",
+      "Tableau de bord de garde et fiche de cas envoyée au vétérinaire.",
+      "Pilote dans cinq cliniques pendant huit semaines, avec revue de chaque décision."
+    ],
+    "risks": [
+      "Un faux négatif peut avoir des conséquences graves : la validation par un professionnel pour tout cas douteux est non négociable.",
+      "Les vétérinaires peuvent percevoir l’outil comme une menace pour leur relation client."
+    ],
+    "twist": "Vendre la fonction « garde de nuit » seule aux cliniques qui n’arrivent plus à recruter, puis étendre au triage diurne."
+  },
+  {
+    "id": "08",
+    "slug": "dossier",
+    "name": "Dossier",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Démarches administratives",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "L’agent administratif qui monte vos dossiers et les mène jusqu’au bout.",
+    "pitch": "MDPH, retraite, CPAM, bourses, naturalisation, aide juridictionnelle : Dossier identifie la démarche, liste les pièces, les récupère auprès des bons organismes, remplit les formulaires et relance jusqu’à la décision. Un conseiller humain prend le relais quand un recours est nécessaire.",
+    "whyNow": [
+      "Les agents numériques savent naviguer sur les portails publics, remplir des formulaires et relire des pièces justificatives avec un taux d’erreur faible.",
+      "Les délais de traitement des MDPH et des caisses de retraite se comptent en mois, et le non-recours aux aides atteint des niveaux records.",
+      "FranceConnect et les API des administrations permettent de récupérer des documents sans tout redemander à l’usager."
+    ],
+    "whyNotYet": "L’aide aux démarches est associative ou chère, et les sites publics restent conçus pour des agents. Un agent fiable qui gère un dossier de bout en bout, avec la responsabilité qui va avec, n’existe pas encore.",
+    "customer": {
+      "who": "Familles confrontées à un dossier complexe (handicap, retraite, dépendance) et travailleurs indépendants perdus dans les démarches.",
+      "trigger": "Après un refus, un courrier incompréhensible ou un changement de situation (naissance, invalidité, départ à la retraite)."
+    },
+    "model": {
+      "lines": [
+        "Dossier simple — 24 $/mois, résiliable à tout moment",
+        "Dossier complexe — 59 $/mois avec conseiller dédié",
+        "Mutuelles et CSE — 3 $ par salarié et par mois"
+      ],
+      "motion": "Partenariats avec les mutuelles, les comités sociaux et économiques et les associations de patients ; contenus clairs sur les droits."
+    },
+    "math": {
+      "units": 62000,
+      "unitsLabel": "dossiers actifs",
+      "rate": 24,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 6 millions de démarches complexes engagées chaque année en France."
+    },
+    "months": 24,
+    "score": 91,
+    "moat": "Le graphe des démarches, des pièces et des recours gagnants, enrichi à chaque dossier, et la confiance des familles.",
+    "competition": "Services publics, associations d’aide aux démarches, plateformes juridiques, cabinets de conseil en retraite : aucun n’orchestre le dossier complet avec un agent.",
+    "mvp": [
+      "Deux parcours à fort volume : MDPH enfant et retraite progressive.",
+      "Collecte des pièces par photo et pré-remplissage des formulaires.",
+      "Conseiller humain en renfort pour les recours et les situations bloquées."
+    ],
+    "risks": [
+      "L’accès aux portails publics peut être restreint aux robots : il faut prévoir des accords ou des modes de dépôt alternatifs.",
+      "Un dossier mal monté peut faire perdre des droits : la responsabilité doit être assurée et les cas limites escaladés."
+    ],
+    "twist": "Commencer par la MDPH : les familles attendent 6 à 12 mois, le besoin est urgent et le bouche-à-oreille entre parents est puissant."
+  }
+]

@@ -1,0 +1,410 @@
+[
+  {
+    "id": "09",
+    "slug": "cap",
+    "name": "Cap",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Carrière",
+    "market": "B2C",
+    "year": 2028,
+    "tagline": "Le chasseur de tête qui travaille pour vous, pas pour l’entreprise.",
+    "pitch": "Cap est un agent qui vous représente en continu sur le marché caché : il détecte les postes qui vous correspondent avant leur publication, adapte votre dossier, prépare vos entretiens, négocie le package et répond aux recruteurs à votre place quand vous le souhaitez. Vous gardez la main sur chaque envoi, il fait le travail de coulisses.",
+    "whyNow": [
+      "Les recruteurs utilisent des agents pour présélectionner : un candidat sans agent est désormais désavantagé.",
+      "Offres et salaires circulent en temps réel sur les réseaux professionnels, et les modèles savent les recouper avec votre profil.",
+      "Le télétravail et les missions fractionnées rendent les parcours plus fréquents et plus complexes à négocier."
+    ],
+    "whyNotYet": "Les job boards et les services de candidatures automatiques envoient des CV en masse sans stratégie. Un agent de confiance qui négocie un package et protège vos intérêts n’existe pas, faute de modèles assez fins pour la négociation et d’un cadre clair sur la confidentialité.",
+    "customer": {
+      "who": "Cadres et experts (tech, finance, santé, industrie) en poste ou en transition, entre 45 000 $ et 150 000 $ de salaire annuel.",
+      "trigger": "Quand l’envie de changer devient sérieuse, ou après une restructuration ou un entretien annuel décevant."
+    },
+    "model": {
+      "lines": [
+        "Veille — 19 $/mois, détection et préparation",
+        "Négociation — 79 $/mois, agent proactif et coaching",
+        "Success fee — 4 % du salaire annuel en cas de signature"
+      ],
+      "motion": "Contenu LinkedIn et communautés professionnelles, puis partenariats avec les organismes de formation et les cabinets de réorientation."
+    },
+    "math": {
+      "units": 55000,
+      "unitsLabel": "abonnés",
+      "rate": 19,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,5 % des 11 millions de cadres français, ou 0,1 % du marché européen."
+    },
+    "months": 24,
+    "score": 79,
+    "moat": "Votre historique de carrière, vos préférences et les grilles de salaires négociées, qui rendent l’agent plus pertinent à chaque cycle.",
+    "competition": "Job boards, cabinets de chasse (payés par l’entreprise), coachs de carrière, services de candidature automatique : aucun ne représente le candidat de bout en bout.",
+    "mvp": [
+      "Profil et préférences en 10 minutes, puis dix opportunités cachées par semaine.",
+      "Préparation d’entretien personnalisée à partir de l’offre et du recruteur.",
+      "Simulateur de négociation avec arbre de contre-arguments."
+    ],
+    "risks": [
+      "Les recruteurs peuvent interdire les agents dans leurs processus et détecter les candidatures automatisées.",
+      "Le succès dépend de la qualité du marché caché, difficile à obtenir sans partenariats."
+    ],
+    "twist": "Vendre d’abord la négociation de salaire seule, payée au succès : le gain est immédiat, mesurable, et crée la confiance pour la suite."
+  },
+  {
+    "id": "10",
+    "slug": "watt",
+    "name": "Watt",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Énergie",
+    "market": "B2C",
+    "year": 2028,
+    "tagline": "Votre facture d’électricité devient un actif.",
+    "pitch": "Watt connecte votre pompe à chaleur, votre chauffe-eau, votre batterie ou votre borne de recharge aux marchés de l’électricité. L’agent décide quand consommer, quand charger et quand revendre, sans jamais dégrader votre confort, et reverse chaque mois une partie des revenus de flexibilité. Vous ne changez pas de fournisseur, vous arrêtez de subir les heures pleines.",
+    "whyNow": [
+      "Batteries résidentielles et véhicules électriques font croître massivement la capacité flexible des foyers.",
+      "Les API de comptage et les protocoles domotiques (Matter, OpenADR) permettent de piloter les appareils sans boîtier propriétaire.",
+      "Les marchés d’ajustement rémunèrent la flexibilité à la seconde, mais les agrégateurs historiques ciblent surtout les industriels."
+    ],
+    "whyNotYet": "Les dispositifs historiques (effacement, heures creuses) pilotent un seul appareil avec des règles fixes. Un agent qui arbitre en temps réel entre confort, prix et marché pour une maison entière n’était pas économiquement viable avant la baisse du coût d’inférence et la généralisation du V2G.",
+    "customer": {
+      "who": "Foyers propriétaires équipés d’une pompe à chaleur, d’une batterie ou d’un véhicule électrique avec borne pilotable.",
+      "trigger": "À l’installation d’une batterie ou d’une borne, ou à la réception d’une facture d’hiver trop salée."
+    },
+    "model": {
+      "lines": [
+        "Sérénité — 12 $/mois, pilotage automatique et optimisation",
+        "Revenus partagés — 0 $ d’abonnement, 25 % des gains de flexibilité",
+        "Installateurs — 6 $ par foyer et par mois en marque blanche"
+      ],
+      "motion": "Partenariats avec les installateurs de panneaux, batteries et bornes, puis offres groupées avec les fournisseurs d’énergie."
+    },
+    "math": {
+      "units": 95000,
+      "unitsLabel": "foyers abonnés",
+      "rate": 12,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,3 % des 30 millions de foyers français, à mesure que batteries et V2G s’équipent."
+    },
+    "months": 30,
+    "score": 78,
+    "moat": "Les courbes de confort et d’usage de chaque foyer, qui permettent de maximiser les revenus sans jamais déclencher une baisse de température ressentie.",
+    "competition": "Agrégateurs de flexibilité industriels, fournisseurs d’électricité à tarif dynamique, applications de pilotage de pompe à chaleur : le foyer reste un angle mort.",
+    "mvp": [
+      "Connexion à trois marques de batteries, bornes et pompes à chaleur.",
+      "Moteur d’arbitrage sur les prix spot et les signaux réseau.",
+      "Relevé mensuel des gains et partage automatique."
+    ],
+    "risks": [
+      "Les revenus de flexibilité sont volatils : la promesse doit rester prudente.",
+      "La cybersécurité des objets connectés domestiques est un point de rupture."
+    ],
+    "twist": "Commencer par les propriétaires de véhicules électriques équipés de bornes pilotables : ils sont déjà équipés, connectés et sensibles au prix."
+  },
+  {
+    "id": "11",
+    "slug": "passeport",
+    "name": "Passeport",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Voyage",
+    "market": "B2C",
+    "year": 2028,
+    "tagline": "L’agent de voyage qui règle les galères avant que vous ne les découvriez.",
+    "pitch": "Passeport surveille tous vos vols, trains et réservations, repère un retard ou une annulation avant l’annonce en porte, et agit : réserve une alternative, lance le remboursement, ouvre le dossier d’indemnisation et vous envoie le plan B sur WhatsApp. En cas de grève ou de catastrophe, il vous sort de l’aéroport pendant que les autres font la queue.",
+    "whyNow": [
+      "Les compagnies exposent enfin leurs disponibilités et leurs règles tarifaires par API, et les agents savent réserver en quelques secondes.",
+      "Le règlement européen sur les droits des passagers reste méconnu : la majorité des voyageurs ne réclame jamais leur indemnisation.",
+      "Les voyageurs gèrent seuls des itinéraires plus complexes : low cost, correspondances séparées, trains."
+    ],
+    "whyNotYet": "Les services d’indemnisation interviennent après le vol, et les agences de voyage ont presque disparu. Un agent qui surveille en temps réel, réserve à votre place et avance les frais sans autorisation systématique est un équilibre de confiance et de risque que personne n’avait réglé.",
+    "customer": {
+      "who": "Voyageurs fréquents, loisirs et affaires, qui réservent eux-mêmes des itinéraires avec correspondances.",
+      "trigger": "Aux premières perturbations : retard, annulation, grève ou correspondance manquée."
+    },
+    "model": {
+      "lines": [
+        "Voyageur — 15 $/mois, jusqu’à 4 voyages par an",
+        "Nomade — 29 $/mois, voyages illimités et famille",
+        "Compagnies et agences — 1,50 $ par dossier protégé"
+      ],
+      "motion": "Partenariats avec les cartes de crédit premium, les assureurs voyage et les créateurs de contenu voyage."
+    },
+    "math": {
+      "units": 68000,
+      "unitsLabel": "voyageurs abonnés",
+      "rate": 15,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,3 % des 25 millions de voyageurs aériens français réguliers."
+    },
+    "months": 24,
+    "score": 82,
+    "moat": "Le taux de réussite des réclamations et des réacheminements, et les accords directs avec les compagnies et les plateformes de réservation.",
+    "competition": "Services de réclamation post-vol (AirHelp, Flightright), assureurs voyage, applications de suivi de vol : aucun n’agit et ne réserve à votre place.",
+    "mvp": [
+      "Surveillance de vols et alertes WhatsApp avec plan B chiffré.",
+      "Réclamation automatique pour retard ou annulation en Europe.",
+      "Réacheminement assisté avec paiement à l’avance plafonné."
+    ],
+    "risks": [
+      "Avancer des billets expose à la trésorerie et aux impayés.",
+      "L’accès aux inventaires aériens reste contrôlé par quelques acteurs."
+    ],
+    "twist": "Offrir la protection aux porteurs de cartes de crédit premium : la banque paie l’abonnement, le voyageur découvre le service au premier retard."
+  },
+  {
+    "id": "12",
+    "slug": "dedouane",
+    "name": "Dédouane",
+    "type": "App",
+    "format": "App web",
+    "sector": "Commerce international",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Le déclarant en douane augmenté pour les PME exportatrices.",
+    "pitch": "Dédouane prend en charge les formalités douanières des PME : classification tarifaire, documents d’origine, déclarations, TVA à l’import et contrôles. L’agent lit les factures et les connaissements, prépare les déclarations, anticipe les blocages et répond aux demandes des douanes ; un commissionnaire agréé valide et signe.",
+    "whyNow": [
+      "La réforme européenne de la douane impose des déclarations plus numériques et plus riches en données, au moment où les PME exportent à nouveau.",
+      "Les modèles savent classer une marchandise et vérifier une règle d’origine à partir d’une facture, d’une fiche technique et d’un catalogue.",
+      "Les petits exportateurs paient 80 à 200 $ par déclaration à des commissionnaires qui traitent surtout les gros volumes."
+    ],
+    "whyNotYet": "Les logiciels de dédouanement sont des outils pour professionnels, et les commissionnaires traditionnels n’ont pas automatisé la lecture des documents. Un service qui combine IA et signature d’un commissionnaire agréé, à un prix de PME, n’existe pas.",
+    "customer": {
+      "who": "PME exportatrices et importatrices (mode, agroalimentaire, industrie, e-commerce) qui gèrent 20 à 500 expéditions par an.",
+      "trigger": "À la première expédition hors UE, ou après un blocage en douane qui a coûté des jours de retard."
+    },
+    "model": {
+      "lines": [
+        "PME — 420 $/mois, jusqu’à 40 déclarations",
+        "Croissance — 890 $/mois, volume illimité et suivi dédié",
+        "À l’acte — 45 $ par déclaration, sans abonnement"
+      ],
+      "motion": "Partenariats avec les experts-comptables, les incubateurs export et les places de marché B2B."
+    },
+    "math": {
+      "units": 2500,
+      "unitsLabel": "PME abonnées",
+      "rate": 420,
+      "rateLabel": "$/mois",
+      "share": "≈ 1,8 % des 140 000 PME exportatrices de l’Union européenne."
+    },
+    "months": 30,
+    "score": 84,
+    "moat": "La base des classements tarifaires et des décisions douanières par produit, et le réseau de commissionnaires agréés partenaires.",
+    "competition": "Logiciels de dédouanement, commissionnaires de transport, courtiers en douane indépendants : chers, peu automatisés, tournés vers les grands comptes.",
+    "mvp": [
+      "Classification tarifaire et contrôle d’origine à partir d’une facture et d’une fiche produit.",
+      "Préparation de déclaration pour deux corridors : UE–Royaume-Uni et UE–États-Unis.",
+      "Signature par un commissionnaire agréé partenaire et suivi des blocages."
+    ],
+    "risks": [
+      "Une erreur de classement entraîne des redressements : la double validation est obligatoire.",
+      "Le marché est réglementé et fragmenté par pays : l’expansion européenne demande des licences locales."
+    ],
+    "twist": "Vendre aux places de marché et aux logisticiens qui veulent offrir le dédouanement à leurs vendeurs, plutôt qu’à chaque PME une par une."
+  },
+  {
+    "id": "13",
+    "slug": "choeur",
+    "name": "Chœur",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Musique",
+    "market": "B2C",
+    "year": 2028,
+    "tagline": "Le professeur de chant qui vous entend vraiment.",
+    "pitch": "Chœur écoute votre voix, note la justesse, le souffle, le rythme et l’interprétation, puis vous fait travailler l’échauffement, la phrase qui coince et la chanson que vous aimez. Il accompagne au piano, corrige en temps réel et propose un programme de dix minutes par jour, comme un professeur particulier dans votre poche.",
+    "whyNow": [
+      "Les modèles audio séparent la voix de l’accompagnement, détectent la justesse à quelques cents et génèrent un piano adapté à votre tessiture.",
+      "Les cours de chant particuliers coûtent 40 à 70 $ l’heure, alors que la pratique régulière est ce qui fait progresser.",
+      "Le chant et les chorales connaissent un regain chez les jeunes adultes, porté par les réseaux sociaux."
+    ],
+    "whyNotYet": "Les applications d’accord et de karaoké notent la hauteur mais n’écoutent ni le souffle, ni l’appui, ni l’intention. Un professeur virtuel capable de diagnostiquer et de faire progresser n’existait pas avant les modèles audio de 2027.",
+    "customer": {
+      "who": "Débutants et amateurs de 16 à 45 ans qui chantent seuls, en chorale ou préparent un concours.",
+      "trigger": "Avant une audition ou un mariage, ou juste après avoir constaté que « ça ne sonne pas comme dans la voiture »."
+    },
+    "model": {
+      "lines": [
+        "Échauffement — 9 $/mois, exercices et suivi",
+        "Professeur — 15 $/mois, cours illimités et répertoire",
+        "Cours live avec un vrai coach — 49 $ l’heure"
+      ],
+      "motion": "Créateurs de contenu musique et chant, partenariats avec les écoles de musique et les chorales."
+    },
+    "math": {
+      "units": 70000,
+      "unitsLabel": "abonnés",
+      "rate": 15,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 7 millions de Français qui chantent ou prennent des cours, avant l’Europe."
+    },
+    "months": 24,
+    "score": 76,
+    "moat": "Les profils vocaux et les progressions par exercice, qui permettent de recommander le bon échauffement au bon moment.",
+    "competition": "Applications de justesse et de karaoké, tutoriels vidéo, professeurs particuliers : aucun ne combine diagnostic vocal fin et pédagogie quotidienne.",
+    "mvp": [
+      "Test de voix de 3 minutes et diagnostic clair.",
+      "Programme quotidien de 10 minutes avec corrections en temps réel.",
+      "Trois chansons du répertoire, avec accompagnement au piano."
+    ],
+    "risks": [
+      "La latence et la qualité du micro du téléphone peuvent fausser le diagnostic.",
+      "Le marché des applications de musique est très sensible au prix et au bouche-à-oreille."
+    ],
+    "twist": "Commencer par les chorales : un chef de chœur achète pour 30 choristes et suit leur progression entre les répétitions."
+  },
+  {
+    "id": "14",
+    "slug": "dauphin",
+    "name": "Dauphin",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Santé",
+    "market": "B2C",
+    "year": 2028,
+    "tagline": "Votre pharmacie personnelle, qui connaît tous vos traitements.",
+    "pitch": "Dauphin rassemble ordonnances, traitements, analyses et antécédents dans un dossier de santé personnel. Chaque matin, il confirme la bonne prise par un simple geste ou une photo, détecte les interactions et les oublis, et prévient le pharmacien ou la famille quand quelque chose cloche. Un coach répond aux questions entre deux consultations, sans jouer au médecin.",
+    "whyNow": [
+      "La vision par ordinateur reconnaît un comprimé ou une boîte et vérifie une prise à partir d’une photo.",
+      "Les patients chroniques cumulent souvent cinq traitements ou plus, prescrits par des spécialistes qui ne se parlent pas.",
+      "Les pharmaciens peuvent désormais renouveler certains traitements, mais n’ont aucune vue continue sur ce qui se passe au domicile."
+    ],
+    "whyNotYet": "Les piluliers et applications de rappel se contentent d’une alarme, sans comprendre le traitement ni détecter une interaction. Relier ordonnances, prises et professionnels de santé exige un cadre de confiance et une validation pharmaceutique que personne n’avait industrialisé.",
+    "customer": {
+      "who": "Patients chroniques de plus de 60 ans ou leurs enfants aidants, sous quatre traitements ou plus.",
+      "trigger": "À la sortie d’une hospitalisation, à l’ajout d’un spécialiste, ou après un oubli qui a eu des conséquences."
+    },
+    "model": {
+      "lines": [
+        "Sérénité — 12 $/mois, rappels, interactions et partage famille",
+        "Pharmacie partenaire — 3 $ par patient et par mois",
+        "Assureurs et mutuelles — 2 $ par bénéficiaire et par mois"
+      ],
+      "motion": "Partenariats avec les officines et les mutuelles, puis recommandation par les infirmières et les médecins traitants."
+    },
+    "math": {
+      "units": 90000,
+      "unitsLabel": "patients abonnés",
+      "rate": 12,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,4 % des 20 millions de patients chroniques français, avant l’Europe."
+    },
+    "months": 30,
+    "score": 81,
+    "moat": "L’historique d’observance et les alertes validées par les pharmaciens, qui permettent de prédire les risques de rupture ou d’interaction.",
+    "competition": "Piluliers connectés, applications de rappel, dossier pharmaceutique : aucun ne suit réellement la prise au domicile avec un accompagnement humain.",
+    "mvp": [
+      "Import d’ordonnances et détection d’interactions avec validation pharmaceutique.",
+      "Confirmation de prise par photo ou par vocal, avec alerte famille.",
+      "Tableau de bord partagé avec le pharmacien référent."
+    ],
+    "risks": [
+      "Dispositif médical potentiel : la certification CE et la responsabilité sont à anticiper dès le départ.",
+      "Le partage de données de santé exige un hébergement HDS et un consentement irréprochable."
+    ],
+    "twist": "Commencer par les sorties d’hôpital : le pharmacien propose Dauphin au moment où le risque d’erreur médicamenteuse est le plus élevé."
+  },
+  {
+    "id": "15",
+    "slug": "sillon",
+    "name": "Sillon",
+    "type": "App",
+    "format": "App mobile",
+    "sector": "Agriculture",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "L’agronome de poche des maraîchers, qui regarde chaque planche.",
+    "pitch": "Sillon équipe les maraîchers et les petites exploitations : une photo de feuille, un drone ou un capteur suffisent à identifier une maladie, un ravageur ou une carence. L’agent croise la météo, le sol, le stade de la culture et le calendrier de traitement pour proposer un plan d’action précis, traçable et conforme, puis suit l’effet quatre jours plus tard.",
+    "whyNow": [
+      "Les modèles de vision reconnaissent les maladies des cultures à partir de photos prises au champ, même avec un mauvais éclairage.",
+      "Les petits producteurs n’ont pas les moyens d’un agronome salarié, alors que la pression réglementaire sur les pesticides augmente.",
+      "Capteurs de sol et drones légers sont devenus accessibles sous 3 000 $."
+    ],
+    "whyNotYet": "Les applications de diagnostic existantes s’arrêtent à l’identification et ne proposent ni plan de traitement contextualisé, ni preuve d’efficacité. Il fallait des modèles multimodaux fiables, des données météo fines et un cadre de traçabilité pour convaincre les exploitants.",
+    "customer": {
+      "who": "Maraîchers, arboriculteurs et viticulteurs indépendants de 1 à 20 hectares, en circuits courts ou en certification.",
+      "trigger": "Aux premières taches ou attaques de saison, ou avant un contrôle pour obtenir un plan de traitement traçable."
+    },
+    "model": {
+      "lines": [
+        "Parcelle — 550 $/mois, jusqu’à 20 hectares",
+        "Coopérative — 390 $/mois par exploitation à partir de 5 adhérents",
+        "Diagnostic à l’acte — 35 $ par photo analysée sans abonnement"
+      ],
+      "motion": "Vente via les coopératives, les chambres d’agriculture et les grossistes en intrants."
+    },
+    "math": {
+      "units": 1900,
+      "unitsLabel": "exploitations abonnées",
+      "rate": 550,
+      "rateLabel": "$/mois",
+      "share": "≈ 1,5 % des 120 000 exploitations maraîchères et viticoles européennes de moins de 20 hectares."
+    },
+    "months": 30,
+    "score": 77,
+    "moat": "La base des observations de parcelles, des traitements essayés et des résultats, qui devient un conseil agronomique local impossible à copier.",
+    "competition": "Applications de diagnostic par photo, logiciels de traçabilité, conseillers agronomiques : le chaînon manquant est le plan d’action suivi et prouvé.",
+    "mvp": [
+      "Diagnostic photo pour 12 maladies et ravageurs prioritaires.",
+      "Plan de traitement conforme au calendrier et aux doses autorisées.",
+      "Suivi à J+4 avec photo comparative et journal de parcelle."
+    ],
+    "risks": [
+      "Un mauvais diagnostic peut faire perdre une récolte : la confiance se construit avec des recommandations prudentes et l’aval d’un agronome.",
+      "La couverture réseau reste inégale dans les zones agricoles."
+    ],
+    "twist": "Vendre aux coopératives et aux grossistes une licence pour leurs adhérents : ils financent l’outil et gagnent en fidélité."
+  },
+  {
+    "id": "16",
+    "slug": "pieces",
+    "name": "Pièces",
+    "type": "App",
+    "format": "App web",
+    "sector": "Comptabilité",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Le collecteur de justificatifs qui fait enfin rendre leurs pièces aux clients.",
+    "pitch": "Pièces se branche sur le cabinet comptable : elle relance chaque client au bon moment, par SMS ou par la voix, récupère les factures et les relevés, les classe et signale les anomalies avant la saisie. Le collaborateur n’ouvre plus 80 mails de justificatifs le lundi matin ; il valide et conseille.",
+    "whyNow": [
+      "Les agents vocaux et SMS obtiennent enfin des réponses des dirigeants de TPE, là où les mails de relance restent sans effet.",
+      "La facturation électronique et les plateformes de dématérialisation se généralisent en France, mais les petits clients restent hors des radars.",
+      "Les cabinets comptables manquent de collaborateurs et perdent 30 à 40 % de leur temps sur la collecte."
+    ],
+    "whyNotYet": "Les logiciels de comptabilité offrent des portails de dépôt que les clients ignorent, et les outils de relance automatisent des mails sans lire les réponses. Un agent qui parle, insiste et trie les pièces n’était pas assez fiable avant 2028.",
+    "customer": {
+      "who": "Cabinets d’expertise comptable de 5 à 50 collaborateurs, et leurs clients TPE et PME.",
+      "trigger": "Chaque mois, à la clôture, quand la moitié des justificatifs manquent encore."
+    },
+    "model": {
+      "lines": [
+        "Cabinet — 480 $/mois, jusqu’à 80 clients",
+        "Réseau — 390 $/mois par cabinet à partir de 5 cabinets",
+        "Commission — 0,80 $ par pièce collectée au-delà du forfait"
+      ],
+      "motion": "Vente directe aux cabinets via les salons professionnels et les éditeurs de logiciels comptables."
+    },
+    "math": {
+      "units": 2100,
+      "unitsLabel": "cabinets abonnés",
+      "rate": 480,
+      "rateLabel": "$/mois",
+      "share": "≈ 9 % des cabinets français, ou 3 % du marché européen des cabinets d’expertise comptable."
+    },
+    "months": 30,
+    "score": 85,
+    "moat": "Le taux de réponse par client et par canal, et l’historique des anomalies détectées, qui rendent l’agent plus efficace chaque mois.",
+    "competition": "Logiciels de comptabilité avec portails clients, outils de relance automatique, prestataires de saisie : aucun ne combine relance vocale, lecture des pièces et contrôle avant saisie.",
+    "mvp": [
+      "Connexion à un logiciel comptable et liste des pièces manquantes.",
+      "Relance SMS puis vocale avec dépôt par photo ou par lien.",
+      "Classement automatique et alerte sur les anomalies : TVA, doublons, montants."
+    ],
+    "risks": [
+      "Les cabinets sont conservateurs et craignent qu’un agent parle à leurs clients à leur place : le ton et la validation par le cabinet doivent être impeccables.",
+      "La multiplicité des logiciels comptables ralentit l’intégration."
+    ],
+    "twist": "Entrer par les cabinets de 10 à 30 collaborateurs : assez gros pour payer, assez petits pour décider vite."
+  }
+]

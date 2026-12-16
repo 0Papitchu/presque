@@ -1,0 +1,410 @@
+[
+  {
+    "id": "17",
+    "slug": "explication",
+    "name": "Explication",
+    "type": "Site",
+    "format": "Site web",
+    "sector": "Droit & vie quotidienne",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "Le recours contre les décisions prises par des machines.",
+    "pitch": "Refus de crédit, de location, d’assurance ou de prestation, amende automatique : Explication analyse la décision, identifie le traitement automatisé qui l’a produite, réclame les règles et les données utilisées, puis rédige un recours ou une demande d’explication. En cas de discrimination ou d’erreur, le dossier part chez un avocat partenaire, preuves à l’appui.",
+    "whyNow": [
+      "Le RGPD et l’AI Act renforcent le droit à l’explication et à la contestation des décisions automatisées, mais les recours individuels restent rares et complexes.",
+      "Administrations et entreprises utilisent massivement scores et modèles pour décider, sans guichet lisible pour contester.",
+      "Les agents savent lire un contrat, un score ou une notification et produire un courrier juridique personnalisé en quelques minutes."
+    ],
+    "whyNotYet": "Les associations de consommateurs et les avocats traitent ces litiges à l’unité, et les plateformes de recours se concentrent sur les amendes ou les abonnements. Un service dédié aux décisions algorithmiques, maîtrisant le RGPD et l’AI Act, n’existe pas.",
+    "customer": {
+      "who": "Particuliers et petits indépendants qui ont reçu une décision automatisée défavorable et veulent comprendre et contester.",
+      "trigger": "À la réception d’un refus ou d’une sanction dont les raisons ne sont pas claires."
+    },
+    "model": {
+      "lines": [
+        "Protection — 15 $/mois, recours illimités",
+        "Recours ponctuel — 49 $ par dossier",
+        "Avocat partenaire — 20 % des honoraires si le dossier va au tribunal"
+      ],
+      "motion": "Référencement sur les requêtes « refus de crédit sans explication » et partenariats avec les associations de consommateurs et les syndicats."
+    },
+    "math": {
+      "units": 70000,
+      "unitsLabel": "abonnés",
+      "rate": 15,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,2 % des ménages français, avec un objectif de 1 % en Europe d’ici 2030."
+    },
+    "months": 24,
+    "score": 86,
+    "moat": "La base des décisions contestées, des réponses obtenues et des arguments qui gagnent, par secteur et par type de modèle.",
+    "competition": "Associations de consommateurs, avocats, plateformes de recours pour amendes, services de demandes RGPD en ligne : aucun ne couvre la décision automatisée de bout en bout.",
+    "mvp": [
+      "Analyse d’une notification ou d’un refus et identification du fondement.",
+      "Génération de la demande d’explication RGPD et du recours.",
+      "Tableau de bord des délais et escalade vers un avocat partenaire."
+    ],
+    "risks": [
+      "Le droit à l’explication est encore interprété différemment selon les juridictions : il faut parier sur la jurisprudence européenne.",
+      "Les entreprises peuvent répondre de manière dilatoire, allongeant le délai de résolution."
+    ],
+    "twist": "Commencer par les refus de location et de crédit, deux décisions très fréquentes, mal expliquées et fortement partagées sur les réseaux sociaux."
+  },
+  {
+    "id": "18",
+    "slug": "accord",
+    "name": "Accord",
+    "type": "Site",
+    "format": "Site & app web",
+    "sector": "Restauration & nutrition",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "Le guide des restaurants pour ceux qui ne peuvent plus tout manger.",
+    "pitch": "Accord sait ce que vous pouvez manger : allergies, intolérances, traitement GLP-1, diabète, grossesse, végétarisme. Le service lit les cartes des restaurants partenaires, recompose les plats avec le chef, indique les portions adaptées et réserve votre table avec vos contraintes déjà transmises en cuisine. Vous arrêtez de négocier votre assiette à chaque sortie.",
+    "whyNow": [
+      "Les traitements GLP-1 (Ozempic, Wegovy, Mounjaro) modifient l’appétit et les besoins nutritionnels de millions de personnes, mais les restaurants n’ont aucun outil pour s’adapter.",
+      "Les allergies alimentaires touchent 6 à 8 % des enfants et 3 à 4 % des adultes en Europe ; la restauration hors domicile reste le premier lieu d’accident.",
+      "Les modèles savent lire une carte, croiser des ingrédients et générer une fiche cuisine modifiée en quelques secondes."
+    ],
+    "whyNotYet": "Les applications de recettes et de régimes fonctionnent à la maison, et les restaurants n’ont ni le temps ni les compétences pour recalculer chaque plat. Personne n’avait construit le pont entre le client, sa contrainte médicale et la cuisine.",
+    "customer": {
+      "who": "Personnes sous GLP-1, allergies ou régimes médicaux qui sortent au restaurant au moins deux fois par mois ; restaurants qui veulent capter cette clientèle.",
+      "trigger": "Avant une réservation, ou en lisant une carte en ligne."
+    },
+    "model": {
+      "lines": [
+        "Membre — 12 $/mois, fiches plats et réservation prioritaire",
+        "Restaurants — 79 $/mois, fiches techniques adaptées et mise en avant",
+        "Assureurs et mutuelles — 2 $ par bénéficiaire et par mois"
+      ],
+      "motion": "Partenariats avec les applications de réservation, les diététiciens et les associations de patients."
+    },
+    "math": {
+      "units": 90000,
+      "unitsLabel": "membres",
+      "rate": 12,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,3 % des ménages français, et quelques milliers de restaurants partenaires."
+    },
+    "months": 24,
+    "score": 79,
+    "moat": "La base des cartes et des adaptations validées par les chefs, et le profil alimentaire de chaque membre, qui rendent les recommandations de plus en plus précises.",
+    "competition": "Applications d’allergies et de régimes, cartes en ligne, applications de réservation : aucune ne fait collaborer le client et la cuisine sur un plat précis.",
+    "mvp": [
+      "Scan d’une carte et analyse des plats compatibles avec un profil.",
+      "Fiche d’adaptation envoyée au restaurant avant la réservation.",
+      "Partenariat avec 50 restaurants pilotes dans deux villes."
+    ],
+    "risks": [
+      "Une erreur sur un allergène peut être grave : la validation par le restaurant est obligatoire avant tout service.",
+      "Les restaurants ont une marge faible et peu de temps pour adopter un nouvel outil."
+    ],
+    "twist": "Entrer par les restaurants : une fiche « compatible GLP-1 » les démarque auprès d’une clientèle solvable qui a abandonné les grandes portions."
+  },
+  {
+    "id": "19",
+    "slug": "repere",
+    "name": "Repère",
+    "type": "Site",
+    "format": "Plateforme web",
+    "sector": "Immobilier",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "L’agent immobilier qui travaille pour l’acheteur, pas pour le vendeur.",
+    "pitch": "Repère surveille tous les biens mis en vente, y compris avant les portails, vérifie les annonces, reconstruit l’historique de prix et de travaux, prépare vos visites et négocie pour vous. Il monte le dossier de financement, détecte les défauts (DPE, servitudes, copropriété) et vous dit quand ne pas acheter.",
+    "whyNow": [
+      "Les transactions ralentissent et les délais de vente s’allongent : les vendeurs sont plus ouverts à la négociation, les acheteurs ont besoin d’un avantage.",
+      "Les données de vente, de DPE et de copropriété sont ouvertes, et les modèles savent croiser un bien avec son quartier, son bâti et son historique.",
+      "Les agences en ligne et les mandataires ont numérisé les annonces, mais aucun service ne représente l’acheteur."
+    ],
+    "whyNotYet": "Les chasseurs immobiliers coûtent 2 à 5 % du prix et ne travaillent que pour une clientèle aisée. Une version agentique, accessible à 29 $/mois, capable de négocier et de vérifier les documents, n’existe pas.",
+    "customer": {
+      "who": "Primo-accédants et acheteurs de résidence principale ou d’investissement locatif, en France et en Europe.",
+      "trigger": "Quand les recherches deviennent sérieuses, souvent après deux ou trois visites décevantes."
+    },
+    "model": {
+      "lines": [
+        "Chercheur — 29 $/mois, veille, alertes et analyse des annonces",
+        "Négociateur — 59 $/mois, visites préparées et négociation assistée",
+        "Success fee — 1 % du prix économisé par rapport au prix affiché"
+      ],
+      "motion": "Contenu sur l’immobilier et les arnaques, partenariats avec les courtiers en crédit et les notaires."
+    },
+    "math": {
+      "units": 37000,
+      "unitsLabel": "acheteurs abonnés",
+      "rate": 29,
+      "rateLabel": "$/mois",
+      "share": "≈ 4 % des acheteurs particuliers français, sur un marché de 900 000 transactions par an."
+    },
+    "months": 30,
+    "score": 78,
+    "moat": "L’historique des biens, des baisses de prix et des défauts détectés, et le taux de négociation obtenu par bien.",
+    "competition": "Portails d’annonces, chasseurs immobiliers, courtiers en crédit, réseaux d’agences : tous sont rémunérés par le vendeur ou par le prêt, aucun par l’acheteur.",
+    "mvp": [
+      "Veille multi-sources avec alertes et score de potentiel.",
+      "Rapport de bien : prix historiques, DPE, risques, copropriété.",
+      "Assistant de visite et trame de négociation personnalisée."
+    ],
+    "risks": [
+      "La disponibilité des données de vente et de copropriété varie fortement selon les pays.",
+      "La promesse de détecter les biens avant les portails est difficile à tenir sans accords avec les agences."
+    ],
+    "twist": "Commencer par les investisseurs locatifs : ils achètent souvent, comparent vite et paient volontiers pour un avantage chiffré."
+  },
+  {
+    "id": "20",
+    "slug": "guichet",
+    "name": "Guichet",
+    "type": "Site",
+    "format": "Plateforme web",
+    "sector": "Financement public",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "Le chasseur de subventions qui n’est payé que si l’aide est obtenue.",
+    "pitch": "Guichet scanne en continu les aides publiques et privées — Bpifrance, régions, ADEME, fonds européens, appels à projets — et identifie celles qui collent à votre entreprise. L’agent monte le dossier, rédige le mémoire, constitue les pièces et suit l’instruction ; vous ne payez qu’un pourcentage de ce que vous obtenez.",
+    "whyNow": [
+      "Des dizaines de milliards d’aides publiques sont mobilisées pour l’IA, la transition énergétique et la réindustrialisation, mais une grande partie des TPE et PME ne déposent jamais de dossier par méconnaissance ou manque de temps.",
+      "Les agents savent lire un appel à projets, vérifier l’éligibilité et rédiger un dossier argumenté à partir des documents de l’entreprise.",
+      "Les cabinets de subventions prennent 10 à 20 % de commission et refusent les petits dossiers, faute de rentabilité."
+    ],
+    "whyNotYet": "Les consultants en subventions travaillent au cas par cas, avec des équipes humaines ; les bases d’aides sont éparpillées et les critères changent en permanence. Un agent capable de trier, rédiger et suivre pour un coût marginal faible n’existait pas.",
+    "customer": {
+      "who": "TPE et PME de 5 à 250 salariés — artisans, commerces, start-up industrielles — qui investissent ou veulent se transformer.",
+      "trigger": "Avant un investissement (machine, recrutement, rénovation, numérique) ou après avoir entendu parler d’une aide sans savoir si elle s’applique."
+    },
+    "model": {
+      "lines": [
+        "Diagnostic — gratuit, carte des aides accessibles",
+        "Dossier accompagné — 15 % de la subvention obtenue",
+        "Veille en marque blanche — 39 $/mois pour les cabinets et les experts-comptables"
+      ],
+      "motion": "Partenariats avec les experts-comptables, les fédérations de branches et les réseaux de conseillers."
+    },
+    "math": {
+      "units": 1000,
+      "unitsLabel": "dossiers déposés par mois",
+      "rate": 1050,
+      "rateLabel": "$ de commission moyenne",
+      "share": "12 000 dossiers par an, soit environ 1 % des aides publiques versées chaque année aux entreprises françaises."
+    },
+    "months": 24,
+    "score": 84,
+    "moat": "La base des aides, des critères d’éligibilité et des dossiers gagnants, mise à jour en continu, et le réseau de relations avec les instructeurs.",
+    "competition": "Cabinets de consultants en subventions, experts-comptables, plateformes d’aides publiques : chers, centrés sur les grands dossiers, sans moteur de rédaction automatisé.",
+    "mvp": [
+      "Veille des aides nationales et régionales pour trois secteurs.",
+      "Diagnostic d’éligibilité en 10 minutes à partir de la liasse fiscale.",
+      "Génération du dossier et suivi de l’instruction avec rappels."
+    ],
+    "risks": [
+      "Les subventions sont versées après instruction, parfois 12 à 18 mois plus tard : la trésorerie doit tenir.",
+      "Les critères politiques peuvent changer brutalement et réduire le gisement d’aides."
+    ],
+    "twist": "Vendre les diagnostics gratuits aux experts-comptables en marque blanche : ils ouvrent la porte à des milliers de TPE et prennent une part de la commission."
+  },
+  {
+    "id": "21",
+    "slug": "friche",
+    "name": "Friche",
+    "type": "Site",
+    "format": "Place de marché",
+    "sector": "Commerce & immobilier",
+    "market": "B2B2C",
+    "year": 2027,
+    "tagline": "Le marché des locaux vides et des commerces qui n’ont pas les moyens d’attendre.",
+    "pitch": "Friche recense les locaux commerciaux vacants, boutiques éphémères, corners et emplacements improbables, puis les propose aux marques, artisans et créateurs qui veulent tester un lieu sans bail de dix ans. L’agent trouve le lieu, négocie les conditions, monte le dossier d’urbanisme et remplit le calendrier.",
+    "whyNow": [
+      "Les centres-villes comptent des millions de mètres carrés de locaux vacants, et les communes cherchent à les réactiver.",
+      "Le commerce itinérant et les boutiques éphémères explosent, portés par les marques nées en ligne et les créateurs.",
+      "Les agents savent croiser données de passage, loyers et réglementation pour proposer le bon emplacement du premier coup."
+    ],
+    "whyNotYet": "Les agences immobilières commerciales défendent les baux longs, et les plateformes de locaux éphémères restent des annuaires sans accompagnement. Il manquait un agent qui négocie, vérifie les règles et remplit le calendrier.",
+    "customer": {
+      "who": "Marques en ligne, créateurs, artisans et restaurateurs qui veulent tester un point de vente pendant 1 à 6 mois.",
+      "trigger": "Avant une période forte (fêtes, été), un lancement de produit ou une envie de tester une ville."
+    },
+    "model": {
+      "lines": [
+        "Découverte — 340 $/mois, accès aux lieux et négociation",
+        "Marque — 690 $/mois, dossier d’urbanisme et planning",
+        "Commission — 8 % du loyer sur les boutiques éphémères"
+      ],
+      "motion": "Partenariats avec les mairies, les foncières, les agences de retail et les marques nées en ligne."
+    },
+    "math": {
+      "units": 3100,
+      "unitsLabel": "marques abonnées",
+      "rate": 340,
+      "rateLabel": "$/mois",
+      "share": "≈ 2 % des 150 000 marques et artisans qui testent un point de vente en Europe chaque année."
+    },
+    "months": 30,
+    "score": 76,
+    "moat": "Le catalogue de lieux négociables, l’historique de performance par emplacement et les relations avec les mairies.",
+    "competition": "Agences commerciales, plateformes de pop-up stores, annuaires de locaux vacants : aucun n’orchestre la recherche, l’urbanisme et l’installation clé en main.",
+    "mvp": [
+      "Catalogue de 300 locaux éphémères dans deux métropoles.",
+      "Simulateur de rentabilité par emplacement à partir des données de passage.",
+      "Dossier de changement d’usage pré-rempli."
+    ],
+    "risks": [
+      "Chaque commune a ses règles d’urbanisme et de changement d’usage : la standardisation est difficile.",
+      "Le modèle dépend des propriétaires acceptant les durées courtes."
+    ],
+    "twist": "Travailler avec les mairies qui veulent redynamiser leur centre-ville : elles deviennent le premier canal d’approvisionnement en locaux."
+  },
+  {
+    "id": "22",
+    "slug": "droits",
+    "name": "Droits",
+    "type": "Site",
+    "format": "Registre & place de marché",
+    "sector": "Création & IA",
+    "market": "B2B2C",
+    "year": 2027,
+    "tagline": "La société de gestion des droits de votre voix, de votre visage et de votre style.",
+    "pitch": "Droits permet aux comédiens, créateurs, mannequins et musiciens d’enregistrer leur voix, leur visage ou leur signature stylistique, de fixer leurs conditions et leurs prix, puis de laisser les studios licencier leur double numérique. Chaque utilisation est tracée, plafonnée et payée ; les usages non autorisés sont détectés et signalés.",
+    "whyNow": [
+      "Les studios peuvent cloner une voix ou un visage en quelques minutes, et l’AI Act européen impose désormais de la transparence sur les contenus synthétiques.",
+      "Les acteurs et doubleurs américains ont obtenu des garde-fous contractuels, mais les indépendants européens n’ont aucun guichet pour monétiser leur image.",
+      "Les modèles de détection et de tatouage numérique (C2PA) permettent de suivre un contenu généré et de retrouver la licence."
+    ],
+    "whyNotYet": "Les bourses de voix existent chez quelques plateformes, et les syndicats négocient des accords cadres, mais aucun registre indépendant ne gère à la fois le consentement, les prix, la traçabilité et les recours pour tous les métiers de la création.",
+    "customer": {
+      "who": "Comédiens, doubleurs, mannequins, musiciens et créateurs ; studios, marques et agences qui veulent utiliser des doubles numériques sans risque juridique.",
+      "trigger": "Quand une marque ou un studio demande à utiliser leur image ou leur voix générée, ou quand ils découvrent un usage non autorisé."
+    },
+    "model": {
+      "lines": [
+        "Créateur — inscription gratuite, 10 % de commission sur les licences",
+        "Studio — 15 % de commission, tableau de bord et conformité",
+        "Marque — 29 $/mois pour la détection d’usages non autorisés"
+      ],
+      "motion": "Partenariats avec les syndicats d’artistes, les agences de talents et les organisations professionnelles du cinéma et de la publicité."
+    },
+    "math": {
+      "units": 7000000,
+      "unitsLabel": "$ de licences par mois",
+      "rate": 0.15,
+      "rateLabel": "de commission",
+      "share": "7 M$ de licences mensuelles, soit ≈ 3 % du marché mondial de la licence d’image et de voix à horizon 2029."
+    },
+    "months": 36,
+    "score": 86,
+    "moat": "Le registre des consentements et des licences, et la base d’empreintes vocales et visuelles qui permet de tracer chaque utilisation.",
+    "competition": "Bourses de voix propriétaires, agents d’artistes, syndicats : personne n’offre de registre indépendant, multi-studio, avec recours.",
+    "mvp": [
+      "Enrôlement vocal et visuel avec conditions et grille tarifaire.",
+      "Contrats de licence générés et journalisés pour les studios.",
+      "Détection d’usages non autorisés sur les principales plateformes."
+    ],
+    "risks": [
+      "Les plateformes d’IA peuvent imposer leurs propres conditions et court-circuiter le registre.",
+      "La détection d’usages non autorisés reste imparfaite et les recours juridiques sont longs."
+    ],
+    "twist": "Commencer par les doubleurs et les comédiens de doublage : c’est le métier le plus directement menacé, donc le plus motivé à s’organiser."
+  },
+  {
+    "id": "23",
+    "slug": "fait-main",
+    "name": "Fait Main",
+    "type": "Site",
+    "format": "Place de marché",
+    "sector": "Artisanat & création",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "Le marché de ce qui est vraiment fait par des humains.",
+    "pitch": "Fait Main est un marché de créateurs, d’artisans et de prestataires dont le travail est certifié sans génération artificielle : portraits, discours, faire-part, musique pour un mariage, objets, retouches, gâteaux, décorations. Chaque prestation est signée, tracée et vérifiée ; les clients qui cherchent du vrai savent exactement ce qu’ils achètent.",
+    "whyNow": [
+      "La défiance envers les contenus synthétiques devient un moteur d’achat : en 2027, « fait par un humain » est un argument de vente.",
+      "Les labels et certificats de provenance (C2PA, Not By AI) existent, mais aucun marché ne les transforme en commandes.",
+      "Les créateurs indépendants perdent de la visibilité au milieu des contenus générés et cherchent des canaux de confiance."
+    ],
+    "whyNotYet": "Les plateformes de services et d’artisanat sont envahies par les offres générées par IA, et les labels restent déclaratifs. Un marché avec vérification du processus de production, adapté aux commandes personnelles, n’existe pas.",
+    "customer": {
+      "who": "Particuliers et entreprises qui achètent des créations ou des prestations pour des moments importants (mariage, naissance, deuil, cadeau, événement) et refusent l’IA.",
+      "trigger": "À l’approche d’un événement, quand l’offre standard paraît interchangeable et que le client veut quelque chose de vrai."
+    },
+    "model": {
+      "lines": [
+        "Commission — 15 % sur chaque prestation",
+        "Abonnement créateur — 19 $/mois pour la vitrine et le badge vérifié",
+        "Entreprises — 99 $/mois pour des commandes récurrentes certifiées"
+      ],
+      "motion": "Partenariats avec les wedding planners, les mairies, les écoles et les médias locaux ; campagne « fait main »."
+    },
+    "math": {
+      "units": 7200000,
+      "unitsLabel": "$ de commandes par mois",
+      "rate": 0.15,
+      "rateLabel": "de commission",
+      "share": "≈ 6 000 prestations à 1 200 $ par mois, soit une infime part du marché européen des services créatifs."
+    },
+    "months": 30,
+    "score": 80,
+    "moat": "La communauté de créateurs vérifiés et le protocole de preuve de fabrication humaine, qui devient la référence du label.",
+    "competition": "Plateformes de services (Fiverr, Malt), places de marché d’artisanat (Etsy), agences de wedding planners : aucune ne certifie l’absence d’IA dans la production.",
+    "mvp": [
+      "Vitrine et badge « fait main » avec vérification par appel vidéo.",
+      "Commande, paiement et messagerie pour trois catégories : discours, portraits, musique.",
+      "Lancement sur une seule ville avec 100 créateurs."
+    ],
+    "risks": [
+      "La vérification humaine ne passe pas à l’échelle sans coût.",
+      "Les plateformes généralistes peuvent lancer leur propre label et capter la demande."
+    ],
+    "twist": "Commencer par les discours et les cérémonies : le client a peur d’un texte générique généré par IA, et le délai court crée l’urgence."
+  },
+  {
+    "id": "24",
+    "slug": "carton",
+    "name": "Carton",
+    "type": "Site",
+    "format": "Plateforme de service",
+    "sector": "Déménagement",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "Le déménagement de A à Z, piloté par un agent.",
+    "pitch": "Carton prend tout en charge : il cherche le logement, planifie la date, résilie les contrats, transfère les écoles et les abonnements, compare les déménageurs, réserve le stationnement et suit les cartons. Vous recevez un planning, un budget fermé et un interlocuteur unique ; le jour J, tout est prêt.",
+    "whyNow": [
+      "Un déménagement implique en moyenne une quinzaine de démarches et une dizaine de fournisseurs, tous joignables par formulaire ou par téléphone.",
+      "Les agents savent comparer des devis, négocier des créneaux et remplir des formulaires de résiliation à votre place.",
+      "Les services de déménagement en ligne ont numérisé les devis, mais laissent toute la coordination à la charge du client."
+    ],
+    "whyNotYet": "Les comparateurs de déménageurs et les checklists administratives sont des outils ponctuels ; aucun service ne prend la responsabilité de l’ensemble du déménagement avec un budget garanti.",
+    "customer": {
+      "who": "Ménages qui déménagent pour un nouveau travail, un achat ou une séparation, à plus de 50 km, et n’ont pas le temps de coordonner.",
+      "trigger": "À la signature du bail ou de l’acte de vente, quand la date tombe dans six semaines."
+    },
+    "model": {
+      "lines": [
+        "Essentiel — 300 $ par déménagement, coordination complète",
+        "Confort — 590 $, avec recherche de logement et devis négociés",
+        "Partenaires — 12 % de commission sur les déménageurs et les services recommandés"
+      ],
+      "motion": "Partenariats avec les agences immobilières, les courtiers et les employeurs qui accompagnent la mobilité."
+    },
+    "math": {
+      "units": 3500,
+      "unitsLabel": "déménagements par mois",
+      "rate": 300,
+      "rateLabel": "$ de marge par dossier",
+      "share": "≈ 3 % des 1,4 million de déménagements annuels en France."
+    },
+    "months": 24,
+    "score": 82,
+    "moat": "Le réseau de déménageurs notés et le moteur de coordination des démarches, qui devient plus rapide et moins cher à chaque dossier.",
+    "competition": "Comparateurs de devis, services de cartons et de garde-meuble, checklists en ligne : aucun n’orchestre l’ensemble avec un budget ferme.",
+    "mvp": [
+      "Plan personnalisé et budget fermé en 5 minutes.",
+      "Résiliation et transfert des douze contrats les plus fréquents.",
+      "Sélection et réservation de trois déménageurs comparés."
+    ],
+    "risks": [
+      "La coordination humaine reste lourde sur les cas complexes, ce qui comprime la marge.",
+      "Une erreur de résiliation ou un retard de déménageur peut coûter cher en dédommagement."
+    ],
+    "twist": "Se brancher sur les agences immobilières : au moment de la signature du bail, le futur locataire a déjà la tête ailleurs et accepte volontiers le service."
+  }
+]

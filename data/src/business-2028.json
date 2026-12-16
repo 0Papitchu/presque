@@ -1,0 +1,410 @@
+[
+  {
+    "id": "41",
+    "slug": "rechange",
+    "name": "Rechange",
+    "type": "Business",
+    "format": "Micro-usine de refabrication",
+    "sector": "Industrie & maintenance",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "La pièce introuvable redevient une pièce neuve, en dix jours.",
+    "pitch": "Rechange refabrique les pièces détachées que plus personne ne fabrique : le client envoie une photo, un plan ou la cote de la pièce cassée, l’IA reconstruit un modèle CAO, un ingénieur le vérifie, puis un atelier local l’imprime en métal ou l’usine. Chaque référence est scannée, mesurée et documentée, du chariot d’aéroport au réducteur d’une ligne d’embouteillage.",
+    "whyNow": [
+      "Des millions de machines tournent avec des pièces dont le fabricant a arrêté la production ; le réapprovisionnement dépasse souvent six mois.",
+      "Les scanners portatifs et la CAO générative reconstruisent une pièce à partir de quelques photos et de deux cotes en quelques heures.",
+      "L’impression métal et l’usinage numérique permettent de produire à l’unité, sans moule ni minimum de commande, chez des ateliers locaux."
+    ],
+    "whyNotYet": "Les imprimeurs 3D et les usineurs travaillent sur un fichier fourni par le client, et les fabricants d’origine refusent de rouvrir une série pour dix pièces. Personne n’assemblait la numérisation, la vérification par un ingénieur et la conformité au même endroit.",
+    "customer": {
+      "who": "Responsables maintenance d’usines, de flottes et d’équipements sous pression qui ne trouvent plus une pièce chez le fabricant d’origine.",
+      "trigger": "Un arrêt de ligne annoncé, un devis d’origine à six mois, ou un stock qui se vide sur une machine obsolète."
+    },
+    "model": {
+      "lines": [
+        "Standard — 750 $/mois, 3 pièces refabriquées, CAO et contrôle inclus",
+        "Usine — 1 490 $/mois, 8 pièces et licences de fichiers",
+        "Ponctuel — 390 $ par pièce hors abonnement"
+      ],
+      "motion": "Vente directe aux responsables maintenance des usines de 50 à 500 salariés et partenariats avec les intégrateurs de maintenance."
+    },
+    "math": {
+      "units": 1400,
+      "unitsLabel": "clients professionnels abonnés",
+      "rate": 750,
+      "rateLabel": "$/mois",
+      "share": "≈ 0,5 % des 300 000 sites industriels européens de plus de 20 salariés, cible des pièces arrêtées."
+    },
+    "months": 36,
+    "score": 85,
+    "moat": "Le catalogue des pièces refabriquées, avec leurs mesures, matières et durées de vie, qui permet de ressortir une référence en heures.",
+    "competition": "Usineurs et imprimeurs 3D à façon, ateliers de rétro-ingénierie, stocks d’occasion, services du fabricant : chacun traite une étape, aucun n’assemble mesure, CAO, production et garantie.",
+    "mvp": [
+      "Pièce photographiée, CAO validée par un ingénieur sous 72 heures.",
+      "Production pilote de 30 pièces dans trois ateliers partenaires.",
+      "Dossier de conformité par pièce : matière, dimensions, tolérances, essais."
+    ],
+    "risks": [
+      "Certaines pièces engagent la sécurité ou la garantie constructeur : contrôle qualité et assurances stricts obligatoires.",
+      "Le modèle exige un flux régulier de demandes : à faible volume, la marge à l’unité ne tient pas."
+    ],
+    "twist": "Viser les pièces qui immobilisent une ligne de production, pas les objets de collection : quand l’arrêt coûte 10 000 $ l’heure, la pièce à 400 $ ne se négocie pas."
+  },
+  {
+    "id": "42",
+    "slug": "bouclier",
+    "name": "Bouclier",
+    "type": "Business",
+    "format": "MGA & audit",
+    "sector": "Assurance & IA",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "L’assurance des erreurs que commettent vos agents IA.",
+    "pitch": "Bouclier couvre et audite les dommages causés par les agents autonomes des entreprises : devis erroné, virement au mauvais fournisseur, donnée confidentielle publiée, promesse tenue par un chatbot. Le service audite les systèmes, fixe plafonds et franchises, place les risques auprès d’assureurs partenaires et gère les sinistres avec des experts techniques et juridiques.",
+    "whyNow": [
+      "Les agents ont désormais accès aux fichiers, à la messagerie et aux paiements ; les erreurs ne viennent plus d’un clavier mais d’une chaîne d’outils.",
+      "L’AI Act européen impose une gouvernance des risques aux systèmes autonomes, et les directions juridiques cherchent une couverture opposable.",
+      "Les assureurs classiques hésitent à tarifer ce risque ; des MGA outillés par l’audit technique savent maintenant le mesurer et le garantir."
+    ],
+    "whyNotYet": "Les responsabilités civiles du numérique et les cyber-assurances couvrent les fuites de données, pas les actes d’un agent. Il a fallu que les modèles lisent une architecture logicielle et un journal d’exécution pour qu’un auditeur, puis un assureur, acceptent de garantir ces fautes.",
+    "customer": {
+      "who": "Directions juridiques, achats et informatique d’entreprises de 50 à 2 000 salariés qui déploient des agents IA sur des tâches clients ou financières.",
+      "trigger": "Avant la mise en production d’un agent, ou après un incident ayant abîmé la relation avec un client."
+    },
+    "model": {
+      "lines": [
+        "Audit technique — 490 $/mois, cartographie et plan de contrôle",
+        "Couverture — 650 $/mois, 2 M$ de plafond et 5 000 $ de franchise",
+        "Courtage — 9 % des primes placées, tarif ajusté au cas par cas"
+      ],
+      "motion": "Partenariats avec les cabinets d’avocats spécialisés et les intégrateurs d’IA, puis vente directe aux entreprises qui lancent un agent."
+    },
+    "math": {
+      "units": 1600,
+      "unitsLabel": "entreprises abonnées",
+      "rate": 650,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 160 000 entreprises européennes de plus de 50 salariés qui mettront des agents en production d’ici 2029."
+    },
+    "months": 36,
+    "score": 86,
+    "moat": "La base des incidents déclarés, des fautes écartées et des plafonds acceptés par type d’agent, qui devient le barème de référence des assureurs.",
+    "competition": "Courtiers et assureurs cyber, cabinets d’audit technique, éditeurs de plateformes d’agents : la couverture financière et la gestion des sinistres manquent, faute d’auditeurs.",
+    "mvp": [
+      "Audit d’un agent en production : journal des actions, droits, scénarios de défaillance.",
+      "Police pilote avec un assureur partenaire sur 20 entreprises, plafond 2 M$.",
+      "Procédure de sinistre : constat, expertise, chiffrage et recours contre l’éditeur."
+    ],
+    "risks": [
+      "Le périmètre de la faute est mouvant : un juge peut hésiter entre l’utilisateur, l’éditeur et l’assureur.",
+      "Un premier sinistre retentissant peut fermer le marché sans limite claire ni fonds propres suffisants."
+    ],
+    "twist": "Commencer par les agents commerciaux et de service client, pas par les agents de code : le dommage est immédiat, visible et déjà chiffrable par les dirigeants."
+  },
+  {
+    "id": "43",
+    "slug": "transit",
+    "name": "Transit",
+    "type": "Business",
+    "format": "Commissionnaire de transport augmenté",
+    "sector": "Transport & logistique",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Chaque expédition traitée comme un dossier, pas comme un colis.",
+    "pitch": "Transit prend en charge les expéditions des PME qui exportent et importent : cotation, comparaison des transporteurs, documents de transport et de douane, créneaux, suivi de chaque lot, dossiers de litige. Un agent lit les factures et les incoterms, un déclarant douanier agréé signe, des transporteurs partenaires exécutent. La PME garde un interlocuteur unique et un coût total lisible.",
+    "whyNow": [
+      "Les PME exportatrices subissent des formalités douanières plus lourdes depuis le retour des contrôles et la multiplication des règles de reporting.",
+      "Les agents lisent un dossier d’expédition, détectent une taxe mal appliquée et comparent des cotations en quelques minutes.",
+      "Les grands commissionnaires visent les comptes globaux ; les petits transitaires restent sans logiciel de cotation et de suivi."
+    ],
+    "whyNotYet": "Les plateformes de fret vendent des transports à l’unité, et les logiciels de gestion équipent les grands chargeurs. Manquait un commissionnaire qui porte la responsabilité du dossier douanier et prend sa marge sur chaque expédition, sans exiger de la PME un service logistique interne.",
+    "customer": {
+      "who": "PME industrielles et e-commerçantes qui expédient entre 20 et 300 lots par mois vers l’Union européenne et le Royaume-Uni.",
+      "trigger": "Un envoi bloqué en douane, un devis qui varie de 30 % d’un transporteur à l’autre, ou l’arrivée d’un nouveau client à l’export."
+    },
+    "model": {
+      "lines": [
+        "Marge transport — 140 à 260 $ par expédition, moyenne 210 $, incluse dans le prix client",
+        "Marge douane — 90 $ par déclaration ou dossier",
+        "Cockpit — 149 $/mois, tableau de bord et preuves de livraison"
+      ],
+      "motion": "Partenariats avec les experts-comptables, les chambres de commerce et les éditeurs de logiciels de gestion, puis vente directe aux PME."
+    },
+    "math": {
+      "units": 5200,
+      "unitsLabel": "expéditions par mois",
+      "rate": 210,
+      "rateLabel": "$ de marge par expédition",
+      "share": "≈ 0,6 % des 900 000 expéditions export-import mensuelles des PME françaises, avec une base comparable en Europe du Sud."
+    },
+    "months": 30,
+    "score": 83,
+    "moat": "Le registre des tarifs réels par ligne, des documents acceptés et des litiges gagnés, qui rend les cotations suivantes plus justes.",
+    "competition": "Commissionnaires classiques, plateformes de fret, transitaires en ligne, logiciels de gestion : les grands visent les comptes à volume, les plateformes ne portent pas le dossier douanier.",
+    "mvp": [
+      "Cotation automatisée de deux routes, France-Allemagne et France-Royaume-Uni, marge intégrée.",
+      "Documents de transport et déclarations douanières validés par un déclarant agréé.",
+      "Suivi des lots et dossier de litige assisté, testés sur 100 expéditions."
+    ],
+    "risks": [
+      "Le commissionnaire reste responsable des avaries et des retards : un seul litige peut effacer la marge d’une expédition.",
+      "Le métier est réglementé et suppose des garanties financières et une assurance responsabilité : le lancement coûte cher."
+    ],
+    "twist": "Commencer par le dédouanement à l’import, là où les PME perdent le plus de temps et où la taxe mal calculée paie la prestation."
+  },
+  {
+    "id": "44",
+    "slug": "coupe",
+    "name": "Coupe",
+    "type": "Business",
+    "format": "Marque sur mesure sans stock",
+    "sector": "Mode & textile",
+    "market": "B2C",
+    "year": 2028,
+    "tagline": "Votre vêtement à vos mesures, sans essayage et sans boutique.",
+    "pitch": "Coupe vend des vêtements taillés aux mesures de chaque client, sans stock ni boutique : le client se filme avec son téléphone en suivant un guide, un agent extrait les cotes, un patronnier les vérifie, puis un atelier local partenaire coud à l’unité et expédie en dix jours. Chaque commande affine le profil de mesures et les retouches, si bien que la seconde pièce tombe mieux que la première.",
+    "whyNow": [
+      "La prise de mesures par vidéo et un avis de taille suffisent à approcher la coupe au centimètre près, avec un humain pour les cas difficiles.",
+      "Les ateliers européens ont des capacités sous-utilisées et acceptent la production à l’unité en dix jours, si les commandes sont régulières.",
+      "Le prêt-à-porter en ligne subit 25 à 40 % de retours qui ruinent les marges ; le sur mesure supprime une grande partie du problème."
+    ],
+    "whyNotYet": "Les marques de sur mesure classiques fonctionnent avec des boutiques, des essayages et des stocks de tissus, et les offres en ligne restent chères et lentes. La combinaison prise de mesures par téléphone, coupe validée par IA et ateliers locaux sans stock n’a été possible qu’avec les modèles de vision de 2027.",
+    "customer": {
+      "who": "Hommes et femmes de 25 à 55 ans qui achètent en ligne, trouvent rarement leur taille et veulent des pièces durables à un prix inférieur à celui d’une grande marque.",
+      "trigger": "Après deux retours de la même marque, ou avant un mariage, un entretien ou un voyage."
+    },
+    "model": {
+      "lines": [
+        "Chemise sur mesure — 119 $, marge 30 $, 70 % des commandes",
+        "Pantalon — 159 $, marge 42 $",
+        "Costume — 390 $, marge 95 $"
+      ],
+      "motion": "Publicité sur les requêtes « chemise sur mesure » et partenariats avec les ateliers de retouche, les coiffeurs et les loueurs de costumes."
+    },
+    "math": {
+      "units": 35000,
+      "unitsLabel": "commandes par mois",
+      "rate": 30,
+      "rateLabel": "$ de marge par commande",
+      "share": "≈ 0,5 % du marché européen de la mode sur mesure, estimé à 12 Md$."
+    },
+    "months": 30,
+    "score": 81,
+    "moat": "Le profil de mesures et de préférences de chaque client, et le carnet d’ateliers capables de tenir des délais courts, deux actifs difficiles à copier.",
+    "competition": "Marques de sur mesure à boutiques, tailleurs en ligne, services de retouche, prêt-à-porter : les premières sont chères et lentes, les plateformes de mesure n’ont pas de production propre.",
+    "mvp": [
+      "Prise de mesures guidée par vidéo, fiche validée par un patronnier.",
+      "Trois ateliers partenaires en Europe et un seul vêtement d’abord : la chemise.",
+      "Retouche gratuite et recyclage des pièces non conformes."
+    ],
+    "risks": [
+      "La qualité se juge au corps : un taux de retours élevé suffit à détruire la confiance.",
+      "Les ateliers partenaires ont des capacités limitées et des prix volatils ; la marge par commande reste mince."
+    ],
+    "twist": "Commencer par la chemise d’entretien, jamais par le costume : la pièce est simple, portée chaque semaine, et le client en recommande six par an une fois la coupe trouvée."
+  },
+  {
+    "id": "45",
+    "slug": "brigade",
+    "name": "Brigade",
+    "type": "Business",
+    "format": "Flotte de robots partagée",
+    "sector": "Robotique & services",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Les robots de service, sans achat et sans technicien.",
+    "pitch": "Brigade met à disposition de plusieurs PME une flotte de robots de service partagée : nettoyage des sols, inventaire des rayons, livraison interne de pièces. Les robots arrivent par groupes sur un site, travaillent quelques heures, sont rechargés et entretenus par l’équipe Brigade, et un agent répartit les tournées, surveille les blocages et alerte un technicien humain. Le client paie un abonnement, pas une machine.",
+    "whyNow": [
+      "Les robots de nettoyage, d’inventaire et de convoyage tiennent plusieurs heures d’autonomie, mais leur achat et leur maintenance font reculer les PME.",
+      "Un même robot peut servir trois ou quatre clients dans une zone de 30 km : la mutualisation ramène le coût sous celui d’un temps partiel.",
+      "Les logiciels multi-sites planifient une tournée, déclenchent une recharge et réaffectent un robot en panne sans personnel dédié."
+    ],
+    "whyNotYet": "Les intégrateurs vendent des robots aux grands comptes, et les loueurs facturent à la journée avec un technicien à demeure. Un abonnement mensuel pour des PME, avec flotte partagée et supervision à distance, ne tenait pas économiquement avant la baisse du coût des capteurs et la fiabilité des modèles d’évitement.",
+    "customer": {
+      "who": "PME de 20 à 200 salariés — supermarchés indépendants, cliniques, hôtels, logisticiens, usines — qui manquent de personnel de nettoyage ou de manutention.",
+      "trigger": "Un poste vacant non pourvu, un inventaire à passer ou une surface qui dépasse ce que l’équipe peut couvrir."
+    },
+    "model": {
+      "lines": [
+        "Atelier — 490 $/mois, un robot partagé 12 heures par semaine",
+        "Site — 990 $/mois, deux robots et 40 heures, la formule moyenne",
+        "À la demande — 190 $ par jour-robot"
+      ],
+      "motion": "Vente directe par zone, un commercial par métropole, et partenariats avec les franchises de nettoyage et les gestionnaires de parcs d’activité."
+    },
+    "math": {
+      "units": 1050,
+      "unitsLabel": "PME abonnées",
+      "rate": 990,
+      "rateLabel": "$/mois",
+      "share": "≈ 1 % des 100 000 PME de services et de distribution de plus de 20 salariés en France, et ≈ 0,2 % en Europe."
+    },
+    "months": 36,
+    "score": 77,
+    "moat": "Les données d’usage par site (surfaces, horaires, incidents) et le maillage de techniciens et de pièces détachées dans chaque zone.",
+    "competition": "Intégrateurs et fabricants de robots, sociétés de nettoyage, loueurs de matériel : les premiers vendent aux grands comptes, les autres n’ont ni flotte autonome ni supervision continue.",
+    "mvp": [
+      "Six robots et deux techniciens dans une seule métropole.",
+      "Supervision à distance avec détection de blocage et intervention sous quatre heures.",
+      "Contrats pilotes avec trois PME : sol, inventaire, convoyage."
+    ],
+    "risks": [
+      "Un robot en panne ou un accident sur site engage la responsabilité et le coût du remplacement.",
+      "La maintenance et la logistique pèsent sur la marge si la flotte est trop dispersée."
+    ],
+    "twist": "Commencer par les inventaires de nuit dans les supermarchés indépendants : le robot ne remplace personne, il fait un travail que les équipes détestent et que les directions reportent depuis des années."
+  },
+  {
+    "id": "46",
+    "slug": "vo",
+    "name": "VO",
+    "type": "Business",
+    "format": "Studio de doublage",
+    "sector": "Médias & audiovisuel",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Le doublage multilingue, avec des voix humaines payées à chaque usage.",
+    "pitch": "VO est un studio de doublage multilingue qui clone et adapte des voix avec le consentement de comédiens licenciés, payés à chaque minute livrée et à chaque réutilisation. Le service découpe une vidéo en répliques, l’IA adapte le texte et la durée, un comédien ou une voix autorisée enregistre, un directeur artistique valide le ton. Chaque piste porte un certificat de droits.",
+    "whyNow": [
+      "Les modèles de traduction et de clonage vocal doublent correctement la formation, le marketing ou les séries, mais les marques exigent des voix consentantes et des droits clairs.",
+      "L’AI Act européen impose d’indiquer qu’un contenu est généré et de tracer l’origine des voix, ce qui disqualifie les bibliothèques sans contrat.",
+      "Les studios manquent de comédiens pour un marché qui demande toujours plus de langues et de formats courts."
+    ],
+    "whyNotYet": "Les plateformes de doublage automatique utilisent des voix synthétiques génériques, et les studios classiques ne vendent que des journées de comédiens. Un studio qui combine clonage consenti, paiement à l’usage et traçabilité des droits n’existait pas, faute d’outils d’empreinte et de contrats normalisés.",
+    "customer": {
+      "who": "Producteurs, éditeurs de formation, plateformes vidéo et marques qui diffusent des contenus dans plus de quatre langues.",
+      "trigger": "Le lancement d’une campagne dans un nouveau pays, ou le refus d’une plateforme de diffuser une voix sans autorisation."
+    },
+    "model": {
+      "lines": [
+        "Doublage — 25 $/minute livrée, comédien licencié payé à l’usage",
+        "Clonage de voix consenti — 49 $/mois par voix, plafonné à 200 minutes",
+        "Adaptation et sous-titrage — 8 $/minute"
+      ],
+      "motion": "Partenariats avec les agences de production, les studios de formation en ligne et les festivals ; vente directe aux plateformes qui localisent des catalogues."
+    },
+    "math": {
+      "units": 42000,
+      "unitsLabel": "minutes livrées par mois",
+      "rate": 25,
+      "rateLabel": "$ par minute",
+      "share": "≈ 0,3 % du marché mondial de la localisation audiovisuelle, estimé à 4 Md$ à horizon 2030."
+    },
+    "months": 30,
+    "score": 80,
+    "moat": "Le registre des voix licenciées et des usages, avec certificats de droits, et la mémoire de ton des comédiens, qui rassurent les acheteurs et protègent les ayants droit.",
+    "competition": "Studios de doublage traditionnels, plateformes automatiques, bibliothèques de voix de synthèse, agences de localisation : les unes vendent du temps de studio, les autres des voix sans historique de consentement.",
+    "mvp": [
+      "Enrôlement de 30 comédiens avec contrat de clonage et paiement à l’usage.",
+      "Doublage d’une série courte en trois langues, certificat de droits par piste.",
+      "Tableau de bord des usages et alerte en cas de dépassement de licence."
+    ],
+    "risks": [
+      "Un comédien peut retirer son consentement ou contester l’usage d’un clone : contrats clairs et procédure de retrait obligatoires.",
+      "Les géants de la vidéo peuvent intégrer le doublage automatique et capter une partie du volume."
+    ],
+    "twist": "Commencer par les contenus de formation et les films d’entreprise : les budgets sont plus petits, les délais courts, et personne n’y exige les cachets d’un doublage de cinéma."
+  },
+  {
+    "id": "47",
+    "slug": "moisson",
+    "name": "Moisson",
+    "type": "Business",
+    "format": "Atelier de collecte de données",
+    "sector": "Données & robotique",
+    "market": "B2B",
+    "year": 2028,
+    "tagline": "Les gestes humains qui manquent aux robots, filmés et vendus à l’heure.",
+    "pitch": "Moisson installe et anime des ateliers de collecte de données gestuelles : capteurs portatifs, gants instrumentés, caméras et protocoles de manipulation. Des opérateurs formés répètent chaque geste dans les conditions demandées (plier, visser, verser, saisir), et l’atelier livre des données labellisées et vérifiées. Les laboratoires et les industriels y trouvent ce qu’ils ne peuvent pas filmer seuls.",
+    "whyNow": [
+      "Les humanoïdes et les bras manipulateurs ont besoin de milliers d’heures de gestes humains pour apprendre, et les données du web ne suffisent pas.",
+      "Caméras et gants de capture coûtent quelques centaines de dollars, et les modèles de vision annotent une scène, ce qui rend la collecte industrialisable.",
+      "Les fabricants de robots et les laboratoires licencient des jeux de données, mais sans atelier dédié chaque collecte repart de zéro."
+    ],
+    "whyNotYet": "Les équipes de recherche filment leurs propres gestes, en petit nombre, avec des protocoles différents et des autorisations incertaines. Un atelier capable de produire en série, de documenter les conditions et de céder des droits d’usage n’existait pas, faute d’annotation fiable et de consentement standardisé.",
+    "customer": {
+      "who": "Laboratoires de robotique, fabricants d’humanoïdes, industriels qui entraînent des bras ou des exosquelettes, et éditeurs de modèles de manipulation.",
+      "trigger": "Un modèle qui échoue sur une tâche de manipulation, ou un contrat qui exige des données de gestes sous licence."
+    },
+    "model": {
+      "lines": [
+        "Atelier d’accès — 12 000 $/mois, 20 heures de collecte, données brutes",
+        "Jeu dédié — 24 000 $/mois, protocole sur mesure, 60 heures et annotation",
+        "Licence — 60 000 $/mois pour un jeu exclusif et un droit d’usage mondial"
+      ],
+      "motion": "Vente directe aux équipes de recherche et aux fabricants de robots, présence dans les salons de robotique et partenariats avec les laboratoires universitaires pour recruter les opérateurs."
+    },
+    "math": {
+      "units": 45,
+      "unitsLabel": "laboratoires et industriels abonnés",
+      "rate": 24000,
+      "rateLabel": "$/mois",
+      "share": "≈ 3 % des 1 500 laboratoires et industriels européens qui entraînent des modèles de manipulation."
+    },
+    "months": 36,
+    "score": 82,
+    "moat": "La bibliothèque de gestes déjà capturés, avec conditions et licences, et le réseau d’opérateurs formés à plusieurs protocoles.",
+    "competition": "Équipes internes des laboratoires, sociétés de recrutement, plateformes d’annotation : aucune n’a d’atelier physique pour varier objets, prises et conditions, ni de garantie sur l’usage.",
+    "mvp": [
+      "Atelier pilote avec gants, caméras et un protocole de prise et de pose.",
+      "20 000 gestes annotés, livrés avec conditions de captation et licence.",
+      "Trois clients pilotes : un laboratoire, un fabricant de bras, un industriel."
+    ],
+    "risks": [
+      "Les protocoles varient fortement d’un laboratoire à l’autre : l’atelier peut passer son temps à réécrire ses procédures.",
+      "Les opérateurs doivent être bien payés et consentir : sans attention, le recrutement devient le facteur limitant."
+    ],
+    "twist": "Commencer par les gestes de la vie quotidienne (plier, verser, ouvrir) : les fabricants d’humanoïdes paient très cher les données les plus banales, car elles sont les plus difficiles à collecter."
+  },
+  {
+    "id": "48",
+    "slug": "renov",
+    "name": "Rénov",
+    "type": "Business",
+    "format": "Entreprise de rénovation augmentée",
+    "sector": "Construction & rénovation",
+    "market": "B2C/B2B",
+    "year": 2028,
+    "tagline": "La rénovation énergétique tenue comme un chantier, pas comme un dossier.",
+    "pitch": "Rénov prend en charge la rénovation énergétique d’un logement ou d’un petit bâtiment : audit, plan de travaux, dossier d’aides, choix et coordination des artisans certifiés, suivi du chantier, réception. Un agent rédige le dossier et vérifie les devis, un conducteur de travaux humain passe sur site, les artisans partenaires exécutent. Le client paie un prix ferme et reçoit un chantier documenté.",
+    "whyNow": [
+      "Les aides à la rénovation énergétique changent de règles et de guichets chaque année, et les ménages renoncent souvent avant le devis.",
+      "Les modèles de vision lisent un devis, comparent les postes et repèrent les travaux mal chiffrés, tandis que les photos de chantier s’horodatent.",
+      "Les artisans qualifiés ont un carnet de commandes par intermittence : qui leur apporte des chantiers réguliers obtient des prix et des délais tenus."
+    ],
+    "whyNotYet": "Les plateformes de mise en relation envoient trois devis et laissent le client seul, et les entreprises générales se concentrent sur les gros chantiers. Personne n’assumait la maîtrise d’œuvre complète, avec un prix ferme et la gestion des aides, pour des rénovations de 10 000 à 40 000 $.",
+    "customer": {
+      "who": "Propriétaires de maisons et d’appartements anciens, et petits bailleurs, qui veulent réduire la facture d’énergie sans gérer sept interlocuteurs.",
+      "trigger": "Une étiquette DPE à faire remonter, une chaudière à remplacer, ou la location d’un logement classé passoire thermique."
+    },
+    "model": {
+      "lines": [
+        "Chantier clé en main — 800 $ de marge, panier moyen 18 000 $",
+        "Audit et dossier d’aides — 290 $ par dossier, déduit si le chantier est confié",
+        "Suivi de chantier — 149 $/mois pour les bailleurs multi-lots"
+      ],
+      "motion": "Partenariats avec les agences immobilières, les courtiers et les notaires, et référencement local sur les requêtes « rénovation énergétique »."
+    },
+    "math": {
+      "units": 1350,
+      "unitsLabel": "chantiers par mois",
+      "rate": 800,
+      "rateLabel": "$ de marge par chantier",
+      "share": "≈ 2 % des 800 000 rénovations énergétiques annuelles réalisées en France, à horizon 2030."
+    },
+    "months": 30,
+    "score": 83,
+    "moat": "Le réseau d’artisans notés par type de chantier, la base des devis comparés et l’historique des aides obtenues, qui affinent les chiffrages.",
+    "competition": "Plateformes de mise en relation, entreprises générales, guichets publics et courtiers en travaux : les unes vendent des contacts, les autres des chantiers complets, aucune ne pilote aides et chantier à prix ferme.",
+    "mvp": [
+      "Audit photo, pré-chiffrage et liste d’aides dans une seule offre.",
+      "Dossier de chantier avec devis comparés et artisans certifiés sur 50 maisons.",
+      "Suivi photo du chantier et réception assistée avec réserves."
+    ],
+    "risks": [
+      "Un retard ou une malfaçon engage l’entreprise et peut coûter plusieurs fois la marge d’un dossier.",
+      "Les règles d’aides et de certification changent souvent : la base doit être mise à jour en permanence."
+    ],
+    "twist": "Entrer par les bailleurs et les agences immobilières : les passoires thermiques ne se louent plus, et le propriétaire a une échéance plus qu’une envie de travaux."
+  }
+]

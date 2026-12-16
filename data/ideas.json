@@ -1,0 +1,2450 @@
+[
+ {
+  "id": "01",
+  "slug": "contre-enquete",
+  "name": "Contre-Enquête",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Assurance",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "L’expert d’assurance qui travaille enfin pour vous.",
+  "pitch": "Un accident, un dégât des eaux, un vol : vous filmez les dégâts avec votre téléphone, l’app reconstitue un dossier d’expertise contradictoire (photos datées, chiffrage des pièces et de la main-d’œuvre, clauses du contrat) et le compare à l’offre de l’assureur. Si l’écart est injustifié, elle rédige la contestation et suit la médiation jusqu’à l’indemnisation.",
+  "whyNow": [
+   "Les modèles de vision savent chiffrer des dommages à partir d’une simple vidéo et retrouver les pièces au prix du marché.",
+   "Les assureurs généralisent leurs propres experts algorithmiques : le particulier a désormais besoin d’une contre-expertise de même niveau.",
+   "La médiation de l’assurance et les recours en ligne sont accessibles, mais restent illisibles pour le grand public."
+  ],
+  "whyNotYet": "Jusqu’en 2026, chiffrer automatiquement un sinistre depuis un smartphone exigeait un expert humain derrière chaque dossier. Les modèles multimodaux de 2027 le font pour quelques centimes, avec un humain en renfort sur les cas complexes.",
+  "customer": {
+   "who": "Automobilistes et propriétaires assurés (auto, multirisque habitation) qui contestent une offre d’indemnisation.",
+   "trigger": "Après un sinistre, au moment où l’assureur propose une indemnité jugée trop basse ou refuse une garantie."
+  },
+  "model": {
+   "lines": [
+    "Protection — 14 $/mois, sinistres illimités",
+    "Contre-expertise ponctuelle — 79 $ par dossier",
+    "Option recours — 15 % de l’indemnité supplémentaire obtenue"
+   ],
+   "motion": "Ciblage des recherches « assurance ne veut pas payer » et partenariats avec les garages et les experts d’assuré indépendants."
+  },
+  "math": {
+   "units": 78000,
+   "unitsLabel": "abonnés",
+   "rate": 14,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,3 % des 30 millions de ménages français, ou 1 % du marché européen à horizon 2029."
+  },
+  "months": 24,
+  "score": 84,
+  "moat": "La base des offres initiales, des contre-chiffrages et des issues de médiation, qui affine le moteur d’estimation sinistre par sinistre.",
+  "competition": "Les cabinets d’experts d’assuré et les services type AirHelp interviennent après coup, sans outil grand public ; les comparateurs d’assurance restent sur la vente de contrats.",
+  "mvp": [
+   "Chiffrage guidé par vidéo sur trois sinistres types : dégât des eaux, choc auto, vol.",
+   "Générateur de courrier de contestation relu par un expert partenaire.",
+   "Test sur 200 sinistres réels avec mesure du gain moyen obtenu."
+  ],
+  "risks": [
+   "Les assureurs peuvent durcir leurs conditions de preuve ou contester la valeur du chiffrage.",
+   "L’acquisition coûte cher si l’app ne devient pas un réflexe avant le sinistre."
+  ],
+  "twist": "Entrer par les garages indépendants : chaque réparation devient une occasion d’installer l’app et de contester l’offre de l’assureur."
+ },
+ {
+  "id": "02",
+  "slug": "relais",
+  "name": "Relais",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Santé & aidants",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "Le coordinateur de soins qui veille sur vos parents quand vous êtes loin.",
+  "pitch": "Relais réunit ordonnances, rendez-vous, comptes rendus et aides à domicile dans un dossier partagé entre la famille et les intervenants. Un agent vocal appelle le parent chaque matin, repère les signaux faibles (chute, confusion, oubli de traitement) et alerte l’aidant avec une synthèse claire et les bons interlocuteurs.",
+  "whyNow": [
+   "Les modèles vocaux comprennent les silences, les hésitations et les accents régionaux ; un appel de suivi coûte désormais moins de 10 centimes.",
+   "Le vieillissement s’accélère : la France compte plus de 15 millions de personnes de 65 ans et plus, et les aidants familiaux sont souvent à distance.",
+   "Montres, capteurs de mouvement et piluliers connectés sont assez fiables et bon marché pour tenir dans un seul tableau de bord."
+  ],
+  "whyNotYet": "Les services de coordination visent les professionnels et les appels de téléassistance se limitent à un bouton d’alerte. Personne n’a encore construit le chef d’orchestre côté famille, car relier voix, santé et données personnelles demande un niveau de confiance et de conformité que les outils de 2025 n’avaient pas.",
+  "customer": {
+   "who": "Enfants d’un parent âgé vivant seul, souvent à plus de 100 km, actifs et prêts à payer pour ne plus gérer dans l’urgence.",
+   "trigger": "Après une hospitalisation, une chute ou un premier signe de fragilité, quand la famille cherche à organiser la suite."
+  },
+  "model": {
+   "lines": [
+    "Famille — 13 $/mois pour un parent, appels quotidiens inclus",
+    "Famille+ — 29 $/mois pour deux parents ou plusieurs aidants",
+    "Mutuelles et cliniques — 4 $ par mois et par bénéficiaire"
+   ],
+   "motion": "Partenariats avec les services de gériatrie à la sortie d’hospitalisation et les plateformes d’aide à domicile."
+  },
+  "math": {
+   "units": 85000,
+   "unitsLabel": "abonnés",
+   "rate": 13,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 8 millions d’aidants français, ou 0,4 % des 20 millions d’aidants européens."
+  },
+  "months": 24,
+  "score": 89,
+  "moat": "La mémoire de chaque personne aidée (habitudes, traitements, intervenants) et la confiance des familles, qui rendent le changement d’outil coûteux.",
+  "competition": "Plateformes d’aide à domicile, logiciels pour professionnels, piluliers connectés, téléassistance : chacun couvre un morceau, aucun ne coordonne l’ensemble côté famille.",
+  "mvp": [
+   "Dossier partagé et import des ordonnances par photo.",
+   "Appels vocaux quotidiens avec détection de mots-clés critiques et escalade vers l’aidant.",
+   "Mode « sortie d’hôpital » : checklist et messages aux intervenants."
+  ],
+  "risks": [
+   "Le sujet est sensible : toute erreur d’orientation médicale détruit la confiance.",
+   "Les aidants âgés eux-mêmes peuvent être difficiles à convaincre sans accompagnement humain."
+  ],
+  "twist": "Vendre d’abord aux mutuelles et aux assureurs dépendance : un appel quotidien qui retarde la perte d’autonomie leur économise des milliers d’euros."
+ },
+ {
+  "id": "03",
+  "slug": "temoin",
+  "name": "Témoin",
+  "type": "App",
+  "format": "App mobile & web",
+  "sector": "Immobilier locatif",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "L’état des lieux qui ne laisse plus de place au litige.",
+  "pitch": "Témoin transforme une visite de 20 minutes en état des lieux opposable : l’agent suit un parcours guidé, filme chaque pièce, et l’IA identifie équipements, défauts et compteurs, puis compare l’entrée et la sortie. Le locataire reçoit un PDF clair ; l’agence garde une preuve horodatée et infalsifiable.",
+  "whyNow": [
+   "La vidéo d’un smartphone est assez bonne pour lire une étiquette de chaudière ou repérer une rayure, et les modèles multimodaux produisent un inventaire structuré.",
+   "Les litiges de dépôt de garantie saturent les commissions de conciliation ; les agences cherchent des preuves opposables.",
+   "Le bail mobilité et la location meublée courte durée multiplient les états des lieux par trois."
+  ],
+  "whyNotYet": "Les applications existantes restent des formulaires avec photos. La reconnaissance fiable des équipements et la comparaison automatique entrée/sortie n’ont atteint un niveau de preuve acceptable qu’avec les modèles de 2026-2027.",
+  "customer": {
+   "who": "Agences immobilières, administrateurs de biens et bailleurs professionnels gérant plus de 50 lots.",
+   "trigger": "À chaque entrée ou sortie de locataire, quand un agent junior passe 45 minutes à cocher des cases."
+  },
+  "model": {
+   "lines": [
+    "Essentiel — 99 $/mois jusqu’à 20 états des lieux",
+    "Agence — 280 $/mois, états des lieux illimités et signature électronique",
+    "Grand parc — 0,40 $ par lot et par mois, intégré au logiciel de gestion"
+   ],
+   "motion": "Vente directe aux réseaux d’agences indépendantes et intégrations avec les logiciels de transaction."
+  },
+  "math": {
+   "units": 3800,
+   "unitsLabel": "agences abonnées",
+   "rate": 280,
+   "rateLabel": "$/mois",
+   "share": "≈ 10 % des agences françaises, ou 2,5 % du parc européen des agences et administrateurs de biens."
+  },
+  "months": 30,
+  "score": 82,
+  "moat": "Le référentiel de défauts par type de logement et la signature électronique intégrée, qui deviennent la preuve par défaut en cas de litige.",
+  "competition": "Applications d’état des lieux (formulaires photo), logiciels de gestion locative et experts humains : la brique de reconnaissance automatique et de comparaison manque.",
+  "mvp": [
+   "Parcours mobile guidé pour trois pièces types avec détection d’équipements.",
+   "PDF comparatif entrée/sortie avec surlignage des écarts.",
+   "Pilote avec deux agences volontaires sur 100 états des lieux."
+  ],
+  "risks": [
+   "Une erreur de reconnaissance peut coûter cher en litige : un mode de validation humaine est indispensable.",
+   "Les grands réseaux d’agences imposent des cycles de vente longs."
+  ],
+  "twist": "Offrir l’outil aux locataires via un lien : chaque état des lieux devient une publicité pour l’agence qui l’utilise."
+ },
+ {
+  "id": "04",
+  "slug": "suite",
+  "name": "Suite",
+  "type": "App",
+  "format": "App web",
+  "sector": "Fiscalité foncière",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "Le fiscaliste dédié des bailleurs, des SCI et du meublé.",
+  "pitch": "Suite tient la comptabilité de vos locations meublées, SCI et multipropriétés, anticipe l’impôt et prépare la déclaration. Elle croise loyers, crédits, travaux, diagnostics et changements de régime, propose les arbitrages (LMNP, bail commercial, démembrement) et fait valider chaque décision par un expert-comptable partenaire.",
+  "whyNow": [
+   "Les agents savent lire un bail, un appel de fonds ou une facture de travaux et les rattacher à chaque bien sans qu’on remplisse un tableur.",
+   "La déclaration de revenus fonciers et le passage au régime réel sont devenus illisibles pour un bailleur particulier.",
+   "Les plateformes de location courte durée et les gestionnaires locatifs exposent leurs données par API."
+  ],
+  "whyNotYet": "Les logiciels de comptabilité foncière sont des outils de saisie pour experts-comptables ; les applications grand public savent cocher une case mais ne savent ni arbitrer un régime fiscal ni justifier une décision.",
+  "customer": {
+   "who": "Bailleurs particuliers et petits investisseurs (1 à 8 biens), souvent en LMNP ou en SCI familiale, qui paient déjà 400 à 1 200 $ de comptable.",
+   "trigger": "Au moment d’acheter un deuxième bien, de passer en location meublée ou de recevoir un contrôle fiscal."
+  },
+  "model": {
+   "lines": [
+    "Bailleur — 34 $/mois, 1 à 3 biens",
+    "Patrimoine — 79 $/mois, biens illimités et SCI",
+    "Revue annuelle avec un expert — 249 $ par dossier"
+   ],
+   "motion": "Contenu SEO et YouTube sur la fiscalité immobilière, puis parrainage par les courtiers en crédit et les agences."
+  },
+  "math": {
+   "units": 32000,
+   "unitsLabel": "abonnés",
+   "rate": 34,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 3 millions de bailleurs particuliers français, avant extension à l’Espagne et à l’Italie."
+  },
+  "months": 24,
+  "score": 87,
+  "moat": "Un moteur de règles fiscales françaises construit et mis à jour en continu, couplé aux décisions et aux justificatifs de chaque bien.",
+  "competition": "Logiciels pour experts-comptables, applications de gestion locative, formations payantes : aucun ne prend en charge l’arbitrage fiscal de bout en bout.",
+  "mvp": [
+   "Import automatique des loyers et des crédits, classement par bien.",
+   "Simulateur LMNP / réel / SCI avec explication en français clair.",
+   "Pré-remplissage de la déclaration et revue par un expert-comptable partenaire."
+  ],
+  "risks": [
+   "La fiscalité change chaque année : la maintenance des règles est un coût fixe important.",
+   "Une erreur peut engager la responsabilité du service : assurance et validation humaine sont indispensables."
+  ],
+  "twist": "Commencer par le LMNP : c’est le régime où le gain fiscal est le plus concret et où les bailleurs sont déjà habitués à payer pour être rassurés."
+ },
+ {
+  "id": "05",
+  "slug": "prepa",
+  "name": "Prépa",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Éducation",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "L’examinateur particulier qui vous prépare aux oraux qui font la différence.",
+  "pitch": "Prépa fait passer des oraux blancs illimités aux lycéens, étudiants et candidats aux concours : un examinateur IA conduit l’entretien, relance, coupe la parole, pousse dans les contradictions, puis évalue l’aisance, la structure et la connaissance du programme. Chaque session se termine par une fiche de progrès et un nouvel oral ciblé.",
+  "whyNow": [
+   "Les modèles vocaux temps réel gèrent les relances, l’ironie et les interruptions pour quelques centimes la minute.",
+   "Les concours et les écoles réintroduisent des oraux pour vérifier qu’un candidat pense par lui-même.",
+   "Les familles paient déjà 40 à 80 $ l’heure pour un oral blanc, souvent difficile à organiser."
+  ],
+  "whyNotYet": "Les chatbots à l’écrit n’entraînent pas à l’oral, et les plateformes de cours particuliers n’ont pas automatisé l’examinateur. Il fallait des voix assez naturelles et un suivi pédagogique aligné sur les programmes.",
+  "customer": {
+   "who": "Lycéens préparant le Grand oral, élèves de prépa et candidats aux concours (Sciences Po, écoles de commerce, santé, fonction publique).",
+   "trigger": "À trois mois d’un oral, ou après une note décevante à un oral blanc."
+  },
+  "model": {
+   "lines": [
+    "Découverte — 14 $/mois, 4 oraux par mois",
+    "Intensif — 39 $/mois, oraux illimités et suivi",
+    "Établissement — 3 $ par élève et par mois, licences groupées"
+   ],
+   "motion": "Bouche-à-oreille dans les lycées et les prépas, créateurs de contenu éducation, offres de fin d’année."
+  },
+  "math": {
+   "units": 78000,
+   "unitsLabel": "abonnés",
+   "rate": 14,
+   "rateLabel": "$/mois",
+   "share": "≈ 1,5 % des 5 millions de lycéens et étudiants français, avant l’Europe et les concours professionnels."
+  },
+  "months": 24,
+  "score": 80,
+  "moat": "Les corpus d’oraux par concours et les traces de progression, qui permettent de personnaliser les relances mieux qu’un chatbot généraliste.",
+  "competition": "Chatbots généralistes, plateformes de cours particuliers, annales corrigées : l’oral blanc illimité avec évaluation vocale reste un angle mort.",
+  "mvp": [
+   "Un examinateur vocal pour trois formats : Grand oral, entretien de personnalité, oral de maths.",
+   "Grille de notation et fiche de progrès envoyée aux parents.",
+   "Test avec 50 élèves sur quatre semaines pour mesurer la progression."
+  ],
+  "risks": [
+   "Un examinateur trop indulgent ou trop sévère ruine la confiance : la calibration pédagogique est le vrai produit.",
+   "La saisonnalité des examens fragilise le revenu si l’offre reste mono-produit."
+  ],
+  "twist": "Vendre d’abord aux prépas et aux lycées privés une licence par classe : l’élève s’entraîne seul, le professeur reçoit les fiches de progression."
+ },
+ {
+  "id": "06",
+  "slug": "mue",
+  "name": "Mue",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Mode & seconde main",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "Votre dressing devient un portefeuille.",
+  "pitch": "Mue scanne votre garde-robe, compose des tenues selon votre style et les occasions, puis achète la pièce manquante au meilleur endroit. En parallèle, elle met en vente les vêtements que vous ne portez plus, répond aux acheteurs, imprime l’étiquette et organise l’enlèvement. Vous portez mieux, vous possédez moins, et votre dressing finance le suivant.",
+  "whyNow": [
+   "La vision par ordinateur reconnaît un vêtement, sa matière et sa coupe à partir d’une simple photo, même froissé.",
+   "Les agents savent publier, négocier et suivre une annonce sur les plateformes de seconde main.",
+   "Le coût du neuf pousse une partie des acheteurs vers la revente et la circularité."
+  ],
+  "whyNotYet": "Les applications de dressing sont des catalogues passifs et les plateformes de seconde main exigent que le vendeur fasse tout à la main. L’agent qui achète, vend et négocie à votre place n’était pas assez fiable avant 2027.",
+  "customer": {
+   "who": "Urbains de 25 à 40 ans, sensibles au style et au budget, avec 80 à 300 pièces et un compte Vinted ou Leboncoin.",
+   "trigger": "Au moment d’un déménagement, d’un changement de travail ou d’une envie de renouveler sa garde-robe sans dépenser."
+  },
+  "model": {
+   "lines": [
+    "Gratuit — scan et tenues, commission de 18 % sur les ventes",
+    "Mue+ — 12 $/mois, commission réduite à 10 % et achats assistés",
+    "Marques partenaires — 20 % des ventes de seconde main de leurs propres pièces"
+   ],
+   "motion": "Partenariats avec des créateurs de contenu mode et des marques qui veulent lancer leur reprise."
+  },
+  "math": {
+   "units": 85000,
+   "unitsLabel": "abonnés",
+   "rate": 12,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,4 % des 20 millions d’acheteurs de mode en ligne français, hors commissions de revente."
+  },
+  "months": 24,
+  "score": 83,
+  "moat": "La connaissance fine de la valeur de revente par marque, matière et état, et l’historique de goûts de chaque utilisateur.",
+  "competition": "Applications de dressing (Whering, Save Your Wardrobe), plateformes de seconde main (Vinted, Vestiaire Collective), personal shoppers : personne ne combine achat, tenue et revente automatisée.",
+  "mvp": [
+   "Scan et fiche de vente automatique pour 20 pièces.",
+   "Composition de 10 tenues à partir de la garde-robe existante.",
+   "Offre de reprise immédiate par des revendeurs professionnels pour les pièces à forte valeur."
+  ],
+  "risks": [
+   "La revente est un métier de logistique : retours et litiges peuvent exploser avec la croissance.",
+   "Les plateformes de seconde main peuvent restreindre les comptes automatisés."
+  ],
+  "twist": "Commencer par les pièces de valeur (sacs, montres, manteaux) avec un service de reprise instantanée : le panier moyen finance l’acquisition."
+ },
+ {
+  "id": "07",
+  "slug": "garde",
+  "name": "Garde",
+  "type": "App",
+  "format": "App web & mobile",
+  "sector": "Santé animale",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "Le triage des urgences vétérinaires, sans faire attendre un chat.",
+  "pitch": "Garde s’installe dans la clinique vétérinaire : le propriétaire décrit les symptômes par chat ou photo, l’IA évalue le niveau d’urgence, prépare une fiche de triage et propose un créneau. La nuit et le week-end, elle filtre les appels, rassure les cas bénins et n’alerte le vétérinaire de garde que lorsque c’est nécessaire.",
+  "whyNow": [
+   "Les propriétaires envoient déjà des photos à leur vétérinaire ; les modèles savent repérer une détresse respiratoire, une plaie ou une intoxication à partir d’une vidéo.",
+   "Les cliniques vétérinaires manquent de personnel et refusent des clients faute de pouvoir décrocher.",
+   "Les jeunes diplômés refusent des gardes mal payées : les cliniques doivent repenser la permanence des soins."
+  ],
+  "whyNotYet": "Un triage vétérinaire engage la vie d’un animal : il fallait des modèles validés, une traçabilité des décisions et un cadre assurantiel que les acteurs de 2026 n’avaient pas encore réunis.",
+  "customer": {
+   "who": "Cliniques et hôpitaux vétérinaires de 3 à 15 praticiens, qui peinent à recruter et à assurer les gardes.",
+   "trigger": "Avant la prochaine saison de gardes, ou après une nuit où un cas grave a été sous-estimé."
+  },
+  "model": {
+   "lines": [
+    "Clinique — 390 $/mois par site, chat et triage illimités",
+    "Réseau — 290 $/mois par site à partir de 5 cliniques",
+    "Commission garde — 4 $ par appel traité la nuit"
+   ],
+   "motion": "Vente directe aux réseaux de cliniques et démonstration lors des congrès vétérinaires."
+  },
+  "math": {
+   "units": 2600,
+   "unitsLabel": "cliniques abonnées",
+   "rate": 390,
+   "rateLabel": "$/mois",
+   "share": "≈ 9 % des 28 000 cliniques vétérinaires d’Europe de l’Ouest, soit environ 15 % du marché français."
+  },
+  "months": 30,
+  "score": 86,
+  "moat": "La base de cas triagés et validés par des vétérinaires, qui devient un protocole de référence et un argument de conformité.",
+  "competition": "Logiciels de gestion de clinique, services de permanence téléphonique, groupes de garde régionaux : le triage multimodal automatisé et supervisé reste à construire.",
+  "mvp": [
+   "Triage chat et photo pour six motifs fréquents, avec drapeaux rouges.",
+   "Tableau de bord de garde et fiche de cas envoyée au vétérinaire.",
+   "Pilote dans cinq cliniques pendant huit semaines, avec revue de chaque décision."
+  ],
+  "risks": [
+   "Un faux négatif peut avoir des conséquences graves : la validation par un professionnel pour tout cas douteux est non négociable.",
+   "Les vétérinaires peuvent percevoir l’outil comme une menace pour leur relation client."
+  ],
+  "twist": "Vendre la fonction « garde de nuit » seule aux cliniques qui n’arrivent plus à recruter, puis étendre au triage diurne."
+ },
+ {
+  "id": "08",
+  "slug": "dossier",
+  "name": "Dossier",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Démarches administratives",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "L’agent administratif qui monte vos dossiers et les mène jusqu’au bout.",
+  "pitch": "MDPH, retraite, CPAM, bourses, naturalisation, aide juridictionnelle : Dossier identifie la démarche, liste les pièces, les récupère auprès des bons organismes, remplit les formulaires et relance jusqu’à la décision. Un conseiller humain prend le relais quand un recours est nécessaire.",
+  "whyNow": [
+   "Les agents numériques savent naviguer sur les portails publics, remplir des formulaires et relire des pièces justificatives avec un taux d’erreur faible.",
+   "Les délais de traitement des MDPH et des caisses de retraite se comptent en mois, et le non-recours aux aides atteint des niveaux records.",
+   "FranceConnect et les API des administrations permettent de récupérer des documents sans tout redemander à l’usager."
+  ],
+  "whyNotYet": "L’aide aux démarches est associative ou chère, et les sites publics restent conçus pour des agents. Un agent fiable qui gère un dossier de bout en bout, avec la responsabilité qui va avec, n’existe pas encore.",
+  "customer": {
+   "who": "Familles confrontées à un dossier complexe (handicap, retraite, dépendance) et travailleurs indépendants perdus dans les démarches.",
+   "trigger": "Après un refus, un courrier incompréhensible ou un changement de situation (naissance, invalidité, départ à la retraite)."
+  },
+  "model": {
+   "lines": [
+    "Dossier simple — 24 $/mois, résiliable à tout moment",
+    "Dossier complexe — 59 $/mois avec conseiller dédié",
+    "Mutuelles et CSE — 3 $ par salarié et par mois"
+   ],
+   "motion": "Partenariats avec les mutuelles, les comités sociaux et économiques et les associations de patients ; contenus clairs sur les droits."
+  },
+  "math": {
+   "units": 62000,
+   "unitsLabel": "dossiers actifs",
+   "rate": 24,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 6 millions de démarches complexes engagées chaque année en France."
+  },
+  "months": 24,
+  "score": 91,
+  "moat": "Le graphe des démarches, des pièces et des recours gagnants, enrichi à chaque dossier, et la confiance des familles.",
+  "competition": "Services publics, associations d’aide aux démarches, plateformes juridiques, cabinets de conseil en retraite : aucun n’orchestre le dossier complet avec un agent.",
+  "mvp": [
+   "Deux parcours à fort volume : MDPH enfant et retraite progressive.",
+   "Collecte des pièces par photo et pré-remplissage des formulaires.",
+   "Conseiller humain en renfort pour les recours et les situations bloquées."
+  ],
+  "risks": [
+   "L’accès aux portails publics peut être restreint aux robots : il faut prévoir des accords ou des modes de dépôt alternatifs.",
+   "Un dossier mal monté peut faire perdre des droits : la responsabilité doit être assurée et les cas limites escaladés."
+  ],
+  "twist": "Commencer par la MDPH : les familles attendent 6 à 12 mois, le besoin est urgent et le bouche-à-oreille entre parents est puissant."
+ },
+ {
+  "id": "09",
+  "slug": "cap",
+  "name": "Cap",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Carrière",
+  "market": "B2C",
+  "year": 2028,
+  "tagline": "Le chasseur de tête qui travaille pour vous, pas pour l’entreprise.",
+  "pitch": "Cap est un agent qui vous représente en continu sur le marché caché : il détecte les postes qui vous correspondent avant leur publication, adapte votre dossier, prépare vos entretiens, négocie le package et répond aux recruteurs à votre place quand vous le souhaitez. Vous gardez la main sur chaque envoi, il fait le travail de coulisses.",
+  "whyNow": [
+   "Les recruteurs utilisent des agents pour présélectionner : un candidat sans agent est désormais désavantagé.",
+   "Offres et salaires circulent en temps réel sur les réseaux professionnels, et les modèles savent les recouper avec votre profil.",
+   "Le télétravail et les missions fractionnées rendent les parcours plus fréquents et plus complexes à négocier."
+  ],
+  "whyNotYet": "Les job boards et les services de candidatures automatiques envoient des CV en masse sans stratégie. Un agent de confiance qui négocie un package et protège vos intérêts n’existe pas, faute de modèles assez fins pour la négociation et d’un cadre clair sur la confidentialité.",
+  "customer": {
+   "who": "Cadres et experts (tech, finance, santé, industrie) en poste ou en transition, entre 45 000 $ et 150 000 $ de salaire annuel.",
+   "trigger": "Quand l’envie de changer devient sérieuse, ou après une restructuration ou un entretien annuel décevant."
+  },
+  "model": {
+   "lines": [
+    "Veille — 19 $/mois, détection et préparation",
+    "Négociation — 79 $/mois, agent proactif et coaching",
+    "Success fee — 4 % du salaire annuel en cas de signature"
+   ],
+   "motion": "Contenu LinkedIn et communautés professionnelles, puis partenariats avec les organismes de formation et les cabinets de réorientation."
+  },
+  "math": {
+   "units": 55000,
+   "unitsLabel": "abonnés",
+   "rate": 19,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,5 % des 11 millions de cadres français, ou 0,1 % du marché européen."
+  },
+  "months": 24,
+  "score": 79,
+  "moat": "Votre historique de carrière, vos préférences et les grilles de salaires négociées, qui rendent l’agent plus pertinent à chaque cycle.",
+  "competition": "Job boards, cabinets de chasse (payés par l’entreprise), coachs de carrière, services de candidature automatique : aucun ne représente le candidat de bout en bout.",
+  "mvp": [
+   "Profil et préférences en 10 minutes, puis dix opportunités cachées par semaine.",
+   "Préparation d’entretien personnalisée à partir de l’offre et du recruteur.",
+   "Simulateur de négociation avec arbre de contre-arguments."
+  ],
+  "risks": [
+   "Les recruteurs peuvent interdire les agents dans leurs processus et détecter les candidatures automatisées.",
+   "Le succès dépend de la qualité du marché caché, difficile à obtenir sans partenariats."
+  ],
+  "twist": "Vendre d’abord la négociation de salaire seule, payée au succès : le gain est immédiat, mesurable, et crée la confiance pour la suite."
+ },
+ {
+  "id": "10",
+  "slug": "watt",
+  "name": "Watt",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Énergie",
+  "market": "B2C",
+  "year": 2028,
+  "tagline": "Votre facture d’électricité devient un actif.",
+  "pitch": "Watt connecte votre pompe à chaleur, votre chauffe-eau, votre batterie ou votre borne de recharge aux marchés de l’électricité. L’agent décide quand consommer, quand charger et quand revendre, sans jamais dégrader votre confort, et reverse chaque mois une partie des revenus de flexibilité. Vous ne changez pas de fournisseur, vous arrêtez de subir les heures pleines.",
+  "whyNow": [
+   "Batteries résidentielles et véhicules électriques font croître massivement la capacité flexible des foyers.",
+   "Les API de comptage et les protocoles domotiques (Matter, OpenADR) permettent de piloter les appareils sans boîtier propriétaire.",
+   "Les marchés d’ajustement rémunèrent la flexibilité à la seconde, mais les agrégateurs historiques ciblent surtout les industriels."
+  ],
+  "whyNotYet": "Les dispositifs historiques (effacement, heures creuses) pilotent un seul appareil avec des règles fixes. Un agent qui arbitre en temps réel entre confort, prix et marché pour une maison entière n’était pas économiquement viable avant la baisse du coût d’inférence et la généralisation du V2G.",
+  "customer": {
+   "who": "Foyers propriétaires équipés d’une pompe à chaleur, d’une batterie ou d’un véhicule électrique avec borne pilotable.",
+   "trigger": "À l’installation d’une batterie ou d’une borne, ou à la réception d’une facture d’hiver trop salée."
+  },
+  "model": {
+   "lines": [
+    "Sérénité — 12 $/mois, pilotage automatique et optimisation",
+    "Revenus partagés — 0 $ d’abonnement, 25 % des gains de flexibilité",
+    "Installateurs — 6 $ par foyer et par mois en marque blanche"
+   ],
+   "motion": "Partenariats avec les installateurs de panneaux, batteries et bornes, puis offres groupées avec les fournisseurs d’énergie."
+  },
+  "math": {
+   "units": 95000,
+   "unitsLabel": "foyers abonnés",
+   "rate": 12,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,3 % des 30 millions de foyers français, à mesure que batteries et V2G s’équipent."
+  },
+  "months": 30,
+  "score": 78,
+  "moat": "Les courbes de confort et d’usage de chaque foyer, qui permettent de maximiser les revenus sans jamais déclencher une baisse de température ressentie.",
+  "competition": "Agrégateurs de flexibilité industriels, fournisseurs d’électricité à tarif dynamique, applications de pilotage de pompe à chaleur : le foyer reste un angle mort.",
+  "mvp": [
+   "Connexion à trois marques de batteries, bornes et pompes à chaleur.",
+   "Moteur d’arbitrage sur les prix spot et les signaux réseau.",
+   "Relevé mensuel des gains et partage automatique."
+  ],
+  "risks": [
+   "Les revenus de flexibilité sont volatils : la promesse doit rester prudente.",
+   "La cybersécurité des objets connectés domestiques est un point de rupture."
+  ],
+  "twist": "Commencer par les propriétaires de véhicules électriques équipés de bornes pilotables : ils sont déjà équipés, connectés et sensibles au prix."
+ },
+ {
+  "id": "11",
+  "slug": "passeport",
+  "name": "Passeport",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Voyage",
+  "market": "B2C",
+  "year": 2028,
+  "tagline": "L’agent de voyage qui règle les galères avant que vous ne les découvriez.",
+  "pitch": "Passeport surveille tous vos vols, trains et réservations, repère un retard ou une annulation avant l’annonce en porte, et agit : réserve une alternative, lance le remboursement, ouvre le dossier d’indemnisation et vous envoie le plan B sur WhatsApp. En cas de grève ou de catastrophe, il vous sort de l’aéroport pendant que les autres font la queue.",
+  "whyNow": [
+   "Les compagnies exposent enfin leurs disponibilités et leurs règles tarifaires par API, et les agents savent réserver en quelques secondes.",
+   "Le règlement européen sur les droits des passagers reste méconnu : la majorité des voyageurs ne réclame jamais leur indemnisation.",
+   "Les voyageurs gèrent seuls des itinéraires plus complexes : low cost, correspondances séparées, trains."
+  ],
+  "whyNotYet": "Les services d’indemnisation interviennent après le vol, et les agences de voyage ont presque disparu. Un agent qui surveille en temps réel, réserve à votre place et avance les frais sans autorisation systématique est un équilibre de confiance et de risque que personne n’avait réglé.",
+  "customer": {
+   "who": "Voyageurs fréquents, loisirs et affaires, qui réservent eux-mêmes des itinéraires avec correspondances.",
+   "trigger": "Aux premières perturbations : retard, annulation, grève ou correspondance manquée."
+  },
+  "model": {
+   "lines": [
+    "Voyageur — 15 $/mois, jusqu’à 4 voyages par an",
+    "Nomade — 29 $/mois, voyages illimités et famille",
+    "Compagnies et agences — 1,50 $ par dossier protégé"
+   ],
+   "motion": "Partenariats avec les cartes de crédit premium, les assureurs voyage et les créateurs de contenu voyage."
+  },
+  "math": {
+   "units": 68000,
+   "unitsLabel": "voyageurs abonnés",
+   "rate": 15,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,3 % des 25 millions de voyageurs aériens français réguliers."
+  },
+  "months": 24,
+  "score": 82,
+  "moat": "Le taux de réussite des réclamations et des réacheminements, et les accords directs avec les compagnies et les plateformes de réservation.",
+  "competition": "Services de réclamation post-vol (AirHelp, Flightright), assureurs voyage, applications de suivi de vol : aucun n’agit et ne réserve à votre place.",
+  "mvp": [
+   "Surveillance de vols et alertes WhatsApp avec plan B chiffré.",
+   "Réclamation automatique pour retard ou annulation en Europe.",
+   "Réacheminement assisté avec paiement à l’avance plafonné."
+  ],
+  "risks": [
+   "Avancer des billets expose à la trésorerie et aux impayés.",
+   "L’accès aux inventaires aériens reste contrôlé par quelques acteurs."
+  ],
+  "twist": "Offrir la protection aux porteurs de cartes de crédit premium : la banque paie l’abonnement, le voyageur découvre le service au premier retard."
+ },
+ {
+  "id": "12",
+  "slug": "dedouane",
+  "name": "Dédouane",
+  "type": "App",
+  "format": "App web",
+  "sector": "Commerce international",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Le déclarant en douane augmenté pour les PME exportatrices.",
+  "pitch": "Dédouane prend en charge les formalités douanières des PME : classification tarifaire, documents d’origine, déclarations, TVA à l’import et contrôles. L’agent lit les factures et les connaissements, prépare les déclarations, anticipe les blocages et répond aux demandes des douanes ; un commissionnaire agréé valide et signe.",
+  "whyNow": [
+   "La réforme européenne de la douane impose des déclarations plus numériques et plus riches en données, au moment où les PME exportent à nouveau.",
+   "Les modèles savent classer une marchandise et vérifier une règle d’origine à partir d’une facture, d’une fiche technique et d’un catalogue.",
+   "Les petits exportateurs paient 80 à 200 $ par déclaration à des commissionnaires qui traitent surtout les gros volumes."
+  ],
+  "whyNotYet": "Les logiciels de dédouanement sont des outils pour professionnels, et les commissionnaires traditionnels n’ont pas automatisé la lecture des documents. Un service qui combine IA et signature d’un commissionnaire agréé, à un prix de PME, n’existe pas.",
+  "customer": {
+   "who": "PME exportatrices et importatrices (mode, agroalimentaire, industrie, e-commerce) qui gèrent 20 à 500 expéditions par an.",
+   "trigger": "À la première expédition hors UE, ou après un blocage en douane qui a coûté des jours de retard."
+  },
+  "model": {
+   "lines": [
+    "PME — 420 $/mois, jusqu’à 40 déclarations",
+    "Croissance — 890 $/mois, volume illimité et suivi dédié",
+    "À l’acte — 45 $ par déclaration, sans abonnement"
+   ],
+   "motion": "Partenariats avec les experts-comptables, les incubateurs export et les places de marché B2B."
+  },
+  "math": {
+   "units": 2500,
+   "unitsLabel": "PME abonnées",
+   "rate": 420,
+   "rateLabel": "$/mois",
+   "share": "≈ 1,8 % des 140 000 PME exportatrices de l’Union européenne."
+  },
+  "months": 30,
+  "score": 84,
+  "moat": "La base des classements tarifaires et des décisions douanières par produit, et le réseau de commissionnaires agréés partenaires.",
+  "competition": "Logiciels de dédouanement, commissionnaires de transport, courtiers en douane indépendants : chers, peu automatisés, tournés vers les grands comptes.",
+  "mvp": [
+   "Classification tarifaire et contrôle d’origine à partir d’une facture et d’une fiche produit.",
+   "Préparation de déclaration pour deux corridors : UE–Royaume-Uni et UE–États-Unis.",
+   "Signature par un commissionnaire agréé partenaire et suivi des blocages."
+  ],
+  "risks": [
+   "Une erreur de classement entraîne des redressements : la double validation est obligatoire.",
+   "Le marché est réglementé et fragmenté par pays : l’expansion européenne demande des licences locales."
+  ],
+  "twist": "Vendre aux places de marché et aux logisticiens qui veulent offrir le dédouanement à leurs vendeurs, plutôt qu’à chaque PME une par une."
+ },
+ {
+  "id": "13",
+  "slug": "choeur",
+  "name": "Chœur",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Musique",
+  "market": "B2C",
+  "year": 2028,
+  "tagline": "Le professeur de chant qui vous entend vraiment.",
+  "pitch": "Chœur écoute votre voix, note la justesse, le souffle, le rythme et l’interprétation, puis vous fait travailler l’échauffement, la phrase qui coince et la chanson que vous aimez. Il accompagne au piano, corrige en temps réel et propose un programme de dix minutes par jour, comme un professeur particulier dans votre poche.",
+  "whyNow": [
+   "Les modèles audio séparent la voix de l’accompagnement, détectent la justesse à quelques cents et génèrent un piano adapté à votre tessiture.",
+   "Les cours de chant particuliers coûtent 40 à 70 $ l’heure, alors que la pratique régulière est ce qui fait progresser.",
+   "Le chant et les chorales connaissent un regain chez les jeunes adultes, porté par les réseaux sociaux."
+  ],
+  "whyNotYet": "Les applications d’accord et de karaoké notent la hauteur mais n’écoutent ni le souffle, ni l’appui, ni l’intention. Un professeur virtuel capable de diagnostiquer et de faire progresser n’existait pas avant les modèles audio de 2027.",
+  "customer": {
+   "who": "Débutants et amateurs de 16 à 45 ans qui chantent seuls, en chorale ou préparent un concours.",
+   "trigger": "Avant une audition ou un mariage, ou juste après avoir constaté que « ça ne sonne pas comme dans la voiture »."
+  },
+  "model": {
+   "lines": [
+    "Échauffement — 9 $/mois, exercices et suivi",
+    "Professeur — 15 $/mois, cours illimités et répertoire",
+    "Cours live avec un vrai coach — 49 $ l’heure"
+   ],
+   "motion": "Créateurs de contenu musique et chant, partenariats avec les écoles de musique et les chorales."
+  },
+  "math": {
+   "units": 70000,
+   "unitsLabel": "abonnés",
+   "rate": 15,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 7 millions de Français qui chantent ou prennent des cours, avant l’Europe."
+  },
+  "months": 24,
+  "score": 76,
+  "moat": "Les profils vocaux et les progressions par exercice, qui permettent de recommander le bon échauffement au bon moment.",
+  "competition": "Applications de justesse et de karaoké, tutoriels vidéo, professeurs particuliers : aucun ne combine diagnostic vocal fin et pédagogie quotidienne.",
+  "mvp": [
+   "Test de voix de 3 minutes et diagnostic clair.",
+   "Programme quotidien de 10 minutes avec corrections en temps réel.",
+   "Trois chansons du répertoire, avec accompagnement au piano."
+  ],
+  "risks": [
+   "La latence et la qualité du micro du téléphone peuvent fausser le diagnostic.",
+   "Le marché des applications de musique est très sensible au prix et au bouche-à-oreille."
+  ],
+  "twist": "Commencer par les chorales : un chef de chœur achète pour 30 choristes et suit leur progression entre les répétitions."
+ },
+ {
+  "id": "14",
+  "slug": "dauphin",
+  "name": "Dauphin",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Santé",
+  "market": "B2C",
+  "year": 2028,
+  "tagline": "Votre pharmacie personnelle, qui connaît tous vos traitements.",
+  "pitch": "Dauphin rassemble ordonnances, traitements, analyses et antécédents dans un dossier de santé personnel. Chaque matin, il confirme la bonne prise par un simple geste ou une photo, détecte les interactions et les oublis, et prévient le pharmacien ou la famille quand quelque chose cloche. Un coach répond aux questions entre deux consultations, sans jouer au médecin.",
+  "whyNow": [
+   "La vision par ordinateur reconnaît un comprimé ou une boîte et vérifie une prise à partir d’une photo.",
+   "Les patients chroniques cumulent souvent cinq traitements ou plus, prescrits par des spécialistes qui ne se parlent pas.",
+   "Les pharmaciens peuvent désormais renouveler certains traitements, mais n’ont aucune vue continue sur ce qui se passe au domicile."
+  ],
+  "whyNotYet": "Les piluliers et applications de rappel se contentent d’une alarme, sans comprendre le traitement ni détecter une interaction. Relier ordonnances, prises et professionnels de santé exige un cadre de confiance et une validation pharmaceutique que personne n’avait industrialisé.",
+  "customer": {
+   "who": "Patients chroniques de plus de 60 ans ou leurs enfants aidants, sous quatre traitements ou plus.",
+   "trigger": "À la sortie d’une hospitalisation, à l’ajout d’un spécialiste, ou après un oubli qui a eu des conséquences."
+  },
+  "model": {
+   "lines": [
+    "Sérénité — 12 $/mois, rappels, interactions et partage famille",
+    "Pharmacie partenaire — 3 $ par patient et par mois",
+    "Assureurs et mutuelles — 2 $ par bénéficiaire et par mois"
+   ],
+   "motion": "Partenariats avec les officines et les mutuelles, puis recommandation par les infirmières et les médecins traitants."
+  },
+  "math": {
+   "units": 90000,
+   "unitsLabel": "patients abonnés",
+   "rate": 12,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,4 % des 20 millions de patients chroniques français, avant l’Europe."
+  },
+  "months": 30,
+  "score": 81,
+  "moat": "L’historique d’observance et les alertes validées par les pharmaciens, qui permettent de prédire les risques de rupture ou d’interaction.",
+  "competition": "Piluliers connectés, applications de rappel, dossier pharmaceutique : aucun ne suit réellement la prise au domicile avec un accompagnement humain.",
+  "mvp": [
+   "Import d’ordonnances et détection d’interactions avec validation pharmaceutique.",
+   "Confirmation de prise par photo ou par vocal, avec alerte famille.",
+   "Tableau de bord partagé avec le pharmacien référent."
+  ],
+  "risks": [
+   "Dispositif médical potentiel : la certification CE et la responsabilité sont à anticiper dès le départ.",
+   "Le partage de données de santé exige un hébergement HDS et un consentement irréprochable."
+  ],
+  "twist": "Commencer par les sorties d’hôpital : le pharmacien propose Dauphin au moment où le risque d’erreur médicamenteuse est le plus élevé."
+ },
+ {
+  "id": "15",
+  "slug": "sillon",
+  "name": "Sillon",
+  "type": "App",
+  "format": "App mobile",
+  "sector": "Agriculture",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "L’agronome de poche des maraîchers, qui regarde chaque planche.",
+  "pitch": "Sillon équipe les maraîchers et les petites exploitations : une photo de feuille, un drone ou un capteur suffisent à identifier une maladie, un ravageur ou une carence. L’agent croise la météo, le sol, le stade de la culture et le calendrier de traitement pour proposer un plan d’action précis, traçable et conforme, puis suit l’effet quatre jours plus tard.",
+  "whyNow": [
+   "Les modèles de vision reconnaissent les maladies des cultures à partir de photos prises au champ, même avec un mauvais éclairage.",
+   "Les petits producteurs n’ont pas les moyens d’un agronome salarié, alors que la pression réglementaire sur les pesticides augmente.",
+   "Capteurs de sol et drones légers sont devenus accessibles sous 3 000 $."
+  ],
+  "whyNotYet": "Les applications de diagnostic existantes s’arrêtent à l’identification et ne proposent ni plan de traitement contextualisé, ni preuve d’efficacité. Il fallait des modèles multimodaux fiables, des données météo fines et un cadre de traçabilité pour convaincre les exploitants.",
+  "customer": {
+   "who": "Maraîchers, arboriculteurs et viticulteurs indépendants de 1 à 20 hectares, en circuits courts ou en certification.",
+   "trigger": "Aux premières taches ou attaques de saison, ou avant un contrôle pour obtenir un plan de traitement traçable."
+  },
+  "model": {
+   "lines": [
+    "Parcelle — 550 $/mois, jusqu’à 20 hectares",
+    "Coopérative — 390 $/mois par exploitation à partir de 5 adhérents",
+    "Diagnostic à l’acte — 35 $ par photo analysée sans abonnement"
+   ],
+   "motion": "Vente via les coopératives, les chambres d’agriculture et les grossistes en intrants."
+  },
+  "math": {
+   "units": 1900,
+   "unitsLabel": "exploitations abonnées",
+   "rate": 550,
+   "rateLabel": "$/mois",
+   "share": "≈ 1,5 % des 120 000 exploitations maraîchères et viticoles européennes de moins de 20 hectares."
+  },
+  "months": 30,
+  "score": 77,
+  "moat": "La base des observations de parcelles, des traitements essayés et des résultats, qui devient un conseil agronomique local impossible à copier.",
+  "competition": "Applications de diagnostic par photo, logiciels de traçabilité, conseillers agronomiques : le chaînon manquant est le plan d’action suivi et prouvé.",
+  "mvp": [
+   "Diagnostic photo pour 12 maladies et ravageurs prioritaires.",
+   "Plan de traitement conforme au calendrier et aux doses autorisées.",
+   "Suivi à J+4 avec photo comparative et journal de parcelle."
+  ],
+  "risks": [
+   "Un mauvais diagnostic peut faire perdre une récolte : la confiance se construit avec des recommandations prudentes et l’aval d’un agronome.",
+   "La couverture réseau reste inégale dans les zones agricoles."
+  ],
+  "twist": "Vendre aux coopératives et aux grossistes une licence pour leurs adhérents : ils financent l’outil et gagnent en fidélité."
+ },
+ {
+  "id": "16",
+  "slug": "pieces",
+  "name": "Pièces",
+  "type": "App",
+  "format": "App web",
+  "sector": "Comptabilité",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Le collecteur de justificatifs qui fait enfin rendre leurs pièces aux clients.",
+  "pitch": "Pièces se branche sur le cabinet comptable : elle relance chaque client au bon moment, par SMS ou par la voix, récupère les factures et les relevés, les classe et signale les anomalies avant la saisie. Le collaborateur n’ouvre plus 80 mails de justificatifs le lundi matin ; il valide et conseille.",
+  "whyNow": [
+   "Les agents vocaux et SMS obtiennent enfin des réponses des dirigeants de TPE, là où les mails de relance restent sans effet.",
+   "La facturation électronique et les plateformes de dématérialisation se généralisent en France, mais les petits clients restent hors des radars.",
+   "Les cabinets comptables manquent de collaborateurs et perdent 30 à 40 % de leur temps sur la collecte."
+  ],
+  "whyNotYet": "Les logiciels de comptabilité offrent des portails de dépôt que les clients ignorent, et les outils de relance automatisent des mails sans lire les réponses. Un agent qui parle, insiste et trie les pièces n’était pas assez fiable avant 2028.",
+  "customer": {
+   "who": "Cabinets d’expertise comptable de 5 à 50 collaborateurs, et leurs clients TPE et PME.",
+   "trigger": "Chaque mois, à la clôture, quand la moitié des justificatifs manquent encore."
+  },
+  "model": {
+   "lines": [
+    "Cabinet — 480 $/mois, jusqu’à 80 clients",
+    "Réseau — 390 $/mois par cabinet à partir de 5 cabinets",
+    "Commission — 0,80 $ par pièce collectée au-delà du forfait"
+   ],
+   "motion": "Vente directe aux cabinets via les salons professionnels et les éditeurs de logiciels comptables."
+  },
+  "math": {
+   "units": 2100,
+   "unitsLabel": "cabinets abonnés",
+   "rate": 480,
+   "rateLabel": "$/mois",
+   "share": "≈ 9 % des cabinets français, ou 3 % du marché européen des cabinets d’expertise comptable."
+  },
+  "months": 30,
+  "score": 85,
+  "moat": "Le taux de réponse par client et par canal, et l’historique des anomalies détectées, qui rendent l’agent plus efficace chaque mois.",
+  "competition": "Logiciels de comptabilité avec portails clients, outils de relance automatique, prestataires de saisie : aucun ne combine relance vocale, lecture des pièces et contrôle avant saisie.",
+  "mvp": [
+   "Connexion à un logiciel comptable et liste des pièces manquantes.",
+   "Relance SMS puis vocale avec dépôt par photo ou par lien.",
+   "Classement automatique et alerte sur les anomalies : TVA, doublons, montants."
+  ],
+  "risks": [
+   "Les cabinets sont conservateurs et craignent qu’un agent parle à leurs clients à leur place : le ton et la validation par le cabinet doivent être impeccables.",
+   "La multiplicité des logiciels comptables ralentit l’intégration."
+  ],
+  "twist": "Entrer par les cabinets de 10 à 30 collaborateurs : assez gros pour payer, assez petits pour décider vite."
+ },
+ {
+  "id": "17",
+  "slug": "explication",
+  "name": "Explication",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Droit & vie quotidienne",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "Le recours contre les décisions prises par des machines.",
+  "pitch": "Refus de crédit, de location, d’assurance ou de prestation, amende automatique : Explication analyse la décision, identifie le traitement automatisé qui l’a produite, réclame les règles et les données utilisées, puis rédige un recours ou une demande d’explication. En cas de discrimination ou d’erreur, le dossier part chez un avocat partenaire, preuves à l’appui.",
+  "whyNow": [
+   "Le RGPD et l’AI Act renforcent le droit à l’explication et à la contestation des décisions automatisées, mais les recours individuels restent rares et complexes.",
+   "Administrations et entreprises utilisent massivement scores et modèles pour décider, sans guichet lisible pour contester.",
+   "Les agents savent lire un contrat, un score ou une notification et produire un courrier juridique personnalisé en quelques minutes."
+  ],
+  "whyNotYet": "Les associations de consommateurs et les avocats traitent ces litiges à l’unité, et les plateformes de recours se concentrent sur les amendes ou les abonnements. Un service dédié aux décisions algorithmiques, maîtrisant le RGPD et l’AI Act, n’existe pas.",
+  "customer": {
+   "who": "Particuliers et petits indépendants qui ont reçu une décision automatisée défavorable et veulent comprendre et contester.",
+   "trigger": "À la réception d’un refus ou d’une sanction dont les raisons ne sont pas claires."
+  },
+  "model": {
+   "lines": [
+    "Protection — 15 $/mois, recours illimités",
+    "Recours ponctuel — 49 $ par dossier",
+    "Avocat partenaire — 20 % des honoraires si le dossier va au tribunal"
+   ],
+   "motion": "Référencement sur les requêtes « refus de crédit sans explication » et partenariats avec les associations de consommateurs et les syndicats."
+  },
+  "math": {
+   "units": 70000,
+   "unitsLabel": "abonnés",
+   "rate": 15,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,2 % des ménages français, avec un objectif de 1 % en Europe d’ici 2030."
+  },
+  "months": 24,
+  "score": 86,
+  "moat": "La base des décisions contestées, des réponses obtenues et des arguments qui gagnent, par secteur et par type de modèle.",
+  "competition": "Associations de consommateurs, avocats, plateformes de recours pour amendes, services de demandes RGPD en ligne : aucun ne couvre la décision automatisée de bout en bout.",
+  "mvp": [
+   "Analyse d’une notification ou d’un refus et identification du fondement.",
+   "Génération de la demande d’explication RGPD et du recours.",
+   "Tableau de bord des délais et escalade vers un avocat partenaire."
+  ],
+  "risks": [
+   "Le droit à l’explication est encore interprété différemment selon les juridictions : il faut parier sur la jurisprudence européenne.",
+   "Les entreprises peuvent répondre de manière dilatoire, allongeant le délai de résolution."
+  ],
+  "twist": "Commencer par les refus de location et de crédit, deux décisions très fréquentes, mal expliquées et fortement partagées sur les réseaux sociaux."
+ },
+ {
+  "id": "18",
+  "slug": "accord",
+  "name": "Accord",
+  "type": "Site",
+  "format": "Site & app web",
+  "sector": "Restauration & nutrition",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "Le guide des restaurants pour ceux qui ne peuvent plus tout manger.",
+  "pitch": "Accord sait ce que vous pouvez manger : allergies, intolérances, traitement GLP-1, diabète, grossesse, végétarisme. Le service lit les cartes des restaurants partenaires, recompose les plats avec le chef, indique les portions adaptées et réserve votre table avec vos contraintes déjà transmises en cuisine. Vous arrêtez de négocier votre assiette à chaque sortie.",
+  "whyNow": [
+   "Les traitements GLP-1 (Ozempic, Wegovy, Mounjaro) modifient l’appétit et les besoins nutritionnels de millions de personnes, mais les restaurants n’ont aucun outil pour s’adapter.",
+   "Les allergies alimentaires touchent 6 à 8 % des enfants et 3 à 4 % des adultes en Europe ; la restauration hors domicile reste le premier lieu d’accident.",
+   "Les modèles savent lire une carte, croiser des ingrédients et générer une fiche cuisine modifiée en quelques secondes."
+  ],
+  "whyNotYet": "Les applications de recettes et de régimes fonctionnent à la maison, et les restaurants n’ont ni le temps ni les compétences pour recalculer chaque plat. Personne n’avait construit le pont entre le client, sa contrainte médicale et la cuisine.",
+  "customer": {
+   "who": "Personnes sous GLP-1, allergies ou régimes médicaux qui sortent au restaurant au moins deux fois par mois ; restaurants qui veulent capter cette clientèle.",
+   "trigger": "Avant une réservation, ou en lisant une carte en ligne."
+  },
+  "model": {
+   "lines": [
+    "Membre — 12 $/mois, fiches plats et réservation prioritaire",
+    "Restaurants — 79 $/mois, fiches techniques adaptées et mise en avant",
+    "Assureurs et mutuelles — 2 $ par bénéficiaire et par mois"
+   ],
+   "motion": "Partenariats avec les applications de réservation, les diététiciens et les associations de patients."
+  },
+  "math": {
+   "units": 90000,
+   "unitsLabel": "membres",
+   "rate": 12,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,3 % des ménages français, et quelques milliers de restaurants partenaires."
+  },
+  "months": 24,
+  "score": 79,
+  "moat": "La base des cartes et des adaptations validées par les chefs, et le profil alimentaire de chaque membre, qui rendent les recommandations de plus en plus précises.",
+  "competition": "Applications d’allergies et de régimes, cartes en ligne, applications de réservation : aucune ne fait collaborer le client et la cuisine sur un plat précis.",
+  "mvp": [
+   "Scan d’une carte et analyse des plats compatibles avec un profil.",
+   "Fiche d’adaptation envoyée au restaurant avant la réservation.",
+   "Partenariat avec 50 restaurants pilotes dans deux villes."
+  ],
+  "risks": [
+   "Une erreur sur un allergène peut être grave : la validation par le restaurant est obligatoire avant tout service.",
+   "Les restaurants ont une marge faible et peu de temps pour adopter un nouvel outil."
+  ],
+  "twist": "Entrer par les restaurants : une fiche « compatible GLP-1 » les démarque auprès d’une clientèle solvable qui a abandonné les grandes portions."
+ },
+ {
+  "id": "19",
+  "slug": "repere",
+  "name": "Repère",
+  "type": "Site",
+  "format": "Plateforme web",
+  "sector": "Immobilier",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "L’agent immobilier qui travaille pour l’acheteur, pas pour le vendeur.",
+  "pitch": "Repère surveille tous les biens mis en vente, y compris avant les portails, vérifie les annonces, reconstruit l’historique de prix et de travaux, prépare vos visites et négocie pour vous. Il monte le dossier de financement, détecte les défauts (DPE, servitudes, copropriété) et vous dit quand ne pas acheter.",
+  "whyNow": [
+   "Les transactions ralentissent et les délais de vente s’allongent : les vendeurs sont plus ouverts à la négociation, les acheteurs ont besoin d’un avantage.",
+   "Les données de vente, de DPE et de copropriété sont ouvertes, et les modèles savent croiser un bien avec son quartier, son bâti et son historique.",
+   "Les agences en ligne et les mandataires ont numérisé les annonces, mais aucun service ne représente l’acheteur."
+  ],
+  "whyNotYet": "Les chasseurs immobiliers coûtent 2 à 5 % du prix et ne travaillent que pour une clientèle aisée. Une version agentique, accessible à 29 $/mois, capable de négocier et de vérifier les documents, n’existe pas.",
+  "customer": {
+   "who": "Primo-accédants et acheteurs de résidence principale ou d’investissement locatif, en France et en Europe.",
+   "trigger": "Quand les recherches deviennent sérieuses, souvent après deux ou trois visites décevantes."
+  },
+  "model": {
+   "lines": [
+    "Chercheur — 29 $/mois, veille, alertes et analyse des annonces",
+    "Négociateur — 59 $/mois, visites préparées et négociation assistée",
+    "Success fee — 1 % du prix économisé par rapport au prix affiché"
+   ],
+   "motion": "Contenu sur l’immobilier et les arnaques, partenariats avec les courtiers en crédit et les notaires."
+  },
+  "math": {
+   "units": 37000,
+   "unitsLabel": "acheteurs abonnés",
+   "rate": 29,
+   "rateLabel": "$/mois",
+   "share": "≈ 4 % des acheteurs particuliers français, sur un marché de 900 000 transactions par an."
+  },
+  "months": 30,
+  "score": 78,
+  "moat": "L’historique des biens, des baisses de prix et des défauts détectés, et le taux de négociation obtenu par bien.",
+  "competition": "Portails d’annonces, chasseurs immobiliers, courtiers en crédit, réseaux d’agences : tous sont rémunérés par le vendeur ou par le prêt, aucun par l’acheteur.",
+  "mvp": [
+   "Veille multi-sources avec alertes et score de potentiel.",
+   "Rapport de bien : prix historiques, DPE, risques, copropriété.",
+   "Assistant de visite et trame de négociation personnalisée."
+  ],
+  "risks": [
+   "La disponibilité des données de vente et de copropriété varie fortement selon les pays.",
+   "La promesse de détecter les biens avant les portails est difficile à tenir sans accords avec les agences."
+  ],
+  "twist": "Commencer par les investisseurs locatifs : ils achètent souvent, comparent vite et paient volontiers pour un avantage chiffré."
+ },
+ {
+  "id": "20",
+  "slug": "guichet",
+  "name": "Guichet",
+  "type": "Site",
+  "format": "Plateforme web",
+  "sector": "Financement public",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "Le chasseur de subventions qui n’est payé que si l’aide est obtenue.",
+  "pitch": "Guichet scanne en continu les aides publiques et privées — Bpifrance, régions, ADEME, fonds européens, appels à projets — et identifie celles qui collent à votre entreprise. L’agent monte le dossier, rédige le mémoire, constitue les pièces et suit l’instruction ; vous ne payez qu’un pourcentage de ce que vous obtenez.",
+  "whyNow": [
+   "Des dizaines de milliards d’aides publiques sont mobilisées pour l’IA, la transition énergétique et la réindustrialisation, mais une grande partie des TPE et PME ne déposent jamais de dossier par méconnaissance ou manque de temps.",
+   "Les agents savent lire un appel à projets, vérifier l’éligibilité et rédiger un dossier argumenté à partir des documents de l’entreprise.",
+   "Les cabinets de subventions prennent 10 à 20 % de commission et refusent les petits dossiers, faute de rentabilité."
+  ],
+  "whyNotYet": "Les consultants en subventions travaillent au cas par cas, avec des équipes humaines ; les bases d’aides sont éparpillées et les critères changent en permanence. Un agent capable de trier, rédiger et suivre pour un coût marginal faible n’existait pas.",
+  "customer": {
+   "who": "TPE et PME de 5 à 250 salariés — artisans, commerces, start-up industrielles — qui investissent ou veulent se transformer.",
+   "trigger": "Avant un investissement (machine, recrutement, rénovation, numérique) ou après avoir entendu parler d’une aide sans savoir si elle s’applique."
+  },
+  "model": {
+   "lines": [
+    "Diagnostic — gratuit, carte des aides accessibles",
+    "Dossier accompagné — 15 % de la subvention obtenue",
+    "Veille en marque blanche — 39 $/mois pour les cabinets et les experts-comptables"
+   ],
+   "motion": "Partenariats avec les experts-comptables, les fédérations de branches et les réseaux de conseillers."
+  },
+  "math": {
+   "units": 1000,
+   "unitsLabel": "dossiers déposés par mois",
+   "rate": 1050,
+   "rateLabel": "$ de commission moyenne",
+   "share": "12 000 dossiers par an, soit environ 1 % des aides publiques versées chaque année aux entreprises françaises."
+  },
+  "months": 24,
+  "score": 84,
+  "moat": "La base des aides, des critères d’éligibilité et des dossiers gagnants, mise à jour en continu, et le réseau de relations avec les instructeurs.",
+  "competition": "Cabinets de consultants en subventions, experts-comptables, plateformes d’aides publiques : chers, centrés sur les grands dossiers, sans moteur de rédaction automatisé.",
+  "mvp": [
+   "Veille des aides nationales et régionales pour trois secteurs.",
+   "Diagnostic d’éligibilité en 10 minutes à partir de la liasse fiscale.",
+   "Génération du dossier et suivi de l’instruction avec rappels."
+  ],
+  "risks": [
+   "Les subventions sont versées après instruction, parfois 12 à 18 mois plus tard : la trésorerie doit tenir.",
+   "Les critères politiques peuvent changer brutalement et réduire le gisement d’aides."
+  ],
+  "twist": "Vendre les diagnostics gratuits aux experts-comptables en marque blanche : ils ouvrent la porte à des milliers de TPE et prennent une part de la commission."
+ },
+ {
+  "id": "21",
+  "slug": "friche",
+  "name": "Friche",
+  "type": "Site",
+  "format": "Place de marché",
+  "sector": "Commerce & immobilier",
+  "market": "B2B2C",
+  "year": 2027,
+  "tagline": "Le marché des locaux vides et des commerces qui n’ont pas les moyens d’attendre.",
+  "pitch": "Friche recense les locaux commerciaux vacants, boutiques éphémères, corners et emplacements improbables, puis les propose aux marques, artisans et créateurs qui veulent tester un lieu sans bail de dix ans. L’agent trouve le lieu, négocie les conditions, monte le dossier d’urbanisme et remplit le calendrier.",
+  "whyNow": [
+   "Les centres-villes comptent des millions de mètres carrés de locaux vacants, et les communes cherchent à les réactiver.",
+   "Le commerce itinérant et les boutiques éphémères explosent, portés par les marques nées en ligne et les créateurs.",
+   "Les agents savent croiser données de passage, loyers et réglementation pour proposer le bon emplacement du premier coup."
+  ],
+  "whyNotYet": "Les agences immobilières commerciales défendent les baux longs, et les plateformes de locaux éphémères restent des annuaires sans accompagnement. Il manquait un agent qui négocie, vérifie les règles et remplit le calendrier.",
+  "customer": {
+   "who": "Marques en ligne, créateurs, artisans et restaurateurs qui veulent tester un point de vente pendant 1 à 6 mois.",
+   "trigger": "Avant une période forte (fêtes, été), un lancement de produit ou une envie de tester une ville."
+  },
+  "model": {
+   "lines": [
+    "Découverte — 340 $/mois, accès aux lieux et négociation",
+    "Marque — 690 $/mois, dossier d’urbanisme et planning",
+    "Commission — 8 % du loyer sur les boutiques éphémères"
+   ],
+   "motion": "Partenariats avec les mairies, les foncières, les agences de retail et les marques nées en ligne."
+  },
+  "math": {
+   "units": 3100,
+   "unitsLabel": "marques abonnées",
+   "rate": 340,
+   "rateLabel": "$/mois",
+   "share": "≈ 2 % des 150 000 marques et artisans qui testent un point de vente en Europe chaque année."
+  },
+  "months": 30,
+  "score": 76,
+  "moat": "Le catalogue de lieux négociables, l’historique de performance par emplacement et les relations avec les mairies.",
+  "competition": "Agences commerciales, plateformes de pop-up stores, annuaires de locaux vacants : aucun n’orchestre la recherche, l’urbanisme et l’installation clé en main.",
+  "mvp": [
+   "Catalogue de 300 locaux éphémères dans deux métropoles.",
+   "Simulateur de rentabilité par emplacement à partir des données de passage.",
+   "Dossier de changement d’usage pré-rempli."
+  ],
+  "risks": [
+   "Chaque commune a ses règles d’urbanisme et de changement d’usage : la standardisation est difficile.",
+   "Le modèle dépend des propriétaires acceptant les durées courtes."
+  ],
+  "twist": "Travailler avec les mairies qui veulent redynamiser leur centre-ville : elles deviennent le premier canal d’approvisionnement en locaux."
+ },
+ {
+  "id": "22",
+  "slug": "droits",
+  "name": "Droits",
+  "type": "Site",
+  "format": "Registre & place de marché",
+  "sector": "Création & IA",
+  "market": "B2B2C",
+  "year": 2027,
+  "tagline": "La société de gestion des droits de votre voix, de votre visage et de votre style.",
+  "pitch": "Droits permet aux comédiens, créateurs, mannequins et musiciens d’enregistrer leur voix, leur visage ou leur signature stylistique, de fixer leurs conditions et leurs prix, puis de laisser les studios licencier leur double numérique. Chaque utilisation est tracée, plafonnée et payée ; les usages non autorisés sont détectés et signalés.",
+  "whyNow": [
+   "Les studios peuvent cloner une voix ou un visage en quelques minutes, et l’AI Act européen impose désormais de la transparence sur les contenus synthétiques.",
+   "Les acteurs et doubleurs américains ont obtenu des garde-fous contractuels, mais les indépendants européens n’ont aucun guichet pour monétiser leur image.",
+   "Les modèles de détection et de tatouage numérique (C2PA) permettent de suivre un contenu généré et de retrouver la licence."
+  ],
+  "whyNotYet": "Les bourses de voix existent chez quelques plateformes, et les syndicats négocient des accords cadres, mais aucun registre indépendant ne gère à la fois le consentement, les prix, la traçabilité et les recours pour tous les métiers de la création.",
+  "customer": {
+   "who": "Comédiens, doubleurs, mannequins, musiciens et créateurs ; studios, marques et agences qui veulent utiliser des doubles numériques sans risque juridique.",
+   "trigger": "Quand une marque ou un studio demande à utiliser leur image ou leur voix générée, ou quand ils découvrent un usage non autorisé."
+  },
+  "model": {
+   "lines": [
+    "Créateur — inscription gratuite, 10 % de commission sur les licences",
+    "Studio — 15 % de commission, tableau de bord et conformité",
+    "Marque — 29 $/mois pour la détection d’usages non autorisés"
+   ],
+   "motion": "Partenariats avec les syndicats d’artistes, les agences de talents et les organisations professionnelles du cinéma et de la publicité."
+  },
+  "math": {
+   "units": 7000000,
+   "unitsLabel": "$ de licences par mois",
+   "rate": 0.15,
+   "rateLabel": "de commission",
+   "share": "7 M$ de licences mensuelles, soit ≈ 3 % du marché mondial de la licence d’image et de voix à horizon 2029."
+  },
+  "months": 36,
+  "score": 86,
+  "moat": "Le registre des consentements et des licences, et la base d’empreintes vocales et visuelles qui permet de tracer chaque utilisation.",
+  "competition": "Bourses de voix propriétaires, agents d’artistes, syndicats : personne n’offre de registre indépendant, multi-studio, avec recours.",
+  "mvp": [
+   "Enrôlement vocal et visuel avec conditions et grille tarifaire.",
+   "Contrats de licence générés et journalisés pour les studios.",
+   "Détection d’usages non autorisés sur les principales plateformes."
+  ],
+  "risks": [
+   "Les plateformes d’IA peuvent imposer leurs propres conditions et court-circuiter le registre.",
+   "La détection d’usages non autorisés reste imparfaite et les recours juridiques sont longs."
+  ],
+  "twist": "Commencer par les doubleurs et les comédiens de doublage : c’est le métier le plus directement menacé, donc le plus motivé à s’organiser."
+ },
+ {
+  "id": "23",
+  "slug": "fait-main",
+  "name": "Fait Main",
+  "type": "Site",
+  "format": "Place de marché",
+  "sector": "Artisanat & création",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "Le marché de ce qui est vraiment fait par des humains.",
+  "pitch": "Fait Main est un marché de créateurs, d’artisans et de prestataires dont le travail est certifié sans génération artificielle : portraits, discours, faire-part, musique pour un mariage, objets, retouches, gâteaux, décorations. Chaque prestation est signée, tracée et vérifiée ; les clients qui cherchent du vrai savent exactement ce qu’ils achètent.",
+  "whyNow": [
+   "La défiance envers les contenus synthétiques devient un moteur d’achat : en 2027, « fait par un humain » est un argument de vente.",
+   "Les labels et certificats de provenance (C2PA, Not By AI) existent, mais aucun marché ne les transforme en commandes.",
+   "Les créateurs indépendants perdent de la visibilité au milieu des contenus générés et cherchent des canaux de confiance."
+  ],
+  "whyNotYet": "Les plateformes de services et d’artisanat sont envahies par les offres générées par IA, et les labels restent déclaratifs. Un marché avec vérification du processus de production, adapté aux commandes personnelles, n’existe pas.",
+  "customer": {
+   "who": "Particuliers et entreprises qui achètent des créations ou des prestations pour des moments importants (mariage, naissance, deuil, cadeau, événement) et refusent l’IA.",
+   "trigger": "À l’approche d’un événement, quand l’offre standard paraît interchangeable et que le client veut quelque chose de vrai."
+  },
+  "model": {
+   "lines": [
+    "Commission — 15 % sur chaque prestation",
+    "Abonnement créateur — 19 $/mois pour la vitrine et le badge vérifié",
+    "Entreprises — 99 $/mois pour des commandes récurrentes certifiées"
+   ],
+   "motion": "Partenariats avec les wedding planners, les mairies, les écoles et les médias locaux ; campagne « fait main »."
+  },
+  "math": {
+   "units": 7200000,
+   "unitsLabel": "$ de commandes par mois",
+   "rate": 0.15,
+   "rateLabel": "de commission",
+   "share": "≈ 6 000 prestations à 1 200 $ par mois, soit une infime part du marché européen des services créatifs."
+  },
+  "months": 30,
+  "score": 80,
+  "moat": "La communauté de créateurs vérifiés et le protocole de preuve de fabrication humaine, qui devient la référence du label.",
+  "competition": "Plateformes de services (Fiverr, Malt), places de marché d’artisanat (Etsy), agences de wedding planners : aucune ne certifie l’absence d’IA dans la production.",
+  "mvp": [
+   "Vitrine et badge « fait main » avec vérification par appel vidéo.",
+   "Commande, paiement et messagerie pour trois catégories : discours, portraits, musique.",
+   "Lancement sur une seule ville avec 100 créateurs."
+  ],
+  "risks": [
+   "La vérification humaine ne passe pas à l’échelle sans coût.",
+   "Les plateformes généralistes peuvent lancer leur propre label et capter la demande."
+  ],
+  "twist": "Commencer par les discours et les cérémonies : le client a peur d’un texte générique généré par IA, et le délai court crée l’urgence."
+ },
+ {
+  "id": "24",
+  "slug": "carton",
+  "name": "Carton",
+  "type": "Site",
+  "format": "Plateforme de service",
+  "sector": "Déménagement",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "Le déménagement de A à Z, piloté par un agent.",
+  "pitch": "Carton prend tout en charge : il cherche le logement, planifie la date, résilie les contrats, transfère les écoles et les abonnements, compare les déménageurs, réserve le stationnement et suit les cartons. Vous recevez un planning, un budget fermé et un interlocuteur unique ; le jour J, tout est prêt.",
+  "whyNow": [
+   "Un déménagement implique en moyenne une quinzaine de démarches et une dizaine de fournisseurs, tous joignables par formulaire ou par téléphone.",
+   "Les agents savent comparer des devis, négocier des créneaux et remplir des formulaires de résiliation à votre place.",
+   "Les services de déménagement en ligne ont numérisé les devis, mais laissent toute la coordination à la charge du client."
+  ],
+  "whyNotYet": "Les comparateurs de déménageurs et les checklists administratives sont des outils ponctuels ; aucun service ne prend la responsabilité de l’ensemble du déménagement avec un budget garanti.",
+  "customer": {
+   "who": "Ménages qui déménagent pour un nouveau travail, un achat ou une séparation, à plus de 50 km, et n’ont pas le temps de coordonner.",
+   "trigger": "À la signature du bail ou de l’acte de vente, quand la date tombe dans six semaines."
+  },
+  "model": {
+   "lines": [
+    "Essentiel — 300 $ par déménagement, coordination complète",
+    "Confort — 590 $, avec recherche de logement et devis négociés",
+    "Partenaires — 12 % de commission sur les déménageurs et les services recommandés"
+   ],
+   "motion": "Partenariats avec les agences immobilières, les courtiers et les employeurs qui accompagnent la mobilité."
+  },
+  "math": {
+   "units": 3500,
+   "unitsLabel": "déménagements par mois",
+   "rate": 300,
+   "rateLabel": "$ de marge par dossier",
+   "share": "≈ 3 % des 1,4 million de déménagements annuels en France."
+  },
+  "months": 24,
+  "score": 82,
+  "moat": "Le réseau de déménageurs notés et le moteur de coordination des démarches, qui devient plus rapide et moins cher à chaque dossier.",
+  "competition": "Comparateurs de devis, services de cartons et de garde-meuble, checklists en ligne : aucun n’orchestre l’ensemble avec un budget ferme.",
+  "mvp": [
+   "Plan personnalisé et budget fermé en 5 minutes.",
+   "Résiliation et transfert des douze contrats les plus fréquents.",
+   "Sélection et réservation de trois déménageurs comparés."
+  ],
+  "risks": [
+   "La coordination humaine reste lourde sur les cas complexes, ce qui comprime la marge.",
+   "Une erreur de résiliation ou un retard de déménageur peut coûter cher en dédommagement."
+  ],
+  "twist": "Se brancher sur les agences immobilières : au moment de la signature du bail, le futur locataire a déjà la tête ailleurs et accepte volontiers le service."
+ },
+ {
+  "id": "25",
+  "slug": "auteur",
+  "name": "Auteur",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Médias & édition",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Le moteur des contenus dont on peut prouver qu’ils sont humains.",
+  "pitch": "Auteur est le moteur et l’API qui alimentent médias et marques en contenus créés par des humains : reportages, billets, portraits, newsletters, fiches produit. Chaque texte est commandé à un auteur identifié, relu, signé, puis tracé avec sa provenance C2PA et son historique de création. Les rédactions publient un contenu qu’elles peuvent défendre, les marques affichent un label vérifiable et les lecteurs savent qui a écrit.",
+  "whyNow": [
+   "Le public et les annonceurs se méfient des textes générés en masse, et les plateformes imposent de plus en plus de signaler les contenus synthétiques.",
+   "Le règlement européen sur l’IA et le standard C2PA donnent enfin un cadre technique et juridique pour prouver l’origine d’un contenu.",
+   "Les rédactions ont réduit leurs effectifs et sous-traitent : il leur manque un guichet fiable pour commander, relire et vérifier des textes humains."
+  ],
+  "whyNotYet": "Les banques d’articles et les places de marché de rédaction vendent des textes sans tracer leur production, et les labels « humain » restent déclaratifs. Un moteur qui relie auteurs, commande, relecture et preuve cryptographique n’existait pas, faute de standard de provenance largement adopté et de modèles capables de contrôler un processus complet.",
+  "customer": {
+   "who": "Rédactions, studios de marque, agences et directions de la communication qui publient régulièrement et doivent montrer que leurs contenus sont humains.",
+   "trigger": "Avant une campagne, un appel d’offres ou une crise de confiance, quand un client, un annonceur ou un régulateur demande des preuves."
+  },
+  "model": {
+   "lines": [
+    "API — 130 $/mois, 20 contenus tracés et signature de provenance",
+    "Rédaction — 0,25 $ par mot, auteur identifié, relecture et journal de création",
+    "Label — 490 $/mois, page de certification et vérification publique des contenus"
+   ],
+   "motion": "Vente directe aux rédactions et aux directions de communication, puis partenariats avec les agences, les annonceurs et les éditeurs de CMS."
+  },
+  "math": {
+   "units": 8000,
+   "unitsLabel": "entreprises abonnées",
+   "rate": 130,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 600 000 entreprises médias et marques concernées en Europe et en Amérique du Nord."
+  },
+  "months": 30,
+  "score": 84,
+  "moat": "Le registre des auteurs, des commandes et des preuves de provenance, et l’historique des contenus certifiés que les clients ne peuvent pas recréer ailleurs.",
+  "competition": "Banques d’articles, plateformes de rédaction freelance, agences de contenu et grands cabinets de relations publiques : aucun ne fournit de preuve de création humaine vérifiable.",
+  "mvp": [
+   "Commande d’un texte et signature par un auteur identifié, avec journal de révision.",
+   "Empreinte C2PA apposée à chaque contenu et vérifiable par un lien public.",
+   "Intégration aux principaux CMS et export vers les réseaux sociaux."
+  ],
+  "risks": [
+   "Le label peut être contourné si un concurrent propose la même certification moins cher, et la vérification d’un humain reste déclarative à la source.",
+   "Les rédactions ont des budgets serrés : l’argument de preuve doit devenir une exigence commerciale, pas une option."
+  ],
+  "twist": "Commencer par les marques, pas par les médias : une direction marketing qui craint un bad buzz paie plus vite qu’une rédaction en crise de modèle."
+ },
+ {
+  "id": "26",
+  "slug": "meridien",
+  "name": "Méridien",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Santé",
+  "market": "B2B2C",
+  "year": 2028,
+  "tagline": "Le second avis médical qui ne vous laisse pas seul face à un diagnostic.",
+  "pitch": "Méridien rassemble votre dossier médical — comptes rendus, imagerie, analyses, traitements —, le structure, le compare aux recommandations en vigueur et aux cas similaires, puis vous met en relation avec un spécialiste indépendant pour un second avis. Vous recevez un rapport clair, les questions à poser et, si nécessaire, une téléconsultation avec un médecin qui connaît déjà votre dossier. En cas de décision lourde, vous n’êtes plus seul.",
+  "whyNow": [
+   "Les délais pour obtenir un avis spécialisé s’allongent et les déserts médicaux poussent les patients à chercher une réponse ailleurs.",
+   "Les dossiers médicaux sont dématérialisés et les API de santé permettent de récupérer comptes rendus et imagerie avec le consentement du patient.",
+   "Les modèles savent résumer un dossier complexe, repérer les examens manquants et confronter un diagnostic à la littérature médicale."
+  ],
+  "whyNotYet": "Les services de second avis existants sont hospitaliers, lents et réservés à quelques spécialités, et les plateformes de téléconsultation vendent un rendez-vous, pas une analyse contradictoire. Il manquait l’orchestration du dossier et un réseau de spécialistes indépendants rémunérés à l’acte.",
+  "customer": {
+   "who": "Patients confrontés à un diagnostic grave, une chirurgie, un traitement lourd ou une maladie rare, et leurs proches qui cherchent une réponse.",
+   "trigger": "Quand un médecin propose une opération, prescrit un traitement lourd ou annonce un diagnostic qui fait peur."
+  },
+  "model": {
+   "lines": [
+    "Dossier — 290 $ par second avis, dossier structuré et rapport comparatif",
+    "Suivi — 39 $/mois, relances, questions au spécialiste et mise à jour du dossier",
+    "Employeurs et mutuelles — 12 $ par salarié et par an pour l’accès au service"
+   ],
+   "motion": "Partenariats avec les mutuelles, les employeurs, les associations de patients et les médecins traitants."
+  },
+  "math": {
+   "units": 3800,
+   "unitsLabel": "dossiers par mois",
+   "rate": 290,
+   "rateLabel": "$ par dossier",
+   "share": "≈ 0,05 % des 90 millions de consultations spécialisées annuelles en France, avec une ambition européenne."
+  },
+  "months": 30,
+  "score": 85,
+  "moat": "La base des cas comparés et des rapports produits, le réseau de spécialistes indépendants et les accords avec les payeurs, difficiles à reconstituer.",
+  "competition": "Services hospitaliers de second avis, plateformes de téléconsultation, cabinets de conseil médical et associations de patients : aucun n’orchestre le dossier et l’avis indépendant de bout en bout.",
+  "mvp": [
+   "Import et structuration du dossier depuis les comptes rendus et l’imagerie.",
+   "Rapport de second avis avec questions à poser et examens manquants.",
+   "Téléconsultation avec un spécialiste partenaire et compte rendu partagé."
+  ],
+  "risks": [
+   "La responsabilité médicale impose que le rapport reste un outil d’aide : le spécialiste signe l’avis, la plateforme organise.",
+   "Le recrutement de spécialistes disponibles et le remboursement par les mutuelles sont lents à obtenir."
+  ],
+  "twist": "Commencer par l’orthopédie et la cancérologie, où une décision chirurgicale ou thérapeutique pèse lourd et où les patients cherchent activement un deuxième avis."
+ },
+ {
+  "id": "27",
+  "slug": "apres",
+  "name": "Après",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Succession & famille",
+  "market": "B2C",
+  "year": 2028,
+  "tagline": "La succession, sans les dossiers qui traînent pendant des années.",
+  "pitch": "Après prend en charge une succession de bout en bout : il inventorie les biens, comptes, contrats et dettes, répartit la masse entre les héritiers, prépare les démarches auprès des banques, des assurances et des administrations, et coordonne le notaire avec l’étude partenaire. Chaque héritier voit qui doit fournir quoi, les délais et les sommes en jeu ; vous savez où en est le dossier sans passer des heures au téléphone.",
+  "whyNow": [
+   "Le nombre de successions augmente avec le vieillissement de la population, et les familles sont plus dispersées géographiquement.",
+   "Les banques, assureurs et administrations se sont ouverts aux échanges numériques, et les documents se dématérialisent.",
+   "Les modèles savent lire un acte notarié, un contrat d’assurance vie et un relevé bancaire, puis reconstituer la masse successorale."
+  ],
+  "whyNotYet": "Les notaires et les généalogistes travaillent sur des dossiers papier, et les plateformes juridiques vendent des modèles ou des informations. Aucun service ne prend en charge l’inventaire, le partage et la coordination avec le notaire pour 39 $/mois.",
+  "customer": {
+   "who": "Héritiers de 30 à 65 ans, souvent deux à quatre dans la fratrie, qui doivent régler une succession en France ou en Europe.",
+   "trigger": "Au décès d’un proche, quand la première lettre de la banque ou du notaire arrive."
+  },
+  "model": {
+   "lines": [
+    "Famille — 39 $/mois par succession active, inventaire et partage",
+    "Démarches — 19 $ par courrier ou dossier envoyé à un organisme",
+    "Notaire — coordination partagée avec les études partenaires, sans frais supplémentaire"
+   ],
+   "motion": "Partenariats avec les notaires, les pompes funèbres, les assureurs et les réseaux de généalogistes."
+  },
+  "math": {
+   "units": 27000,
+   "unitsLabel": "successions actives",
+   "rate": 39,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 2,7 millions de successions ouvertes chaque année en France et en Europe, sur une durée moyenne de douze mois."
+  },
+  "months": 30,
+  "score": 87,
+  "moat": "Le mode opératoire des successions, les modèles de courriers et la base de ce que chaque organisme exige, plus la confiance des familles.",
+  "competition": "Notaires, plateformes de droit en ligne, généalogistes, banques et assureurs : chacun traite sa part, aucun n’orchestre l’ensemble pour la famille.",
+  "mvp": [
+   "Inventaire guidé des biens, comptes, contrats et dettes, héritier par héritier.",
+   "Courriers et demandes de pièces envoyés aux banques, assureurs et administrations.",
+   "Tableau de partage avec quote-parts, délais et documents à signer."
+  ],
+  "risks": [
+   "Le périmètre du notaire est encadré par la loi : le service doit s’articuler avec l’étude, pas s’y substituer.",
+   "Chaque succession combine des cas particuliers (donation, remariage, entreprise) qui demandent une expertise humaine."
+  ],
+  "twist": "Commencer par les successions bloquées depuis plus d’un an : la douleur est déjà là, la famille cherche un responsable et accepte de payer pour débloquer."
+ },
+ {
+  "id": "28",
+  "slug": "rang",
+  "name": "Rang",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Intelligence artificielle",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Le banc d’essai indépendant qui dit si un agent IA tient ses promesses.",
+  "pitch": "Rang teste les agents IA en conditions réelles pour les PME : un jeu de tâches issues de votre activité (devis, relances, comptabilité, service client), des scénarios d’erreur et de panne, puis un classement argumenté, publié et mis à jour. L’abonnement comprend la supervision en production, l’alerte en cas de dérive et une garantie de performance : si l’agent n’atteint pas le seuil promis, Rang le remplace.",
+  "whyNow": [
+   "Les PME achètent des agents IA sans moyen de comparer ce que valent les offres, et les démonstrations commerciales masquent les taux d’erreur.",
+   "Les modèles changent de version tous les mois : un agent performant en janvier peut régresser en mars sans prévenir.",
+   "Les tests automatisés et les jeux d’évaluation sont devenus assez mûrs, et les appels d’offres exigent de plus en plus de preuves."
+  ],
+  "whyNotYet": "Les analystes publient des comparatifs génériques, les intégrateurs vendent une solution unique et les éditeurs notent leurs propres produits. Un banc d’essai continu, indépendant, branché sur les tâches réelles de chaque PME, n’existe pas.",
+  "customer": {
+   "who": "PME de 10 à 500 salariés qui déploient des agents IA dans les ventes, le support, la finance ou les opérations ; et les intégrateurs qui veulent prouver leurs résultats.",
+   "trigger": "Avant de signer un abonnement à un agent, ou après une dérive constatée en production."
+  },
+  "model": {
+   "lines": [
+    "Essai — 160 $/mois, 50 scénarios par mois et classement personnalisé",
+    "Supervision — 490 $/mois, tests en continu, alertes et rapport trimestriel",
+    "Garantie — 2 000 $ par agent certifié et pris en charge en cas de sous-performance"
+   ],
+   "motion": "Partenariats avec les intégrateurs, les experts-comptables et les fédérations professionnelles, et publication d’un classement public par secteur."
+  },
+  "math": {
+   "units": 6500,
+   "unitsLabel": "PME abonnées",
+   "rate": 160,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,3 % des 2 millions de PME européennes qui auront déployé un agent IA d’ici 2028."
+  },
+  "months": 30,
+  "score": 82,
+  "moat": "La bibliothèque de tâches, de scénarios d’échec et de résultats par agent, actualisée en continu, qui devient la référence contre laquelle les éditeurs se comparent.",
+  "competition": "Cabinets d’analystes, intégrateurs, éditeurs d’agents qui s’auto-évaluent et outils de tests techniques : aucun ne combine test indépendant, supervision et garantie au tarif d’une PME.",
+  "mvp": [
+   "Import des tâches réelles et génération de 50 scénarios de test.",
+   "Rapport comparatif de trois agents avec taux de réussite et coûts.",
+   "Tableau de bord de supervision en production avec alertes de dérive."
+  ],
+  "risks": [
+   "Les éditeurs peuvent refuser d’être testés ou contester la méthode : la neutralité doit être démontrée par des protocoles publics.",
+   "La garantie de performance expose Rang à des coûts de remplacement si les tests sont trop optimistes."
+  ],
+  "twist": "Vendre d’abord aux intégrateurs, qui ont besoin de preuves pour convaincre leurs clients : ils apportent des centaines de PME d’un coup."
+ },
+ {
+  "id": "29",
+  "slug": "itineraire",
+  "name": "Itinéraire",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Voyage",
+  "market": "B2C",
+  "year": 2028,
+  "tagline": "Le voyage sans voiture, planifié, réservé, suivi.",
+  "pitch": "Itinéraire planifie des voyages en Europe sans voiture : trains, vélos, ferries, bus et correspondances locales. L’agent construit un itinéraire réaliste selon vos dates, votre budget et votre rythme, vérifie les horaires et les réservations, achète les billets, réserve les vélos et les logements, puis vous suit pendant le voyage et re-planifie en cas de grève ou de retard.",
+  "whyNow": [
+   "Le rail européen se rouvre à la concurrence et de nouvelles lignes de nuit relient les capitales, mais l’information reste éclatée entre opérateurs.",
+   "Les API de réservation ferroviaire et les données d’horaires (GTFS, Navitia) permettent de composer un voyage multimodal en temps réel.",
+   "Le train et le vélo gagnent une clientèle qui renonce à l’avion, mais aucun service ne réserve l’ensemble du trajet."
+  ],
+  "whyNotYet": "Les planificateurs de voyage produisent des listes de lieux, et les comparateurs de trains vendent un billet à la fois. Personne n’assemblait train, vélo, ferry et bus avec réservation et assistance pendant le voyage.",
+  "customer": {
+   "who": "Voyageurs européens de 25 à 55 ans qui refusent l’avion sur les trajets courts et moyens, familles et couples, cyclistes et télétravailleurs itinérants.",
+   "trigger": "Quand un projet de voyage se précise à moins de trois mois, ou quand une grève ou un retard casse le trajet."
+  },
+  "model": {
+   "lines": [
+    "Membre — 12 $/mois, itinéraires illimités et réservation assistée",
+    "Voyage — 49 $ par voyage, plan complet et billets réservés",
+    "Partenaires — 8 % de commission sur les trains, ferries, vélos et hébergements"
+   ],
+   "motion": "Contenu SEO sur les itinéraires sans voiture, partenariats avec les offices de tourisme, les loueurs de vélos et les compagnies ferroviaires."
+  },
+  "math": {
+   "units": 85000,
+   "unitsLabel": "voyageurs abonnés",
+   "rate": 12,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,3 % des 28 millions de voyageurs européens qui réservent un trajet longue distance sans voiture chaque année."
+  },
+  "months": 30,
+  "score": 77,
+  "moat": "La base des itinéraires testés, des correspondances fiables et des réservations réussies, et le journal des incidents qui améliorent les plans suivants.",
+  "competition": "Plateformes de réservation ferroviaire, planificateurs de voyage génériques, applications de randonnée et de vélo, agences spécialisées : aucun ne couvre le multimodal avec réservation et suivi en direct.",
+  "mvp": [
+   "Planificateur train, vélo, ferry et bus sur trois pays, avec budget et durée.",
+   "Réservation des billets et des vélos avec synchronisation des horaires.",
+   "Assistant en voyage : alertes de grève, retards et itinéraire de repli."
+  ],
+  "risks": [
+   "Les données de réservation ferroviaire restent fermées chez certains opérateurs, ce qui limite la promesse de réservation unique.",
+   "Les grèves et annulations imposent une assistance humaine que le prix de 12 $/mois couvre difficilement."
+  ],
+  "twist": "Commencer par les cyclistes : ils cherchent déjà des itinéraires et des trains équipés, et aucun service ne leur réserve le vélo avec le billet."
+ },
+ {
+  "id": "30",
+  "slug": "piece",
+  "name": "Pièce",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Industrie",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "La pièce qu’il vous faut, fabriquée par l’atelier le plus proche.",
+  "pitch": "Pièce transforme une photo ou un plan en devis de fabrication : l’agent identifie la pièce, choisit le matériau et le procédé, puis interroge les ateliers locaux qualifiés — usinage, impression 3D, tôlerie, découpe — et vous renvoie un devis clair, un délai et un atelier. Vous suivez la commande, le contrôle qualité et la livraison ; l’atelier reçoit un cahier des charges propre.",
+  "whyNow": [
+   "Les industriels subissent des délais d’approvisionnement irréguliers et veulent des fournisseurs locaux, plus proches et plus rapides.",
+   "Les plans techniques et les photos passent désormais par des modèles capables d’en extraire les dimensions et les tolérances.",
+   "Les ateliers artisanaux et les petites usines disposent de capacités sous-utilisées, mal visibles des acheteurs."
+  ],
+  "whyNotYet": "Les plateformes de fabrication sur mesure s’adressent aux grands comptes et imposent des plans CAO standardisés, tandis que les usines locales reçoivent des demandes par téléphone et par courriel. Aucun service ne fait la passerelle entre une photo, un devis et un atelier qualifié.",
+  "customer": {
+   "who": "Services maintenance, bureaux d’études, artisans, laboratoires et PME industrielles qui ont besoin de pièces unitaires ou de petites séries.",
+   "trigger": "Quand une pièce est cassée, introuvable ou que le fournisseur historique annonce huit semaines de délai."
+  },
+  "model": {
+   "lines": [
+    "Accès — 800 $/mois, jusqu’à 10 demandes de devis et suivi de commande",
+    "Projet — 4 % du montant de la commande pour le cahier des charges et le contrôle",
+    "Ateliers — 39 $/mois pour rejoindre le réseau et recevoir des demandes qualifiées"
+   ],
+   "motion": "Vente directe aux services de maintenance et aux bureaux d’études, partenariats avec les chambres des métiers, les fédérations industrielles et les distributeurs."
+  },
+  "math": {
+   "units": 1300,
+   "unitsLabel": "clients abonnés",
+   "rate": 800,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,4 % des 300 000 PME industrielles européennes qui commandent des pièces sur mesure chaque année."
+  },
+  "months": 30,
+  "score": 81,
+  "moat": "Le catalogue des ateliers qualifiés par capacité, matériau et délai, et l’historique des devis et des contrôles qualité.",
+  "competition": "Plateformes de fabrication en ligne, brokerages industriels, usines et ateliers locaux, distributeurs de pièces standard : aucun ne convertit une photo en devis et en atelier proche.",
+  "mvp": [
+   "Analyse d’une photo ou d’un plan et devis indicatif en 15 minutes.",
+   "Appel d’offres à trois ateliers locaux avec cahier des charges.",
+   "Suivi de commande, contrôle qualité et facturation unique."
+  ],
+  "risks": [
+   "Une erreur de cotation ou de matériau peut rendre une pièce inutilisable : la validation de l’atelier reste obligatoire.",
+   "Les ateliers peu connectés risquent de rester hors du réseau, limitant la couverture géographique."
+  ],
+  "twist": "Commencer par les pièces de maintenance d’usine : elles sont urgentes, non standard, et le client paie pour arrêter la ligne le moins longtemps possible."
+ },
+ {
+  "id": "31",
+  "slug": "digue",
+  "name": "Digue",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Climat & collectivités",
+  "market": "B2G",
+  "year": 2028,
+  "tagline": "Le jumeau numérique qui prépare votre ville à l’été 2050.",
+  "pitch": "Digue construit le jumeau numérique d’une ville moyenne : bâtiments, sols, arbres, réseaux, canaux et zones inondables. Le service simule la canicule, les îlots de chaleur, les pluies extrêmes et les crues, compare quatre ou cinq scénarios d’adaptation, chiffre les coûts et les bénéfices, puis produit un plan d’investissement présentable en conseil municipal et aux appels à projets. Vous ne partez plus d’une page blanche.",
+  "whyNow": [
+   "Les canicules et inondations se multiplient, et les villes moyennes n’ont ni géomaticien ni bureau d’études à plein temps.",
+   "Les données d’imagerie, de bâti et de réseaux deviennent accessibles, et les modèles savent simuler une ville à partir de ces couches.",
+   "Les fonds pour l’adaptation climatique augmentent, mais demandent des dossiers chiffrés et des scénarios comparés."
+  ],
+  "whyNotYet": "Les grands bureaux d’études vendent des études lourdes à 100 000 $ et plus, réservées aux grandes agglomérations, et les outils SIG restent des logiciels complexes à opérer. Un jumeau numérique à abonnement, taillé pour une ville de 10 000 à 100 000 habitants, n’existait pas.",
+  "customer": {
+   "who": "Maires et services techniques de villes moyennes, intercommunalités, départements et syndicats de bassin.",
+   "trigger": "Après une inondation ou une canicule, ou avant le dépôt d’un dossier de subvention pour l’adaptation."
+  },
+  "model": {
+   "lines": [
+    "Commune — 2 900 $/mois, jumeau numérique et quatre scénarios",
+    "Agglomération — 7 500 $/mois, multi-communes, simulation de réseaux et suivi",
+    "Étude de plan — 25 000 $ par plan d’investissement présenté aux financeurs"
+   ],
+   "motion": "Vente par les fédérations d’élus, les syndicats de l’eau et de l’énergie, les appels à projets régionaux et le bouche-à-oreille entre maires."
+  },
+  "math": {
+   "units": 350,
+   "unitsLabel": "villes abonnées",
+   "rate": 2900,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 35 000 communes françaises et européennes de plus de 10 000 habitants."
+  },
+  "months": 36,
+  "score": 79,
+  "moat": "Les modèles de ville, les scénarios chiffrés et l’historique des plans financés, réutilisables d’une commune à l’autre.",
+  "competition": "Bureaux d’études climat, éditeurs de SIG, cabinets de conseil, agences de l’eau et de l’énergie : aucun ne propose un jumeau numérique à abonnement pour villes moyennes.",
+  "mvp": [
+   "Jumeau numérique d’une ville à partir des données ouvertes de bâti et de voirie.",
+   "Simulation canicule, îlots de chaleur et inondation avec cartes d’exposition.",
+   "Comparateur de scénarios et plan d’investissement exportable."
+  ],
+  "risks": [
+   "Les cycles d’achat publics sont lents, avec des appels d’offres et des validations budgétaires annuelles.",
+   "La qualité des simulations dépend de données locales souvent incomplètes ou hétérogènes."
+  ],
+  "twist": "Commencer par le risque inondation : il est déjà budgété dans les contrats de rivière et les assurances, ce qui ouvre la porte à la canicule ensuite."
+ },
+ {
+  "id": "32",
+  "slug": "place",
+  "name": "Place",
+  "type": "Site",
+  "format": "Site web",
+  "sector": "Agents IA",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Le marché où les agents IA sont essayés, garantis et payés.",
+  "pitch": "Place est la place de marché des agents IA métiers certifiés : chaque agent est testé sur un jeu de tâches de son secteur, documenté par un contrat de niveau de service, et proposé à l’essai avant abonnement. Les entreprises comparent, essaient, signent et paient au même endroit ; Place garantit la performance, gère la facturation et le remplacement en cas de défaillance. Les éditeurs accèdent à des clients qualifiés sans construire leur propre canal.",
+  "whyNow": [
+   "Les agents IA se multiplient par milliers, mais les entreprises n’ont aucun moyen fiable de distinguer un agent robuste d’une démonstration.",
+   "L’AI Act impose aux fournisseurs de documenter leurs systèmes, et les entreprises veulent des garanties contractuelles avant de signer.",
+   "La facturation à l’usage et les API de paiement permettent de prélever une commission sur chaque abonnement sans intégration lourde."
+  ],
+  "whyNotYet": "Les annuaires d’agents sont des catalogues sans test ni contrat, et les places de marché de logiciels vendent des licences sans garantie de résultat. Il manquait un tiers de confiance qui teste, contractualise, facture et garantit les agents.",
+  "customer": {
+   "who": "Directions des opérations et acheteurs de PME et d’ETP qui veulent déployer rapidement un agent sur un métier précis ; éditeurs d’agents et intégrateurs qui cherchent des clients.",
+   "trigger": "Quand un métier est identifié (devis, relances, recrutement, support) et qu’il faut choisir un agent sans se tromper."
+  },
+  "model": {
+   "lines": [
+    "Entreprise — accès gratuit, 15 % de commission sur les abonnements",
+    "Éditeur — 590 $/mois pour l’audit de certification et la mise en avant",
+    "Garantie — 3 % du contrat pour l’assurance de performance et le remplacement"
+   ],
+   "motion": "Référencement par métier et par secteur, partenariats avec les intégrateurs, les cabinets de conseil et les fédérations professionnelles."
+  },
+  "math": {
+   "units": 6000000,
+   "unitsLabel": "$ de volume traité par mois",
+   "rate": 0.18,
+   "rateLabel": "de commission",
+   "share": "6 M$ de volume mensuel, soit ≈ 0,5 % des 1,4 Md$ dépensés chaque mois en logiciels et agents par les PME européennes."
+  },
+  "months": 36,
+  "score": 83,
+  "moat": "Le protocole de certification, les résultats de tests par métier et le flux de clients qualifiés, qui rendent la place incontournable pour les deux camps.",
+  "competition": "Annuaires d’agents IA, places de marché de logiciels, intégrateurs, cabinets de conseil et plateformes d’automatisation : aucun ne certifie, ne garantit et ne facture les agents au même endroit.",
+  "mvp": [
+   "Catalogue de 100 agents certifiés sur cinq métiers, avec fiches de tests.",
+   "Essai encadré de 14 jours avec tâches réelles et score de réussite.",
+   "Contrat type, facturation unique et commission prélevée automatiquement."
+  ],
+  "risks": [
+   "Les grands éditeurs peuvent vendre en direct et contourner la place, qui doit rester le canal le plus rentable.",
+   "La certification d’agents qui changent de version chaque mois impose des tests continus et coûteux."
+  ],
+  "twist": "Commencer par les agents de recouvrement et de relance : le retour sur investissement se mesure en jours, ce qui rend l’essai et la garantie faciles à vendre."
+ },
+ {
+  "id": "33",
+  "slug": "trace",
+  "name": "Tracé",
+  "type": "Business",
+  "format": "Bureau d’études augmenté",
+  "sector": "Construction & BTP",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "Le bureau d’études qui fait passer votre permis de construire.",
+  "pitch": "Tracé prend un projet de construction et rend un permis prêt à déposer : plans conformes au PLU, notices techniques, insertion paysagère, stationnement, assainissement, CERFA. Un binôme humain et agent relit chaque pièce, dépose le dossier en mairie, répond aux demandes de pièces et suit l’instruction jusqu’à l’arrêté. Les artisans et petits promoteurs arrêtent de perdre des mois sur des dossiers trop lourds à monter.",
+  "whyNow": [
+   "Les règles d’urbanisme et les exigences techniques (RE2020, eaux pluviales, zéro artificialisation) se sont empilées : un dossier incomplet vaut un refus.",
+   "Les bureaux d’études sont saturés et refusent les petits permis ; les dessinateurs indépendants travaillent seuls et facturent cher.",
+   "Les modèles lisent un plan, un PLU et un cadastre, croisent les contraintes et rédigent les notices en quelques minutes."
+  ],
+  "whyNotYet": "Les logiciels dessinent, mais ne rédigent ni les notices ni les réponses à l’instructeur ; les bureaux d’études facturent 2 000 à 4 000 $ un dossier qu’ils refusent. Il fallait des modèles tenant un règlement local de bout en bout et une assurance pour signer.",
+  "customer": {
+   "who": "Artisans du bâtiment, constructeurs de maisons, architectes sans bureau d’études et petits promoteurs qui déposent 2 à 20 permis par an.",
+   "trigger": "À la signature d’un devis ou d’un compromis, quand le délai d’instruction commence à courir."
+  },
+  "model": {
+   "lines": [
+    "Permis de construire — 690 $ par dossier, pièces techniques, dépôt et suivi",
+    "Étude complète — 1 290 $ par dossier, avant-projet et notices écrites",
+    "Retouches — 150 $ par dossier repris, pour un permis déjà déposé"
+   ],
+   "motion": "Vente via les négoces de matériaux et les fédérations d’artisans, puis bouche-à-oreille des dossiers acceptés."
+  },
+  "math": {
+   "units": 1150,
+   "unitsLabel": "dossiers par mois",
+   "rate": 900,
+   "rateLabel": "$ par dossier",
+   "share": "1 150 dossiers par mois, soit ≈ 3 % des permis de construire déposés chaque année en France (maisons, extensions, bâtiments professionnels et agricoles)."
+  },
+  "months": 30,
+  "score": 82,
+  "moat": "La bibliothèque des PLU, des motifs de refus et des pièces demandées commune par commune, et le taux de permis obtenus.",
+  "competition": "Bureaux d’études, maîtres d’œuvre, dessinateurs et plateformes de dépôt : tous facturent au forfait lourd, aucun ne suit le dossier jusqu’à l’arrêté.",
+  "mvp": [
+   "Pré-instruction d’un permis existant : lecture du PLU et pièces manquantes.",
+   "Génération des notices écrites et du CERFA.",
+   "Suivi des délais et réponses aux demandes de pièces sur trois communes."
+  ],
+  "risks": [
+   "Une erreur de PLU coûte un refus : chaque dossier doit être visé par un urbaniste ou un architecte habilité.",
+   "Les règles changent selon les communes : la couverture du référentiel demande un travail constant."
+  ],
+  "twist": "Entrer par les permis refusés ou bloqués en mairie : le délai court et le motif est connu, puis revenir au permis complet."
+ },
+ {
+  "id": "34",
+  "slug": "contentieux",
+  "name": "Contentieux",
+  "type": "Business",
+  "format": "Cabinet de recouvrement augmenté",
+  "sector": "Juridique & recouvrement",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "Le recouvrement des impayés qui ne s’arrête plus à la relance.",
+  "pitch": "Contentieux récupère les factures impayées des PME : contrats, bons de livraison, factures et échanges réunis en une chronologie de preuves, relance, mise en demeure, puis médiation ou injonction de payer. Des avocats partenaires plaident les affaires qui vont au tribunal ; l’entreprise suit chaque créance sans ouvrir un dossier par facture.",
+  "whyNow": [
+   "Les délais de paiement s’allongent et les défaillances augmentent : chaque PME a une pile de factures à 60 jours que personne n’a le temps de relancer.",
+   "La facture électronique obligatoire en 2026-2027 crée des preuves datées et structurées, lisibles par machine, qui tiennent devant un juge.",
+   "Les agents savent lire un contrat et un fil d’e-mails, reconstituer une chaîne de preuves et rédiger une mise en demeure conforme."
+  ],
+  "whyNotYet": "Les cabinets de recouvrement prennent 15 à 30 % et écartent les créances sous 5 000 $ ; les logiciels de relance s’arrêtent avant le contentieux ; les avocats facturent à l’heure. Personne ne reliait la preuve, la procédure et le paiement à prix fixe.",
+  "customer": {
+   "who": "PME de 5 à 250 salariés — négoce, transport, BTP, industrie, services — avec 5 à 100 factures impayées par an.",
+   "trigger": "Quand une facture dépasse 45 jours sans réponse, ou qu’un client habituel paie en retard trois échéances de suite."
+  },
+  "model": {
+   "lines": [
+    "Relance amiable — 120 $ par dossier, preuves vérifiées et mise en demeure",
+    "Contentieux — 790 $ par dossier, médiation ou assignation avec avocat partenaire",
+    "Abonnement PME — 149 $/mois, tableau de bord et relances illimitées"
+   ],
+   "motion": "Partenariats avec les experts-comptables, les fédérations de branche et les plateformes de facturation."
+  },
+  "math": {
+   "units": 2800,
+   "unitsLabel": "dossiers actifs par mois",
+   "rate": 380,
+   "rateLabel": "$ par dossier",
+   "share": "2 800 dossiers actifs par mois, soit ≈ 1 % des dossiers d’impayés B2B confiés chaque année au recouvrement en France."
+  },
+  "months": 24,
+  "score": 84,
+  "moat": "La base des chaînes de preuves gagnantes, des taux de recouvrement par débiteur et le réseau d’avocats au forfait.",
+  "competition": "Cabinets de recouvrement, affacturage, logiciels de relance, avocats : chacun couvre un étage, aucun ne va de la facture impayée à l’audience à prix lisible.",
+  "mvp": [
+   "Connexion aux factures et relances automatiques avec preuve d’envoi.",
+   "Dossier de preuves chronologique et mise en demeure signée.",
+   "Passage en médiation ou injonction avec deux avocats dans deux juridictions."
+  ],
+  "risks": [
+   "La rédaction des actes est réservée aux avocats : montage strict avec le barreau, sans partage d’honoraires prohibé.",
+   "Les débiteurs sans actif sont irrécupérables : filtrer tôt pour protéger la réputation du service."
+  ],
+  "twist": "Facturer au dossier ouvre les petits impayés de 300 à 3 000 $ que les cabinets abandonnent ; regroupés par débiteur, ils deviennent rentables."
+ },
+ {
+  "id": "35",
+  "slug": "flex",
+  "name": "Flex",
+  "type": "Business",
+  "format": "Agrégateur d’effacement",
+  "sector": "Énergie",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "La flexibilité électrique des PME industrielles, transformée en revenu.",
+  "pitch": "Flex traite l’électricité d’une PME industrielle comme une ressource : capteurs et boîtier mesurent les usages déplaçables (froid, fours, compresseurs), l’agent calcule la puissance effaçable sans toucher à la production et enrôle le site sur les marchés. Quand le réseau tend, Flex réduit la consommation, touche la prime et reverse un revenu mensuel ; le reste du temps, il pilote les heures creuses.",
+  "whyNow": [
+   "Les marchés de l’électricité et le mécanisme de capacité valorisent les petits blocs de flexibilité, et la hausse des prix rend chaque kilowatt effaçable rentable.",
+   "Compteurs communicants, capteurs et automates bon marché permettent d’arrêter un usage en quelques secondes, sans ingénieur sur place.",
+   "Les modèles de prévision croisent météo, prix et production pour décider quand effacer sans risque pour l’atelier."
+  ],
+  "whyNotYet": "Les grands agrégateurs visent les sites de plus de 10 MW et les fournisseurs servent leurs gros clients. Les PME n’ont ni capteurs ni compétence de marché, et aucun intermédiaire ne leur proposait un boîtier simple avec un revenu à la clé.",
+  "customer": {
+   "who": "PME industrielles de 30 à 400 salariés — métallurgie, agroalimentaire, plasturgie, blanchisseries, entrepôts frigorifiques — avec des usages déplaçables.",
+   "trigger": "À la réception d’une facture d’électricité en hausse, ou quand le fournisseur annonce un nouveau tarif de pointe."
+  },
+  "model": {
+   "lines": [
+    "Pilotage — 450 $/mois, boîtier, capteurs et tableau de bord",
+    "Partage des revenus de flexibilité — 30 % des gains, ≈ 550 $/mois en moyenne par site",
+    "Audit d’enrôlement — 2 900 $ une fois, réseau et intégration des automates"
+   ],
+   "motion": "Vente par les installateurs électriques et les fédérations, avec audit gratuit des trois dernières factures."
+  },
+  "math": {
+   "units": 1050,
+   "unitsLabel": "sites industriels abonnés",
+   "rate": 1000,
+   "rateLabel": "$/mois",
+   "share": "1 050 sites abonnés, soit ≈ 0,5 % des 200 000 PME industrielles françaises, pour ≈ 300 MW effaçables."
+  },
+  "months": 36,
+  "score": 81,
+  "moat": "Le portefeuille agrégé de puissance effaçable, l’historique de performance par site et les modèles de prévision qui garantissent la capacité.",
+  "competition": "Agrégateurs, fournisseurs d’électricité, services énergétiques, intégrateurs d’automates : tous visent les gros compteurs, aucun n’équipe les PME sans investissement.",
+  "mvp": [
+   "Boîtier et capteurs sur trois usages : froid, air comprimé, pompes.",
+   "Potentiel effaçable calculé sur les courbes de charge, enrôlement sur un premier marché.",
+   "Tableau de bord des gains et consignes envoyées à l’automate."
+  ],
+  "risks": [
+   "Les règles des marchés et le tarif d’acheminement changent : le modèle doit tenir à plusieurs prix.",
+   "L’effacement dépend de la disponibilité des usages : un arrêt de production réduit le portefeuille."
+  ],
+  "twist": "Offrir le boîtier et rendre l’abonnement quasi gratuit par la part des gains : le site gagne un revenu dès le premier effacement."
+ },
+ {
+  "id": "36",
+  "slug": "releve",
+  "name": "Relève",
+  "type": "Business",
+  "format": "Agence de staffing",
+  "sector": "Hôtellerie-restauration",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "Le remplaçant est déjà formé, il arrive dans deux heures.",
+  "pitch": "Relève fournit aux restaurants et aux hôtels des équipes formées et remplacées : un agent de recrutement répond aux candidats par téléphone et par écrit, qualifie service, cuisine, hygiène et disponibilités, puis un pool d’intérimaires formés prend les missions. L’établissement abonné obtient un planning fiable et un remplaçant garanti en moins de quatre heures.",
+  "whyNow": [
+   "La restauration et l’hôtellerie perdent des centaines de milliers de salariés par an : un remplaçant trouvé le soir même répond à une douleur quotidienne.",
+   "Les logiciels de planning exposent leurs données, et les agents vocaux qualifient un candidat en dix minutes, jour et nuit.",
+   "Les formations courtes (hygiène, allergènes, service) sont finançables par la branche, sans passer par un centre de formation."
+  ],
+  "whyNotYet": "L’intérim vend des heures sans garantir personne, les plateformes d’extras mettent en relation sans former ni remplacer, et les recruteurs ne décrochent pas le samedi soir. Il fallait un agent qui recrute en continu et un vivier formé dont la présence est mesurée.",
+  "customer": {
+   "who": "Restaurants, brasseries, hôtels et traiteurs de 10 à 80 salariés, en ville et en zone touristique, qui subissent les absences.",
+   "trigger": "Un arrêt maladie, un no-show le vendredi soir, une saison qui démarre ou une ouverture."
+  },
+  "model": {
+   "lines": [
+    "Abonnement établissement — 350 $/mois, recrutement, planning et remplacement garanti",
+    "Mission d’intérim — 26 $/h facturé, dont 20 $/h reversés au salarié",
+    "Parcours de formation — 190 $ par intérimaire, hygiène, service et allergènes"
+   ],
+   "motion": "Prospection des établissements indépendants et partenariats avec les groupements d’employeurs et les écoles hôtelières."
+  },
+  "math": {
+   "units": 3200,
+   "unitsLabel": "établissements abonnés",
+   "rate": 350,
+   "rateLabel": "$/mois",
+   "share": "3 200 établissements abonnés, soit ≈ 2 % des 170 000 hôtels, cafés et restaurants de France, hors intérim facturé en sus."
+  },
+  "months": 30,
+  "score": 80,
+  "moat": "Le vivier de candidats notés sur leur fiabilité (présence, ponctualité, compétences), l’historique des plannings et le taux de remplacement rapide.",
+  "competition": "Agences d’intérim, plateformes d’extras, groupements d’employeurs, logiciels de planning : aucun ne combine recrutement automatisé, formation et garantie de remplacement.",
+  "mvp": [
+   "Agent vocal qui appelle, qualifie et planifie les candidats en continu.",
+   "Pool de 200 intérimaires formés et notés dans une métropole.",
+   "Planning partagé et promesse de remplacement en moins de quatre heures."
+  ],
+  "risks": [
+   "Le statut d’entreprise de travail temporaire impose des garanties financières et des obligations déclaratives lourdes.",
+   "Un no-show au mauvais moment détruit la promesse : sur-staffer le vivier et prévoir un remboursement."
+  ],
+  "twist": "Vendre la garantie par abonnement et facturer l’intérim au plus juste : la marge n’est pas dans l’heure, elle est dans la certitude d’avoir quelqu’un demain soir."
+ },
+ {
+  "id": "37",
+  "slug": "pilulier",
+  "name": "Pilulier",
+  "type": "Business",
+  "format": "Service de préparation et livraison",
+  "sector": "Santé & grand âge",
+  "market": "B2C",
+  "year": 2027,
+  "tagline": "Le traitement pris au bon moment, sans que la famille y pense.",
+  "pitch": "Pilulier prépare chaque semaine les doses d’un senior polymédiqué à partir de ses ordonnances, avec un pharmacien partenaire qui vérifie interactions et génériques, puis les livre à domicile dans un pilulier photographié et scellé. Chaque oubli déclenche une alerte à l’aidant ; la pharmacie et le médecin reçoivent une synthèse d’observance. La famille voit une photo de chaque semaine.",
+  "whyNow": [
+   "Plus de 10 millions de Français de 75 ans et plus prennent cinq médicaments par jour, avec des hospitalisations évitables pour erreur de dose.",
+   "Les ordonnances numériques et la préparation des doses à administrer sont encadrées, mais restent cantonnées aux pharmacies qui ont le temps.",
+   "Les modèles lisent une ordonnance, détectent une interaction et repèrent un écart photo par photo ; les tournées de proximité sont denses."
+  ],
+  "whyNotYet": "Les piluliers connectés rappellent l’heure mais ne préparent rien, et les pharmacies préparent surtout pour leurs clients fidèles sans livraison ni alertes. Personne ne coordonnait la préparation, la logistique et la famille par abonnement.",
+  "customer": {
+   "who": "Seniors de 75 ans et plus vivant seuls ou avec un aidant, sous traitement chronique, et leurs enfants souvent à distance.",
+   "trigger": "À la sortie d’une hospitalisation, quand une ordonnance change, après un oubli ou une chute."
+  },
+  "model": {
+   "lines": [
+    "Abonnement pilulier — 28 $/mois, préparation hebdomadaire, livraison et alertes",
+    "Mise en place — 45 $ une fois, bilan des ordonnances avec le pharmacien",
+    "Mutuelles et départements — 8 $/mois par bénéficiaire, en option"
+   ],
+   "motion": "Partenariats avec les pharmacies d’officine, les services de gériatrie et les mutuelles."
+  },
+  "math": {
+   "units": 38000,
+   "unitsLabel": "patients abonnés",
+   "rate": 28,
+   "rateLabel": "$/mois",
+   "share": "38 000 patients abonnés, soit ≈ 1 % des 3,5 millions de personnes de 75 ans et plus vivant à domicile en France."
+  },
+  "months": 30,
+  "score": 84,
+  "moat": "La base d’observance par traitement, les photos hebdomadaires et le réseau de pharmacies avec leurs tournées.",
+  "competition": "Piluliers connectés, applications de rappel, pharmacies qui préparent les doses, portage de médicaments, téléassistance : aucun ne réunit préparation, livraison et suivi.",
+  "mvp": [
+   "Préparation et livraison hebdomadaires dans deux départements avec cinq pharmacies.",
+   "Photo du pilulier et alerte aux aidants en cas d’oubli.",
+   "Tableau de bord d’observance partagé avec le médecin traitant."
+  ],
+  "risks": [
+   "Une erreur de dose peut être vitale : traçabilité, double contrôle et validation pharmaceutique non négociables.",
+   "La distribution de médicaments suit des règles strictes et la tournée pèse sur la marge si la densité est faible."
+  ],
+  "twist": "Entrer par la sortie d’hospitalisation : l’ordonnance change, l’observance s’effondre, et mutuelles comme hôpitaux veulent éviter la réadmission."
+ },
+ {
+  "id": "38",
+  "slug": "compagnon",
+  "name": "Compagnon",
+  "type": "Business",
+  "format": "Centre de formation augmenté",
+  "sector": "Éducation & formation",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "La formation aux métiers de la transition, faite sur le chantier.",
+  "pitch": "Compagnon forme les salariés du bâtiment et de l’énergie aux métiers de la transition : photovoltaïque, bornes, rénovation performante, maintenance éolienne. Chaque apprenant reçoit un kit, se filme en train de faire, et un tuteur IA analyse le geste et valide la compétence ; l’entreprise suit ses équipes et obtient le financement par son OPCO, des formateurs humains validant les gestes critiques et les examens.",
+  "whyNow": [
+   "La rénovation, l’électrification et les énergies renouvelables créent des besoins que les centres de formation et leurs formateurs ne couvrent pas.",
+   "Les OPCO financent les formations courtes certifiantes, et les entreprises libèrent un salarié deux jours par mois si le planning tient.",
+   "Les modèles de vision jugent un geste, un serrage ou un câblage sur une photo de chantier avec assez de fiabilité pour guider un apprenant."
+  ],
+  "whyNotYet": "Les organismes imposent des sessions en salle, des formateurs rares et des semaines bloquées ; les vidéos ne vérifient pas ce que l’apprenant sait faire. Il fallait un tuteur capable de lire un chantier et un référentiel validé par la branche.",
+  "customer": {
+   "who": "Entreprises de 10 à 250 salariés — installateurs électriques, couvreurs, poseurs photovoltaïques, maintenance, bornes — qui doivent qualifier leurs équipes.",
+   "trigger": "Avant d’obtenir une habilitation ou une certification (IRVE, RGE) ou de répondre à un marché qui l’exige."
+  },
+  "model": {
+   "lines": [
+    "Abonnement entreprise — 880 $/mois, cinq apprenants et tuteur IA",
+    "Apprenant supplémentaire — 90 $/mois, kit pratique inclus",
+    "Parcours certifiant — 1 900 $ par apprenant, financement OPCO déduit"
+   ],
+   "motion": "Vente directe aux entreprises et aux fédérations, avec l’aide des OPCO et des certificateurs."
+  },
+  "math": {
+   "units": 1200,
+   "unitsLabel": "entreprises abonnées",
+   "rate": 880,
+   "rateLabel": "$/mois",
+   "share": "1 200 entreprises abonnées, soit ≈ 2 % des 60 000 entreprises du bâtiment et de l’énergie de taille intermédiaire en France."
+  },
+  "months": 30,
+  "score": 79,
+  "moat": "Le référentiel de gestes par métier, la bibliothèque de chantiers réels et le taux de réussite aux certifications.",
+  "competition": "Organismes de formation, CFA, plateformes d’e-learning, constructeurs qui forment leurs clients : aucun ne suit le geste sur le chantier avec un tuteur automatisé.",
+  "mvp": [
+   "Trois parcours courts : photovoltaïque, borne IRVE, rénovation performante.",
+   "Kit pratique expédié et tuteur qui corrige des photos de chantier.",
+   "Dossier de financement OPCO et préparation à la certification."
+  ],
+  "risks": [
+   "Les habilitations électriques restent encadrées : formateur et titulaire doivent respecter un cadre réglementaire strict.",
+   "Les OPCO paient avec des délais et des règles changeantes, et les entreprises libèrent difficilement leurs salariés."
+  ],
+  "twist": "Vendre l’abonnement comme une assurance de conformité et utiliser les chantiers des clients comme salle de cours."
+ },
+ {
+  "id": "39",
+  "slug": "bourgmestre",
+  "name": "Bourgmestre",
+  "type": "Business",
+  "format": "Secrétariat externalisé augmenté",
+  "sector": "Collectivités",
+  "market": "B2G",
+  "year": 2027,
+  "tagline": "Le secrétariat de mairie augmenté, partagé entre plusieurs communes.",
+  "pitch": "Bourgmestre fournit aux petites communes le secrétariat qu’elles n’arrivent plus à recruter : comptes rendus de conseil depuis l’enregistrement de la séance, arrêtés et délibérations sur modèles à jour, marchés, urbanisme, subventions. Des secrétaires de mairie expérimentées, en temps partagé, relisent et signent chaque acte assistées par des agents ; les élus ont un interlocuteur unique.",
+  "whyNow": [
+   "Des milliers de postes de secrétaire de mairie restent vacants, et les conseils élus en 2026 ont installé des équipes sans personnel expérimenté.",
+   "Marchés publics, urbanisme et actes se dématérialisent : les modèles existent, mais les petites communes n’ont pas les bras pour les traiter.",
+   "Les agents savent transcrire une séance, vérifier qu’un arrêté cite le bon code et que les délais d’affichage sont respectés."
+  ],
+  "whyNotYet": "Les services mutualisés des intercommunalités absorbent les tâches courantes mais pas le volume des micro-communes ; les logiciels de gestion municipale sont chers et les cabinets facturent à la journée. Il manquait une équipe augmentée, facturée au mois.",
+  "customer": {
+   "who": "Communes de moins de 3 500 habitants et petites intercommunalités sans secrétaire de mairie à temps plein, souvent sous 1 500 habitants.",
+   "trigger": "Le départ ou l’absence prolongée de la secrétaire, une nouvelle équipe municipale ou une échéance de marché."
+  },
+  "model": {
+   "lines": [
+    "Commune — 560 $/mois, secrétariat courant, comptes rendus et arrêtés",
+    "Commune + — 990 $/mois, marchés publics, urbanisme et subventions",
+    "Mission ponctuelle — 290 $ par dossier, arrêté ou appel à projets"
+   ],
+   "motion": "Partenariats avec les associations d’élus ruraux, les centres de gestion de la fonction publique territoriale et les intercommunalités."
+  },
+  "math": {
+   "units": 1900,
+   "unitsLabel": "communes abonnées",
+   "rate": 560,
+   "rateLabel": "$/mois",
+   "share": "1 900 communes abonnées, soit ≈ 6 % des 32 000 communes françaises de moins de 3 500 habitants."
+  },
+  "months": 24,
+  "score": 85,
+  "moat": "La mémoire de chaque commune (délibérations, arrêtés, servitudes, marchés) et la bibliothèque d’actes validés par le contrôle de légalité.",
+  "competition": "Secrétaires salariées, services mutualisés, cabinets de conseil et logiciels municipaux : aucun ne loue au mois une équipe complète augmentée.",
+  "mvp": [
+   "Compte rendu de conseil généré depuis un enregistrement et un ordre du jour.",
+   "Arrêtés et délibérations sur modèles avec contrôle des délais d’affichage.",
+   "Dépôt et suivi des demandes d’urbanisme dans deux départements pilotes."
+  ],
+  "risks": [
+   "Un acte mal rédigé ou un délai manqué peut être annulé par le préfet ou le juge : relecture humaine et assurance indispensables.",
+   "Les cycles budgétaires et les règles de commande publique imposent des ventes longues et des paiements étalés."
+  ],
+  "twist": "Ne pas chercher la secrétaire introuvable, mais mutualiser des secrétaires expérimentées à distance : l’IA rédige, l’humain signe et garde la relation à l’élu."
+ },
+ {
+  "id": "40",
+  "slug": "calorie",
+  "name": "Calorie",
+  "type": "Business",
+  "format": "Réseau de chaleur",
+  "sector": "Énergie",
+  "market": "B2B",
+  "year": 2027,
+  "tagline": "La chaleur gratuite des data centers, revendue aux villes voisines.",
+  "pitch": "Calorie rachète la chaleur fatale d’un data center, la remonte par pompes à chaleur et l’injecte dans le réseau voisin pour chauffer logements, hôpitaux et industries. L’opérateur signe un approvisionnement de dix à quinze ans avec le data center, un contrat de vente avec le consommateur final et exploite l’échangeur ; la ville décarbone son chauffage sans nouvelle chaufferie.",
+  "whyNow": [
+   "Les data centers poussés par l’IA chauffent à l’année et doivent réduire leur empreinte : les obligations de valorisation de la chaleur fatale créent une demande de débouché.",
+   "Le prix du gaz reste assez haut pour qu’une chaleur recyclée à 60-80 °C soit compétitive, et les pompes à chaleur haute température sont fiables.",
+   "Les réseaux existants ont déjà les tuyaux et les abonnés ; il ne manque que la source chaude à raccorder."
+  ],
+  "whyNotYet": "Les réseaux sont portés par des régies et énergéticiens qui construisent des chaufferies neuves, et les data centers refroidissent à l’air ou au liquide. Personne ne s’était placé entre les deux pour porter l’échange, le contrat et l’exploitation, faute de pompes haute température matures.",
+  "customer": {
+   "who": "Exploitants de data centers, régies et opérateurs de réseaux de chaleur, bailleurs sociaux, hôpitaux et sites industriels raccordés.",
+   "trigger": "Un projet ou une extension de data center, ou un réseau qui doit remplacer une chaudière gaz en fin de vie."
+  },
+  "model": {
+   "lines": [
+    "Vente de chaleur — 75 000 $/mois en moyenne par site, tarif indexé sur dix à quinze ans",
+    "Droit de raccordement — 450 000 $ par site, facturé au réseau qui évite une chaufferie",
+    "Exploitation — 2 500 $/mois par site pour le suivi et l’échangeur"
+   ],
+   "motion": "Vente aux opérateurs de réseaux de chaleur et aux collectivités, puis accord avec les data centers en amont de leurs extensions."
+  },
+  "math": {
+   "units": 14,
+   "unitsLabel": "sites raccordés",
+   "rate": 75000,
+   "rateLabel": "$/mois de revenu de chaleur",
+   "share": "14 sites raccordés, soit ≈ 200 GWh/an de chaleur recyclée, ≈ 0,5 % de la chaleur des réseaux français."
+  },
+  "months": 36,
+  "score": 78,
+  "moat": "Les contrats de long terme d’achat de chaleur (un data center par bassin) et le droit de raccordement, qui bloquent toute autre source chaude.",
+  "competition": "Exploitants de réseaux urbains, énergéticiens, services énergétiques et récupération sur site : peu de projets dédiés, aucun modèle standard.",
+  "mvp": [
+   "Un site pilote : data center, échangeur, pompe à chaleur et raccordement à un réseau.",
+   "Contrat d’achat avec le data center et contrat de vente avec l’opérateur du réseau.",
+   "Comptage, facturation et tableau de bord de la chaleur livrée."
+  ],
+  "risks": [
+   "Le remplissage dépend d’un seul data center : une baisse d’activité ou un changement de refroidissement réduit la chaleur disponible.",
+   "Investissements et permis prennent trois à cinq ans : financer chaque raccordement avant le premier revenu."
+  ],
+  "twist": "Ne pas construire de réseau neuf : s’insérer comme maillon chaleur sur les réseaux existants et offrir aux data centers un débouché sans capex."
+ },
+ {
+  "id": "41",
+  "slug": "rechange",
+  "name": "Rechange",
+  "type": "Business",
+  "format": "Micro-usine de refabrication",
+  "sector": "Industrie & maintenance",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "La pièce introuvable redevient une pièce neuve, en dix jours.",
+  "pitch": "Rechange refabrique les pièces détachées que plus personne ne fabrique : le client envoie une photo, un plan ou la cote de la pièce cassée, l’IA reconstruit un modèle CAO, un ingénieur le vérifie, puis un atelier local l’imprime en métal ou l’usine. Chaque référence est scannée, mesurée et documentée, du chariot d’aéroport au réducteur d’une ligne d’embouteillage.",
+  "whyNow": [
+   "Des millions de machines tournent avec des pièces dont le fabricant a arrêté la production ; le réapprovisionnement dépasse souvent six mois.",
+   "Les scanners portatifs et la CAO générative reconstruisent une pièce à partir de quelques photos et de deux cotes en quelques heures.",
+   "L’impression métal et l’usinage numérique permettent de produire à l’unité, sans moule ni minimum de commande, chez des ateliers locaux."
+  ],
+  "whyNotYet": "Les imprimeurs 3D et les usineurs travaillent sur un fichier fourni par le client, et les fabricants d’origine refusent de rouvrir une série pour dix pièces. Personne n’assemblait la numérisation, la vérification par un ingénieur et la conformité au même endroit.",
+  "customer": {
+   "who": "Responsables maintenance d’usines, de flottes et d’équipements sous pression qui ne trouvent plus une pièce chez le fabricant d’origine.",
+   "trigger": "Un arrêt de ligne annoncé, un devis d’origine à six mois, ou un stock qui se vide sur une machine obsolète."
+  },
+  "model": {
+   "lines": [
+    "Standard — 750 $/mois, 3 pièces refabriquées, CAO et contrôle inclus",
+    "Usine — 1 490 $/mois, 8 pièces et licences de fichiers",
+    "Ponctuel — 390 $ par pièce hors abonnement"
+   ],
+   "motion": "Vente directe aux responsables maintenance des usines de 50 à 500 salariés et partenariats avec les intégrateurs de maintenance."
+  },
+  "math": {
+   "units": 1400,
+   "unitsLabel": "clients professionnels abonnés",
+   "rate": 750,
+   "rateLabel": "$/mois",
+   "share": "≈ 0,5 % des 300 000 sites industriels européens de plus de 20 salariés, cible des pièces arrêtées."
+  },
+  "months": 36,
+  "score": 85,
+  "moat": "Le catalogue des pièces refabriquées, avec leurs mesures, matières et durées de vie, qui permet de ressortir une référence en heures.",
+  "competition": "Usineurs et imprimeurs 3D à façon, ateliers de rétro-ingénierie, stocks d’occasion, services du fabricant : chacun traite une étape, aucun n’assemble mesure, CAO, production et garantie.",
+  "mvp": [
+   "Pièce photographiée, CAO validée par un ingénieur sous 72 heures.",
+   "Production pilote de 30 pièces dans trois ateliers partenaires.",
+   "Dossier de conformité par pièce : matière, dimensions, tolérances, essais."
+  ],
+  "risks": [
+   "Certaines pièces engagent la sécurité ou la garantie constructeur : contrôle qualité et assurances stricts obligatoires.",
+   "Le modèle exige un flux régulier de demandes : à faible volume, la marge à l’unité ne tient pas."
+  ],
+  "twist": "Viser les pièces qui immobilisent une ligne de production, pas les objets de collection : quand l’arrêt coûte 10 000 $ l’heure, la pièce à 400 $ ne se négocie pas."
+ },
+ {
+  "id": "42",
+  "slug": "bouclier",
+  "name": "Bouclier",
+  "type": "Business",
+  "format": "MGA & audit",
+  "sector": "Assurance & IA",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "L’assurance des erreurs que commettent vos agents IA.",
+  "pitch": "Bouclier couvre et audite les dommages causés par les agents autonomes des entreprises : devis erroné, virement au mauvais fournisseur, donnée confidentielle publiée, promesse tenue par un chatbot. Le service audite les systèmes, fixe plafonds et franchises, place les risques auprès d’assureurs partenaires et gère les sinistres avec des experts techniques et juridiques.",
+  "whyNow": [
+   "Les agents ont désormais accès aux fichiers, à la messagerie et aux paiements ; les erreurs ne viennent plus d’un clavier mais d’une chaîne d’outils.",
+   "L’AI Act européen impose une gouvernance des risques aux systèmes autonomes, et les directions juridiques cherchent une couverture opposable.",
+   "Les assureurs classiques hésitent à tarifer ce risque ; des MGA outillés par l’audit technique savent maintenant le mesurer et le garantir."
+  ],
+  "whyNotYet": "Les responsabilités civiles du numérique et les cyber-assurances couvrent les fuites de données, pas les actes d’un agent. Il a fallu que les modèles lisent une architecture logicielle et un journal d’exécution pour qu’un auditeur, puis un assureur, acceptent de garantir ces fautes.",
+  "customer": {
+   "who": "Directions juridiques, achats et informatique d’entreprises de 50 à 2 000 salariés qui déploient des agents IA sur des tâches clients ou financières.",
+   "trigger": "Avant la mise en production d’un agent, ou après un incident ayant abîmé la relation avec un client."
+  },
+  "model": {
+   "lines": [
+    "Audit technique — 490 $/mois, cartographie et plan de contrôle",
+    "Couverture — 650 $/mois, 2 M$ de plafond et 5 000 $ de franchise",
+    "Courtage — 9 % des primes placées, tarif ajusté au cas par cas"
+   ],
+   "motion": "Partenariats avec les cabinets d’avocats spécialisés et les intégrateurs d’IA, puis vente directe aux entreprises qui lancent un agent."
+  },
+  "math": {
+   "units": 1600,
+   "unitsLabel": "entreprises abonnées",
+   "rate": 650,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 160 000 entreprises européennes de plus de 50 salariés qui mettront des agents en production d’ici 2029."
+  },
+  "months": 36,
+  "score": 86,
+  "moat": "La base des incidents déclarés, des fautes écartées et des plafonds acceptés par type d’agent, qui devient le barème de référence des assureurs.",
+  "competition": "Courtiers et assureurs cyber, cabinets d’audit technique, éditeurs de plateformes d’agents : la couverture financière et la gestion des sinistres manquent, faute d’auditeurs.",
+  "mvp": [
+   "Audit d’un agent en production : journal des actions, droits, scénarios de défaillance.",
+   "Police pilote avec un assureur partenaire sur 20 entreprises, plafond 2 M$.",
+   "Procédure de sinistre : constat, expertise, chiffrage et recours contre l’éditeur."
+  ],
+  "risks": [
+   "Le périmètre de la faute est mouvant : un juge peut hésiter entre l’utilisateur, l’éditeur et l’assureur.",
+   "Un premier sinistre retentissant peut fermer le marché sans limite claire ni fonds propres suffisants."
+  ],
+  "twist": "Commencer par les agents commerciaux et de service client, pas par les agents de code : le dommage est immédiat, visible et déjà chiffrable par les dirigeants."
+ },
+ {
+  "id": "43",
+  "slug": "transit",
+  "name": "Transit",
+  "type": "Business",
+  "format": "Commissionnaire de transport augmenté",
+  "sector": "Transport & logistique",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Chaque expédition traitée comme un dossier, pas comme un colis.",
+  "pitch": "Transit prend en charge les expéditions des PME qui exportent et importent : cotation, comparaison des transporteurs, documents de transport et de douane, créneaux, suivi de chaque lot, dossiers de litige. Un agent lit les factures et les incoterms, un déclarant douanier agréé signe, des transporteurs partenaires exécutent. La PME garde un interlocuteur unique et un coût total lisible.",
+  "whyNow": [
+   "Les PME exportatrices subissent des formalités douanières plus lourdes depuis le retour des contrôles et la multiplication des règles de reporting.",
+   "Les agents lisent un dossier d’expédition, détectent une taxe mal appliquée et comparent des cotations en quelques minutes.",
+   "Les grands commissionnaires visent les comptes globaux ; les petits transitaires restent sans logiciel de cotation et de suivi."
+  ],
+  "whyNotYet": "Les plateformes de fret vendent des transports à l’unité, et les logiciels de gestion équipent les grands chargeurs. Manquait un commissionnaire qui porte la responsabilité du dossier douanier et prend sa marge sur chaque expédition, sans exiger de la PME un service logistique interne.",
+  "customer": {
+   "who": "PME industrielles et e-commerçantes qui expédient entre 20 et 300 lots par mois vers l’Union européenne et le Royaume-Uni.",
+   "trigger": "Un envoi bloqué en douane, un devis qui varie de 30 % d’un transporteur à l’autre, ou l’arrivée d’un nouveau client à l’export."
+  },
+  "model": {
+   "lines": [
+    "Marge transport — 140 à 260 $ par expédition, moyenne 210 $, incluse dans le prix client",
+    "Marge douane — 90 $ par déclaration ou dossier",
+    "Cockpit — 149 $/mois, tableau de bord et preuves de livraison"
+   ],
+   "motion": "Partenariats avec les experts-comptables, les chambres de commerce et les éditeurs de logiciels de gestion, puis vente directe aux PME."
+  },
+  "math": {
+   "units": 5200,
+   "unitsLabel": "expéditions par mois",
+   "rate": 210,
+   "rateLabel": "$ de marge par expédition",
+   "share": "≈ 0,6 % des 900 000 expéditions export-import mensuelles des PME françaises, avec une base comparable en Europe du Sud."
+  },
+  "months": 30,
+  "score": 83,
+  "moat": "Le registre des tarifs réels par ligne, des documents acceptés et des litiges gagnés, qui rend les cotations suivantes plus justes.",
+  "competition": "Commissionnaires classiques, plateformes de fret, transitaires en ligne, logiciels de gestion : les grands visent les comptes à volume, les plateformes ne portent pas le dossier douanier.",
+  "mvp": [
+   "Cotation automatisée de deux routes, France-Allemagne et France-Royaume-Uni, marge intégrée.",
+   "Documents de transport et déclarations douanières validés par un déclarant agréé.",
+   "Suivi des lots et dossier de litige assisté, testés sur 100 expéditions."
+  ],
+  "risks": [
+   "Le commissionnaire reste responsable des avaries et des retards : un seul litige peut effacer la marge d’une expédition.",
+   "Le métier est réglementé et suppose des garanties financières et une assurance responsabilité : le lancement coûte cher."
+  ],
+  "twist": "Commencer par le dédouanement à l’import, là où les PME perdent le plus de temps et où la taxe mal calculée paie la prestation."
+ },
+ {
+  "id": "44",
+  "slug": "coupe",
+  "name": "Coupe",
+  "type": "Business",
+  "format": "Marque sur mesure sans stock",
+  "sector": "Mode & textile",
+  "market": "B2C",
+  "year": 2028,
+  "tagline": "Votre vêtement à vos mesures, sans essayage et sans boutique.",
+  "pitch": "Coupe vend des vêtements taillés aux mesures de chaque client, sans stock ni boutique : le client se filme avec son téléphone en suivant un guide, un agent extrait les cotes, un patronnier les vérifie, puis un atelier local partenaire coud à l’unité et expédie en dix jours. Chaque commande affine le profil de mesures et les retouches, si bien que la seconde pièce tombe mieux que la première.",
+  "whyNow": [
+   "La prise de mesures par vidéo et un avis de taille suffisent à approcher la coupe au centimètre près, avec un humain pour les cas difficiles.",
+   "Les ateliers européens ont des capacités sous-utilisées et acceptent la production à l’unité en dix jours, si les commandes sont régulières.",
+   "Le prêt-à-porter en ligne subit 25 à 40 % de retours qui ruinent les marges ; le sur mesure supprime une grande partie du problème."
+  ],
+  "whyNotYet": "Les marques de sur mesure classiques fonctionnent avec des boutiques, des essayages et des stocks de tissus, et les offres en ligne restent chères et lentes. La combinaison prise de mesures par téléphone, coupe validée par IA et ateliers locaux sans stock n’a été possible qu’avec les modèles de vision de 2027.",
+  "customer": {
+   "who": "Hommes et femmes de 25 à 55 ans qui achètent en ligne, trouvent rarement leur taille et veulent des pièces durables à un prix inférieur à celui d’une grande marque.",
+   "trigger": "Après deux retours de la même marque, ou avant un mariage, un entretien ou un voyage."
+  },
+  "model": {
+   "lines": [
+    "Chemise sur mesure — 119 $, marge 30 $, 70 % des commandes",
+    "Pantalon — 159 $, marge 42 $",
+    "Costume — 390 $, marge 95 $"
+   ],
+   "motion": "Publicité sur les requêtes « chemise sur mesure » et partenariats avec les ateliers de retouche, les coiffeurs et les loueurs de costumes."
+  },
+  "math": {
+   "units": 35000,
+   "unitsLabel": "commandes par mois",
+   "rate": 30,
+   "rateLabel": "$ de marge par commande",
+   "share": "≈ 0,5 % du marché européen de la mode sur mesure, estimé à 12 Md$."
+  },
+  "months": 30,
+  "score": 81,
+  "moat": "Le profil de mesures et de préférences de chaque client, et le carnet d’ateliers capables de tenir des délais courts, deux actifs difficiles à copier.",
+  "competition": "Marques de sur mesure à boutiques, tailleurs en ligne, services de retouche, prêt-à-porter : les premières sont chères et lentes, les plateformes de mesure n’ont pas de production propre.",
+  "mvp": [
+   "Prise de mesures guidée par vidéo, fiche validée par un patronnier.",
+   "Trois ateliers partenaires en Europe et un seul vêtement d’abord : la chemise.",
+   "Retouche gratuite et recyclage des pièces non conformes."
+  ],
+  "risks": [
+   "La qualité se juge au corps : un taux de retours élevé suffit à détruire la confiance.",
+   "Les ateliers partenaires ont des capacités limitées et des prix volatils ; la marge par commande reste mince."
+  ],
+  "twist": "Commencer par la chemise d’entretien, jamais par le costume : la pièce est simple, portée chaque semaine, et le client en recommande six par an une fois la coupe trouvée."
+ },
+ {
+  "id": "45",
+  "slug": "brigade",
+  "name": "Brigade",
+  "type": "Business",
+  "format": "Flotte de robots partagée",
+  "sector": "Robotique & services",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Les robots de service, sans achat et sans technicien.",
+  "pitch": "Brigade met à disposition de plusieurs PME une flotte de robots de service partagée : nettoyage des sols, inventaire des rayons, livraison interne de pièces. Les robots arrivent par groupes sur un site, travaillent quelques heures, sont rechargés et entretenus par l’équipe Brigade, et un agent répartit les tournées, surveille les blocages et alerte un technicien humain. Le client paie un abonnement, pas une machine.",
+  "whyNow": [
+   "Les robots de nettoyage, d’inventaire et de convoyage tiennent plusieurs heures d’autonomie, mais leur achat et leur maintenance font reculer les PME.",
+   "Un même robot peut servir trois ou quatre clients dans une zone de 30 km : la mutualisation ramène le coût sous celui d’un temps partiel.",
+   "Les logiciels multi-sites planifient une tournée, déclenchent une recharge et réaffectent un robot en panne sans personnel dédié."
+  ],
+  "whyNotYet": "Les intégrateurs vendent des robots aux grands comptes, et les loueurs facturent à la journée avec un technicien à demeure. Un abonnement mensuel pour des PME, avec flotte partagée et supervision à distance, ne tenait pas économiquement avant la baisse du coût des capteurs et la fiabilité des modèles d’évitement.",
+  "customer": {
+   "who": "PME de 20 à 200 salariés — supermarchés indépendants, cliniques, hôtels, logisticiens, usines — qui manquent de personnel de nettoyage ou de manutention.",
+   "trigger": "Un poste vacant non pourvu, un inventaire à passer ou une surface qui dépasse ce que l’équipe peut couvrir."
+  },
+  "model": {
+   "lines": [
+    "Atelier — 490 $/mois, un robot partagé 12 heures par semaine",
+    "Site — 990 $/mois, deux robots et 40 heures, la formule moyenne",
+    "À la demande — 190 $ par jour-robot"
+   ],
+   "motion": "Vente directe par zone, un commercial par métropole, et partenariats avec les franchises de nettoyage et les gestionnaires de parcs d’activité."
+  },
+  "math": {
+   "units": 1050,
+   "unitsLabel": "PME abonnées",
+   "rate": 990,
+   "rateLabel": "$/mois",
+   "share": "≈ 1 % des 100 000 PME de services et de distribution de plus de 20 salariés en France, et ≈ 0,2 % en Europe."
+  },
+  "months": 36,
+  "score": 77,
+  "moat": "Les données d’usage par site (surfaces, horaires, incidents) et le maillage de techniciens et de pièces détachées dans chaque zone.",
+  "competition": "Intégrateurs et fabricants de robots, sociétés de nettoyage, loueurs de matériel : les premiers vendent aux grands comptes, les autres n’ont ni flotte autonome ni supervision continue.",
+  "mvp": [
+   "Six robots et deux techniciens dans une seule métropole.",
+   "Supervision à distance avec détection de blocage et intervention sous quatre heures.",
+   "Contrats pilotes avec trois PME : sol, inventaire, convoyage."
+  ],
+  "risks": [
+   "Un robot en panne ou un accident sur site engage la responsabilité et le coût du remplacement.",
+   "La maintenance et la logistique pèsent sur la marge si la flotte est trop dispersée."
+  ],
+  "twist": "Commencer par les inventaires de nuit dans les supermarchés indépendants : le robot ne remplace personne, il fait un travail que les équipes détestent et que les directions reportent depuis des années."
+ },
+ {
+  "id": "46",
+  "slug": "vo",
+  "name": "VO",
+  "type": "Business",
+  "format": "Studio de doublage",
+  "sector": "Médias & audiovisuel",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Le doublage multilingue, avec des voix humaines payées à chaque usage.",
+  "pitch": "VO est un studio de doublage multilingue qui clone et adapte des voix avec le consentement de comédiens licenciés, payés à chaque minute livrée et à chaque réutilisation. Le service découpe une vidéo en répliques, l’IA adapte le texte et la durée, un comédien ou une voix autorisée enregistre, un directeur artistique valide le ton. Chaque piste porte un certificat de droits.",
+  "whyNow": [
+   "Les modèles de traduction et de clonage vocal doublent correctement la formation, le marketing ou les séries, mais les marques exigent des voix consentantes et des droits clairs.",
+   "L’AI Act européen impose d’indiquer qu’un contenu est généré et de tracer l’origine des voix, ce qui disqualifie les bibliothèques sans contrat.",
+   "Les studios manquent de comédiens pour un marché qui demande toujours plus de langues et de formats courts."
+  ],
+  "whyNotYet": "Les plateformes de doublage automatique utilisent des voix synthétiques génériques, et les studios classiques ne vendent que des journées de comédiens. Un studio qui combine clonage consenti, paiement à l’usage et traçabilité des droits n’existait pas, faute d’outils d’empreinte et de contrats normalisés.",
+  "customer": {
+   "who": "Producteurs, éditeurs de formation, plateformes vidéo et marques qui diffusent des contenus dans plus de quatre langues.",
+   "trigger": "Le lancement d’une campagne dans un nouveau pays, ou le refus d’une plateforme de diffuser une voix sans autorisation."
+  },
+  "model": {
+   "lines": [
+    "Doublage — 25 $/minute livrée, comédien licencié payé à l’usage",
+    "Clonage de voix consenti — 49 $/mois par voix, plafonné à 200 minutes",
+    "Adaptation et sous-titrage — 8 $/minute"
+   ],
+   "motion": "Partenariats avec les agences de production, les studios de formation en ligne et les festivals ; vente directe aux plateformes qui localisent des catalogues."
+  },
+  "math": {
+   "units": 42000,
+   "unitsLabel": "minutes livrées par mois",
+   "rate": 25,
+   "rateLabel": "$ par minute",
+   "share": "≈ 0,3 % du marché mondial de la localisation audiovisuelle, estimé à 4 Md$ à horizon 2030."
+  },
+  "months": 30,
+  "score": 80,
+  "moat": "Le registre des voix licenciées et des usages, avec certificats de droits, et la mémoire de ton des comédiens, qui rassurent les acheteurs et protègent les ayants droit.",
+  "competition": "Studios de doublage traditionnels, plateformes automatiques, bibliothèques de voix de synthèse, agences de localisation : les unes vendent du temps de studio, les autres des voix sans historique de consentement.",
+  "mvp": [
+   "Enrôlement de 30 comédiens avec contrat de clonage et paiement à l’usage.",
+   "Doublage d’une série courte en trois langues, certificat de droits par piste.",
+   "Tableau de bord des usages et alerte en cas de dépassement de licence."
+  ],
+  "risks": [
+   "Un comédien peut retirer son consentement ou contester l’usage d’un clone : contrats clairs et procédure de retrait obligatoires.",
+   "Les géants de la vidéo peuvent intégrer le doublage automatique et capter une partie du volume."
+  ],
+  "twist": "Commencer par les contenus de formation et les films d’entreprise : les budgets sont plus petits, les délais courts, et personne n’y exige les cachets d’un doublage de cinéma."
+ },
+ {
+  "id": "47",
+  "slug": "moisson",
+  "name": "Moisson",
+  "type": "Business",
+  "format": "Atelier de collecte de données",
+  "sector": "Données & robotique",
+  "market": "B2B",
+  "year": 2028,
+  "tagline": "Les gestes humains qui manquent aux robots, filmés et vendus à l’heure.",
+  "pitch": "Moisson installe et anime des ateliers de collecte de données gestuelles : capteurs portatifs, gants instrumentés, caméras et protocoles de manipulation. Des opérateurs formés répètent chaque geste dans les conditions demandées (plier, visser, verser, saisir), et l’atelier livre des données labellisées et vérifiées. Les laboratoires et les industriels y trouvent ce qu’ils ne peuvent pas filmer seuls.",
+  "whyNow": [
+   "Les humanoïdes et les bras manipulateurs ont besoin de milliers d’heures de gestes humains pour apprendre, et les données du web ne suffisent pas.",
+   "Caméras et gants de capture coûtent quelques centaines de dollars, et les modèles de vision annotent une scène, ce qui rend la collecte industrialisable.",
+   "Les fabricants de robots et les laboratoires licencient des jeux de données, mais sans atelier dédié chaque collecte repart de zéro."
+  ],
+  "whyNotYet": "Les équipes de recherche filment leurs propres gestes, en petit nombre, avec des protocoles différents et des autorisations incertaines. Un atelier capable de produire en série, de documenter les conditions et de céder des droits d’usage n’existait pas, faute d’annotation fiable et de consentement standardisé.",
+  "customer": {
+   "who": "Laboratoires de robotique, fabricants d’humanoïdes, industriels qui entraînent des bras ou des exosquelettes, et éditeurs de modèles de manipulation.",
+   "trigger": "Un modèle qui échoue sur une tâche de manipulation, ou un contrat qui exige des données de gestes sous licence."
+  },
+  "model": {
+   "lines": [
+    "Atelier d’accès — 12 000 $/mois, 20 heures de collecte, données brutes",
+    "Jeu dédié — 24 000 $/mois, protocole sur mesure, 60 heures et annotation",
+    "Licence — 60 000 $/mois pour un jeu exclusif et un droit d’usage mondial"
+   ],
+   "motion": "Vente directe aux équipes de recherche et aux fabricants de robots, présence dans les salons de robotique et partenariats avec les laboratoires universitaires pour recruter les opérateurs."
+  },
+  "math": {
+   "units": 45,
+   "unitsLabel": "laboratoires et industriels abonnés",
+   "rate": 24000,
+   "rateLabel": "$/mois",
+   "share": "≈ 3 % des 1 500 laboratoires et industriels européens qui entraînent des modèles de manipulation."
+  },
+  "months": 36,
+  "score": 82,
+  "moat": "La bibliothèque de gestes déjà capturés, avec conditions et licences, et le réseau d’opérateurs formés à plusieurs protocoles.",
+  "competition": "Équipes internes des laboratoires, sociétés de recrutement, plateformes d’annotation : aucune n’a d’atelier physique pour varier objets, prises et conditions, ni de garantie sur l’usage.",
+  "mvp": [
+   "Atelier pilote avec gants, caméras et un protocole de prise et de pose.",
+   "20 000 gestes annotés, livrés avec conditions de captation et licence.",
+   "Trois clients pilotes : un laboratoire, un fabricant de bras, un industriel."
+  ],
+  "risks": [
+   "Les protocoles varient fortement d’un laboratoire à l’autre : l’atelier peut passer son temps à réécrire ses procédures.",
+   "Les opérateurs doivent être bien payés et consentir : sans attention, le recrutement devient le facteur limitant."
+  ],
+  "twist": "Commencer par les gestes de la vie quotidienne (plier, verser, ouvrir) : les fabricants d’humanoïdes paient très cher les données les plus banales, car elles sont les plus difficiles à collecter."
+ },
+ {
+  "id": "48",
+  "slug": "renov",
+  "name": "Rénov",
+  "type": "Business",
+  "format": "Entreprise de rénovation augmentée",
+  "sector": "Construction & rénovation",
+  "market": "B2C/B2B",
+  "year": 2028,
+  "tagline": "La rénovation énergétique tenue comme un chantier, pas comme un dossier.",
+  "pitch": "Rénov prend en charge la rénovation énergétique d’un logement ou d’un petit bâtiment : audit, plan de travaux, dossier d’aides, choix et coordination des artisans certifiés, suivi du chantier, réception. Un agent rédige le dossier et vérifie les devis, un conducteur de travaux humain passe sur site, les artisans partenaires exécutent. Le client paie un prix ferme et reçoit un chantier documenté.",
+  "whyNow": [
+   "Les aides à la rénovation énergétique changent de règles et de guichets chaque année, et les ménages renoncent souvent avant le devis.",
+   "Les modèles de vision lisent un devis, comparent les postes et repèrent les travaux mal chiffrés, tandis que les photos de chantier s’horodatent.",
+   "Les artisans qualifiés ont un carnet de commandes par intermittence : qui leur apporte des chantiers réguliers obtient des prix et des délais tenus."
+  ],
+  "whyNotYet": "Les plateformes de mise en relation envoient trois devis et laissent le client seul, et les entreprises générales se concentrent sur les gros chantiers. Personne n’assumait la maîtrise d’œuvre complète, avec un prix ferme et la gestion des aides, pour des rénovations de 10 000 à 40 000 $.",
+  "customer": {
+   "who": "Propriétaires de maisons et d’appartements anciens, et petits bailleurs, qui veulent réduire la facture d’énergie sans gérer sept interlocuteurs.",
+   "trigger": "Une étiquette DPE à faire remonter, une chaudière à remplacer, ou la location d’un logement classé passoire thermique."
+  },
+  "model": {
+   "lines": [
+    "Chantier clé en main — 800 $ de marge, panier moyen 18 000 $",
+    "Audit et dossier d’aides — 290 $ par dossier, déduit si le chantier est confié",
+    "Suivi de chantier — 149 $/mois pour les bailleurs multi-lots"
+   ],
+   "motion": "Partenariats avec les agences immobilières, les courtiers et les notaires, et référencement local sur les requêtes « rénovation énergétique »."
+  },
+  "math": {
+   "units": 1350,
+   "unitsLabel": "chantiers par mois",
+   "rate": 800,
+   "rateLabel": "$ de marge par chantier",
+   "share": "≈ 2 % des 800 000 rénovations énergétiques annuelles réalisées en France, à horizon 2030."
+  },
+  "months": 30,
+  "score": 83,
+  "moat": "Le réseau d’artisans notés par type de chantier, la base des devis comparés et l’historique des aides obtenues, qui affinent les chiffrages.",
+  "competition": "Plateformes de mise en relation, entreprises générales, guichets publics et courtiers en travaux : les unes vendent des contacts, les autres des chantiers complets, aucune ne pilote aides et chantier à prix ferme.",
+  "mvp": [
+   "Audit photo, pré-chiffrage et liste d’aides dans une seule offre.",
+   "Dossier de chantier avec devis comparés et artisans certifiés sur 50 maisons.",
+   "Suivi photo du chantier et réception assistée avec réserves."
+  ],
+  "risks": [
+   "Un retard ou une malfaçon engage l’entreprise et peut coûter plusieurs fois la marge d’un dossier.",
+   "Les règles d’aides et de certification changent souvent : la base doit être mise à jour en permanence."
+  ],
+  "twist": "Entrer par les bailleurs et les agences immobilières : les passoires thermiques ne se louent plus, et le propriétaire a une échéance plus qu’une envie de travaux."
+ }
+]

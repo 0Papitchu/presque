@@ -1,0 +1,410 @@
+[
+  {
+    "id": "33",
+    "slug": "trace",
+    "name": "Tracé",
+    "type": "Business",
+    "format": "Bureau d’études augmenté",
+    "sector": "Construction & BTP",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "Le bureau d’études qui fait passer votre permis de construire.",
+    "pitch": "Tracé prend un projet de construction et rend un permis prêt à déposer : plans conformes au PLU, notices techniques, insertion paysagère, stationnement, assainissement, CERFA. Un binôme humain et agent relit chaque pièce, dépose le dossier en mairie, répond aux demandes de pièces et suit l’instruction jusqu’à l’arrêté. Les artisans et petits promoteurs arrêtent de perdre des mois sur des dossiers trop lourds à monter.",
+    "whyNow": [
+      "Les règles d’urbanisme et les exigences techniques (RE2020, eaux pluviales, zéro artificialisation) se sont empilées : un dossier incomplet vaut un refus.",
+      "Les bureaux d’études sont saturés et refusent les petits permis ; les dessinateurs indépendants travaillent seuls et facturent cher.",
+      "Les modèles lisent un plan, un PLU et un cadastre, croisent les contraintes et rédigent les notices en quelques minutes."
+    ],
+    "whyNotYet": "Les logiciels dessinent, mais ne rédigent ni les notices ni les réponses à l’instructeur ; les bureaux d’études facturent 2 000 à 4 000 $ un dossier qu’ils refusent. Il fallait des modèles tenant un règlement local de bout en bout et une assurance pour signer.",
+    "customer": {
+      "who": "Artisans du bâtiment, constructeurs de maisons, architectes sans bureau d’études et petits promoteurs qui déposent 2 à 20 permis par an.",
+      "trigger": "À la signature d’un devis ou d’un compromis, quand le délai d’instruction commence à courir."
+    },
+    "model": {
+      "lines": [
+        "Permis de construire — 690 $ par dossier, pièces techniques, dépôt et suivi",
+        "Étude complète — 1 290 $ par dossier, avant-projet et notices écrites",
+        "Retouches — 150 $ par dossier repris, pour un permis déjà déposé"
+      ],
+      "motion": "Vente via les négoces de matériaux et les fédérations d’artisans, puis bouche-à-oreille des dossiers acceptés."
+    },
+    "math": {
+      "units": 1150,
+      "unitsLabel": "dossiers par mois",
+      "rate": 900,
+      "rateLabel": "$ par dossier",
+      "share": "1 150 dossiers par mois, soit ≈ 3 % des permis de construire déposés chaque année en France (maisons, extensions, bâtiments professionnels et agricoles)."
+    },
+    "months": 30,
+    "score": 82,
+    "moat": "La bibliothèque des PLU, des motifs de refus et des pièces demandées commune par commune, et le taux de permis obtenus.",
+    "competition": "Bureaux d’études, maîtres d’œuvre, dessinateurs et plateformes de dépôt : tous facturent au forfait lourd, aucun ne suit le dossier jusqu’à l’arrêté.",
+    "mvp": [
+      "Pré-instruction d’un permis existant : lecture du PLU et pièces manquantes.",
+      "Génération des notices écrites et du CERFA.",
+      "Suivi des délais et réponses aux demandes de pièces sur trois communes."
+    ],
+    "risks": [
+      "Une erreur de PLU coûte un refus : chaque dossier doit être visé par un urbaniste ou un architecte habilité.",
+      "Les règles changent selon les communes : la couverture du référentiel demande un travail constant."
+    ],
+    "twist": "Entrer par les permis refusés ou bloqués en mairie : le délai court et le motif est connu, puis revenir au permis complet."
+  },
+  {
+    "id": "34",
+    "slug": "contentieux",
+    "name": "Contentieux",
+    "type": "Business",
+    "format": "Cabinet de recouvrement augmenté",
+    "sector": "Juridique & recouvrement",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "Le recouvrement des impayés qui ne s’arrête plus à la relance.",
+    "pitch": "Contentieux récupère les factures impayées des PME : contrats, bons de livraison, factures et échanges réunis en une chronologie de preuves, relance, mise en demeure, puis médiation ou injonction de payer. Des avocats partenaires plaident les affaires qui vont au tribunal ; l’entreprise suit chaque créance sans ouvrir un dossier par facture.",
+    "whyNow": [
+      "Les délais de paiement s’allongent et les défaillances augmentent : chaque PME a une pile de factures à 60 jours que personne n’a le temps de relancer.",
+      "La facture électronique obligatoire en 2026-2027 crée des preuves datées et structurées, lisibles par machine, qui tiennent devant un juge.",
+      "Les agents savent lire un contrat et un fil d’e-mails, reconstituer une chaîne de preuves et rédiger une mise en demeure conforme."
+    ],
+    "whyNotYet": "Les cabinets de recouvrement prennent 15 à 30 % et écartent les créances sous 5 000 $ ; les logiciels de relance s’arrêtent avant le contentieux ; les avocats facturent à l’heure. Personne ne reliait la preuve, la procédure et le paiement à prix fixe.",
+    "customer": {
+      "who": "PME de 5 à 250 salariés — négoce, transport, BTP, industrie, services — avec 5 à 100 factures impayées par an.",
+      "trigger": "Quand une facture dépasse 45 jours sans réponse, ou qu’un client habituel paie en retard trois échéances de suite."
+    },
+    "model": {
+      "lines": [
+        "Relance amiable — 120 $ par dossier, preuves vérifiées et mise en demeure",
+        "Contentieux — 790 $ par dossier, médiation ou assignation avec avocat partenaire",
+        "Abonnement PME — 149 $/mois, tableau de bord et relances illimitées"
+      ],
+      "motion": "Partenariats avec les experts-comptables, les fédérations de branche et les plateformes de facturation."
+    },
+    "math": {
+      "units": 2800,
+      "unitsLabel": "dossiers actifs par mois",
+      "rate": 380,
+      "rateLabel": "$ par dossier",
+      "share": "2 800 dossiers actifs par mois, soit ≈ 1 % des dossiers d’impayés B2B confiés chaque année au recouvrement en France."
+    },
+    "months": 24,
+    "score": 84,
+    "moat": "La base des chaînes de preuves gagnantes, des taux de recouvrement par débiteur et le réseau d’avocats au forfait.",
+    "competition": "Cabinets de recouvrement, affacturage, logiciels de relance, avocats : chacun couvre un étage, aucun ne va de la facture impayée à l’audience à prix lisible.",
+    "mvp": [
+      "Connexion aux factures et relances automatiques avec preuve d’envoi.",
+      "Dossier de preuves chronologique et mise en demeure signée.",
+      "Passage en médiation ou injonction avec deux avocats dans deux juridictions."
+    ],
+    "risks": [
+      "La rédaction des actes est réservée aux avocats : montage strict avec le barreau, sans partage d’honoraires prohibé.",
+      "Les débiteurs sans actif sont irrécupérables : filtrer tôt pour protéger la réputation du service."
+    ],
+    "twist": "Facturer au dossier ouvre les petits impayés de 300 à 3 000 $ que les cabinets abandonnent ; regroupés par débiteur, ils deviennent rentables."
+  },
+  {
+    "id": "35",
+    "slug": "flex",
+    "name": "Flex",
+    "type": "Business",
+    "format": "Agrégateur d’effacement",
+    "sector": "Énergie",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "La flexibilité électrique des PME industrielles, transformée en revenu.",
+    "pitch": "Flex traite l’électricité d’une PME industrielle comme une ressource : capteurs et boîtier mesurent les usages déplaçables (froid, fours, compresseurs), l’agent calcule la puissance effaçable sans toucher à la production et enrôle le site sur les marchés. Quand le réseau tend, Flex réduit la consommation, touche la prime et reverse un revenu mensuel ; le reste du temps, il pilote les heures creuses.",
+    "whyNow": [
+      "Les marchés de l’électricité et le mécanisme de capacité valorisent les petits blocs de flexibilité, et la hausse des prix rend chaque kilowatt effaçable rentable.",
+      "Compteurs communicants, capteurs et automates bon marché permettent d’arrêter un usage en quelques secondes, sans ingénieur sur place.",
+      "Les modèles de prévision croisent météo, prix et production pour décider quand effacer sans risque pour l’atelier."
+    ],
+    "whyNotYet": "Les grands agrégateurs visent les sites de plus de 10 MW et les fournisseurs servent leurs gros clients. Les PME n’ont ni capteurs ni compétence de marché, et aucun intermédiaire ne leur proposait un boîtier simple avec un revenu à la clé.",
+    "customer": {
+      "who": "PME industrielles de 30 à 400 salariés — métallurgie, agroalimentaire, plasturgie, blanchisseries, entrepôts frigorifiques — avec des usages déplaçables.",
+      "trigger": "À la réception d’une facture d’électricité en hausse, ou quand le fournisseur annonce un nouveau tarif de pointe."
+    },
+    "model": {
+      "lines": [
+        "Pilotage — 450 $/mois, boîtier, capteurs et tableau de bord",
+        "Partage des revenus de flexibilité — 30 % des gains, ≈ 550 $/mois en moyenne par site",
+        "Audit d’enrôlement — 2 900 $ une fois, réseau et intégration des automates"
+      ],
+      "motion": "Vente par les installateurs électriques et les fédérations, avec audit gratuit des trois dernières factures."
+    },
+    "math": {
+      "units": 1050,
+      "unitsLabel": "sites industriels abonnés",
+      "rate": 1000,
+      "rateLabel": "$/mois",
+      "share": "1 050 sites abonnés, soit ≈ 0,5 % des 200 000 PME industrielles françaises, pour ≈ 300 MW effaçables."
+    },
+    "months": 36,
+    "score": 81,
+    "moat": "Le portefeuille agrégé de puissance effaçable, l’historique de performance par site et les modèles de prévision qui garantissent la capacité.",
+    "competition": "Agrégateurs, fournisseurs d’électricité, services énergétiques, intégrateurs d’automates : tous visent les gros compteurs, aucun n’équipe les PME sans investissement.",
+    "mvp": [
+      "Boîtier et capteurs sur trois usages : froid, air comprimé, pompes.",
+      "Potentiel effaçable calculé sur les courbes de charge, enrôlement sur un premier marché.",
+      "Tableau de bord des gains et consignes envoyées à l’automate."
+    ],
+    "risks": [
+      "Les règles des marchés et le tarif d’acheminement changent : le modèle doit tenir à plusieurs prix.",
+      "L’effacement dépend de la disponibilité des usages : un arrêt de production réduit le portefeuille."
+    ],
+    "twist": "Offrir le boîtier et rendre l’abonnement quasi gratuit par la part des gains : le site gagne un revenu dès le premier effacement."
+  },
+  {
+    "id": "36",
+    "slug": "releve",
+    "name": "Relève",
+    "type": "Business",
+    "format": "Agence de staffing",
+    "sector": "Hôtellerie-restauration",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "Le remplaçant est déjà formé, il arrive dans deux heures.",
+    "pitch": "Relève fournit aux restaurants et aux hôtels des équipes formées et remplacées : un agent de recrutement répond aux candidats par téléphone et par écrit, qualifie service, cuisine, hygiène et disponibilités, puis un pool d’intérimaires formés prend les missions. L’établissement abonné obtient un planning fiable et un remplaçant garanti en moins de quatre heures.",
+    "whyNow": [
+      "La restauration et l’hôtellerie perdent des centaines de milliers de salariés par an : un remplaçant trouvé le soir même répond à une douleur quotidienne.",
+      "Les logiciels de planning exposent leurs données, et les agents vocaux qualifient un candidat en dix minutes, jour et nuit.",
+      "Les formations courtes (hygiène, allergènes, service) sont finançables par la branche, sans passer par un centre de formation."
+    ],
+    "whyNotYet": "L’intérim vend des heures sans garantir personne, les plateformes d’extras mettent en relation sans former ni remplacer, et les recruteurs ne décrochent pas le samedi soir. Il fallait un agent qui recrute en continu et un vivier formé dont la présence est mesurée.",
+    "customer": {
+      "who": "Restaurants, brasseries, hôtels et traiteurs de 10 à 80 salariés, en ville et en zone touristique, qui subissent les absences.",
+      "trigger": "Un arrêt maladie, un no-show le vendredi soir, une saison qui démarre ou une ouverture."
+    },
+    "model": {
+      "lines": [
+        "Abonnement établissement — 350 $/mois, recrutement, planning et remplacement garanti",
+        "Mission d’intérim — 26 $/h facturé, dont 20 $/h reversés au salarié",
+        "Parcours de formation — 190 $ par intérimaire, hygiène, service et allergènes"
+      ],
+      "motion": "Prospection des établissements indépendants et partenariats avec les groupements d’employeurs et les écoles hôtelières."
+    },
+    "math": {
+      "units": 3200,
+      "unitsLabel": "établissements abonnés",
+      "rate": 350,
+      "rateLabel": "$/mois",
+      "share": "3 200 établissements abonnés, soit ≈ 2 % des 170 000 hôtels, cafés et restaurants de France, hors intérim facturé en sus."
+    },
+    "months": 30,
+    "score": 80,
+    "moat": "Le vivier de candidats notés sur leur fiabilité (présence, ponctualité, compétences), l’historique des plannings et le taux de remplacement rapide.",
+    "competition": "Agences d’intérim, plateformes d’extras, groupements d’employeurs, logiciels de planning : aucun ne combine recrutement automatisé, formation et garantie de remplacement.",
+    "mvp": [
+      "Agent vocal qui appelle, qualifie et planifie les candidats en continu.",
+      "Pool de 200 intérimaires formés et notés dans une métropole.",
+      "Planning partagé et promesse de remplacement en moins de quatre heures."
+    ],
+    "risks": [
+      "Le statut d’entreprise de travail temporaire impose des garanties financières et des obligations déclaratives lourdes.",
+      "Un no-show au mauvais moment détruit la promesse : sur-staffer le vivier et prévoir un remboursement."
+    ],
+    "twist": "Vendre la garantie par abonnement et facturer l’intérim au plus juste : la marge n’est pas dans l’heure, elle est dans la certitude d’avoir quelqu’un demain soir."
+  },
+  {
+    "id": "37",
+    "slug": "pilulier",
+    "name": "Pilulier",
+    "type": "Business",
+    "format": "Service de préparation et livraison",
+    "sector": "Santé & grand âge",
+    "market": "B2C",
+    "year": 2027,
+    "tagline": "Le traitement pris au bon moment, sans que la famille y pense.",
+    "pitch": "Pilulier prépare chaque semaine les doses d’un senior polymédiqué à partir de ses ordonnances, avec un pharmacien partenaire qui vérifie interactions et génériques, puis les livre à domicile dans un pilulier photographié et scellé. Chaque oubli déclenche une alerte à l’aidant ; la pharmacie et le médecin reçoivent une synthèse d’observance. La famille voit une photo de chaque semaine.",
+    "whyNow": [
+      "Plus de 10 millions de Français de 75 ans et plus prennent cinq médicaments par jour, avec des hospitalisations évitables pour erreur de dose.",
+      "Les ordonnances numériques et la préparation des doses à administrer sont encadrées, mais restent cantonnées aux pharmacies qui ont le temps.",
+      "Les modèles lisent une ordonnance, détectent une interaction et repèrent un écart photo par photo ; les tournées de proximité sont denses."
+    ],
+    "whyNotYet": "Les piluliers connectés rappellent l’heure mais ne préparent rien, et les pharmacies préparent surtout pour leurs clients fidèles sans livraison ni alertes. Personne ne coordonnait la préparation, la logistique et la famille par abonnement.",
+    "customer": {
+      "who": "Seniors de 75 ans et plus vivant seuls ou avec un aidant, sous traitement chronique, et leurs enfants souvent à distance.",
+      "trigger": "À la sortie d’une hospitalisation, quand une ordonnance change, après un oubli ou une chute."
+    },
+    "model": {
+      "lines": [
+        "Abonnement pilulier — 28 $/mois, préparation hebdomadaire, livraison et alertes",
+        "Mise en place — 45 $ une fois, bilan des ordonnances avec le pharmacien",
+        "Mutuelles et départements — 8 $/mois par bénéficiaire, en option"
+      ],
+      "motion": "Partenariats avec les pharmacies d’officine, les services de gériatrie et les mutuelles."
+    },
+    "math": {
+      "units": 38000,
+      "unitsLabel": "patients abonnés",
+      "rate": 28,
+      "rateLabel": "$/mois",
+      "share": "38 000 patients abonnés, soit ≈ 1 % des 3,5 millions de personnes de 75 ans et plus vivant à domicile en France."
+    },
+    "months": 30,
+    "score": 84,
+    "moat": "La base d’observance par traitement, les photos hebdomadaires et le réseau de pharmacies avec leurs tournées.",
+    "competition": "Piluliers connectés, applications de rappel, pharmacies qui préparent les doses, portage de médicaments, téléassistance : aucun ne réunit préparation, livraison et suivi.",
+    "mvp": [
+      "Préparation et livraison hebdomadaires dans deux départements avec cinq pharmacies.",
+      "Photo du pilulier et alerte aux aidants en cas d’oubli.",
+      "Tableau de bord d’observance partagé avec le médecin traitant."
+    ],
+    "risks": [
+      "Une erreur de dose peut être vitale : traçabilité, double contrôle et validation pharmaceutique non négociables.",
+      "La distribution de médicaments suit des règles strictes et la tournée pèse sur la marge si la densité est faible."
+    ],
+    "twist": "Entrer par la sortie d’hospitalisation : l’ordonnance change, l’observance s’effondre, et mutuelles comme hôpitaux veulent éviter la réadmission."
+  },
+  {
+    "id": "38",
+    "slug": "compagnon",
+    "name": "Compagnon",
+    "type": "Business",
+    "format": "Centre de formation augmenté",
+    "sector": "Éducation & formation",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "La formation aux métiers de la transition, faite sur le chantier.",
+    "pitch": "Compagnon forme les salariés du bâtiment et de l’énergie aux métiers de la transition : photovoltaïque, bornes, rénovation performante, maintenance éolienne. Chaque apprenant reçoit un kit, se filme en train de faire, et un tuteur IA analyse le geste et valide la compétence ; l’entreprise suit ses équipes et obtient le financement par son OPCO, des formateurs humains validant les gestes critiques et les examens.",
+    "whyNow": [
+      "La rénovation, l’électrification et les énergies renouvelables créent des besoins que les centres de formation et leurs formateurs ne couvrent pas.",
+      "Les OPCO financent les formations courtes certifiantes, et les entreprises libèrent un salarié deux jours par mois si le planning tient.",
+      "Les modèles de vision jugent un geste, un serrage ou un câblage sur une photo de chantier avec assez de fiabilité pour guider un apprenant."
+    ],
+    "whyNotYet": "Les organismes imposent des sessions en salle, des formateurs rares et des semaines bloquées ; les vidéos ne vérifient pas ce que l’apprenant sait faire. Il fallait un tuteur capable de lire un chantier et un référentiel validé par la branche.",
+    "customer": {
+      "who": "Entreprises de 10 à 250 salariés — installateurs électriques, couvreurs, poseurs photovoltaïques, maintenance, bornes — qui doivent qualifier leurs équipes.",
+      "trigger": "Avant d’obtenir une habilitation ou une certification (IRVE, RGE) ou de répondre à un marché qui l’exige."
+    },
+    "model": {
+      "lines": [
+        "Abonnement entreprise — 880 $/mois, cinq apprenants et tuteur IA",
+        "Apprenant supplémentaire — 90 $/mois, kit pratique inclus",
+        "Parcours certifiant — 1 900 $ par apprenant, financement OPCO déduit"
+      ],
+      "motion": "Vente directe aux entreprises et aux fédérations, avec l’aide des OPCO et des certificateurs."
+    },
+    "math": {
+      "units": 1200,
+      "unitsLabel": "entreprises abonnées",
+      "rate": 880,
+      "rateLabel": "$/mois",
+      "share": "1 200 entreprises abonnées, soit ≈ 2 % des 60 000 entreprises du bâtiment et de l’énergie de taille intermédiaire en France."
+    },
+    "months": 30,
+    "score": 79,
+    "moat": "Le référentiel de gestes par métier, la bibliothèque de chantiers réels et le taux de réussite aux certifications.",
+    "competition": "Organismes de formation, CFA, plateformes d’e-learning, constructeurs qui forment leurs clients : aucun ne suit le geste sur le chantier avec un tuteur automatisé.",
+    "mvp": [
+      "Trois parcours courts : photovoltaïque, borne IRVE, rénovation performante.",
+      "Kit pratique expédié et tuteur qui corrige des photos de chantier.",
+      "Dossier de financement OPCO et préparation à la certification."
+    ],
+    "risks": [
+      "Les habilitations électriques restent encadrées : formateur et titulaire doivent respecter un cadre réglementaire strict.",
+      "Les OPCO paient avec des délais et des règles changeantes, et les entreprises libèrent difficilement leurs salariés."
+    ],
+    "twist": "Vendre l’abonnement comme une assurance de conformité et utiliser les chantiers des clients comme salle de cours."
+  },
+  {
+    "id": "39",
+    "slug": "bourgmestre",
+    "name": "Bourgmestre",
+    "type": "Business",
+    "format": "Secrétariat externalisé augmenté",
+    "sector": "Collectivités",
+    "market": "B2G",
+    "year": 2027,
+    "tagline": "Le secrétariat de mairie augmenté, partagé entre plusieurs communes.",
+    "pitch": "Bourgmestre fournit aux petites communes le secrétariat qu’elles n’arrivent plus à recruter : comptes rendus de conseil depuis l’enregistrement de la séance, arrêtés et délibérations sur modèles à jour, marchés, urbanisme, subventions. Des secrétaires de mairie expérimentées, en temps partagé, relisent et signent chaque acte assistées par des agents ; les élus ont un interlocuteur unique.",
+    "whyNow": [
+      "Des milliers de postes de secrétaire de mairie restent vacants, et les conseils élus en 2026 ont installé des équipes sans personnel expérimenté.",
+      "Marchés publics, urbanisme et actes se dématérialisent : les modèles existent, mais les petites communes n’ont pas les bras pour les traiter.",
+      "Les agents savent transcrire une séance, vérifier qu’un arrêté cite le bon code et que les délais d’affichage sont respectés."
+    ],
+    "whyNotYet": "Les services mutualisés des intercommunalités absorbent les tâches courantes mais pas le volume des micro-communes ; les logiciels de gestion municipale sont chers et les cabinets facturent à la journée. Il manquait une équipe augmentée, facturée au mois.",
+    "customer": {
+      "who": "Communes de moins de 3 500 habitants et petites intercommunalités sans secrétaire de mairie à temps plein, souvent sous 1 500 habitants.",
+      "trigger": "Le départ ou l’absence prolongée de la secrétaire, une nouvelle équipe municipale ou une échéance de marché."
+    },
+    "model": {
+      "lines": [
+        "Commune — 560 $/mois, secrétariat courant, comptes rendus et arrêtés",
+        "Commune + — 990 $/mois, marchés publics, urbanisme et subventions",
+        "Mission ponctuelle — 290 $ par dossier, arrêté ou appel à projets"
+      ],
+      "motion": "Partenariats avec les associations d’élus ruraux, les centres de gestion de la fonction publique territoriale et les intercommunalités."
+    },
+    "math": {
+      "units": 1900,
+      "unitsLabel": "communes abonnées",
+      "rate": 560,
+      "rateLabel": "$/mois",
+      "share": "1 900 communes abonnées, soit ≈ 6 % des 32 000 communes françaises de moins de 3 500 habitants."
+    },
+    "months": 24,
+    "score": 85,
+    "moat": "La mémoire de chaque commune (délibérations, arrêtés, servitudes, marchés) et la bibliothèque d’actes validés par le contrôle de légalité.",
+    "competition": "Secrétaires salariées, services mutualisés, cabinets de conseil et logiciels municipaux : aucun ne loue au mois une équipe complète augmentée.",
+    "mvp": [
+      "Compte rendu de conseil généré depuis un enregistrement et un ordre du jour.",
+      "Arrêtés et délibérations sur modèles avec contrôle des délais d’affichage.",
+      "Dépôt et suivi des demandes d’urbanisme dans deux départements pilotes."
+    ],
+    "risks": [
+      "Un acte mal rédigé ou un délai manqué peut être annulé par le préfet ou le juge : relecture humaine et assurance indispensables.",
+      "Les cycles budgétaires et les règles de commande publique imposent des ventes longues et des paiements étalés."
+    ],
+    "twist": "Ne pas chercher la secrétaire introuvable, mais mutualiser des secrétaires expérimentées à distance : l’IA rédige, l’humain signe et garde la relation à l’élu."
+  },
+  {
+    "id": "40",
+    "slug": "calorie",
+    "name": "Calorie",
+    "type": "Business",
+    "format": "Réseau de chaleur",
+    "sector": "Énergie",
+    "market": "B2B",
+    "year": 2027,
+    "tagline": "La chaleur gratuite des data centers, revendue aux villes voisines.",
+    "pitch": "Calorie rachète la chaleur fatale d’un data center, la remonte par pompes à chaleur et l’injecte dans le réseau voisin pour chauffer logements, hôpitaux et industries. L’opérateur signe un approvisionnement de dix à quinze ans avec le data center, un contrat de vente avec le consommateur final et exploite l’échangeur ; la ville décarbone son chauffage sans nouvelle chaufferie.",
+    "whyNow": [
+      "Les data centers poussés par l’IA chauffent à l’année et doivent réduire leur empreinte : les obligations de valorisation de la chaleur fatale créent une demande de débouché.",
+      "Le prix du gaz reste assez haut pour qu’une chaleur recyclée à 60-80 °C soit compétitive, et les pompes à chaleur haute température sont fiables.",
+      "Les réseaux existants ont déjà les tuyaux et les abonnés ; il ne manque que la source chaude à raccorder."
+    ],
+    "whyNotYet": "Les réseaux sont portés par des régies et énergéticiens qui construisent des chaufferies neuves, et les data centers refroidissent à l’air ou au liquide. Personne ne s’était placé entre les deux pour porter l’échange, le contrat et l’exploitation, faute de pompes haute température matures.",
+    "customer": {
+      "who": "Exploitants de data centers, régies et opérateurs de réseaux de chaleur, bailleurs sociaux, hôpitaux et sites industriels raccordés.",
+      "trigger": "Un projet ou une extension de data center, ou un réseau qui doit remplacer une chaudière gaz en fin de vie."
+    },
+    "model": {
+      "lines": [
+        "Vente de chaleur — 75 000 $/mois en moyenne par site, tarif indexé sur dix à quinze ans",
+        "Droit de raccordement — 450 000 $ par site, facturé au réseau qui évite une chaufferie",
+        "Exploitation — 2 500 $/mois par site pour le suivi et l’échangeur"
+      ],
+      "motion": "Vente aux opérateurs de réseaux de chaleur et aux collectivités, puis accord avec les data centers en amont de leurs extensions."
+    },
+    "math": {
+      "units": 14,
+      "unitsLabel": "sites raccordés",
+      "rate": 75000,
+      "rateLabel": "$/mois de revenu de chaleur",
+      "share": "14 sites raccordés, soit ≈ 200 GWh/an de chaleur recyclée, ≈ 0,5 % de la chaleur des réseaux français."
+    },
+    "months": 36,
+    "score": 78,
+    "moat": "Les contrats de long terme d’achat de chaleur (un data center par bassin) et le droit de raccordement, qui bloquent toute autre source chaude.",
+    "competition": "Exploitants de réseaux urbains, énergéticiens, services énergétiques et récupération sur site : peu de projets dédiés, aucun modèle standard.",
+    "mvp": [
+      "Un site pilote : data center, échangeur, pompe à chaleur et raccordement à un réseau.",
+      "Contrat d’achat avec le data center et contrat de vente avec l’opérateur du réseau.",
+      "Comptage, facturation et tableau de bord de la chaleur livrée."
+    ],
+    "risks": [
+      "Le remplissage dépend d’un seul data center : une baisse d’activité ou un changement de refroidissement réduit la chaleur disponible.",
+      "Investissements et permis prennent trois à cinq ans : financer chaque raccordement avant le premier revenu."
+    ],
+    "twist": "Ne pas construire de réseau neuf : s’insérer comme maillon chaleur sur les réseaux existants et offrir aux data centers un débouché sans capex."
+  }
+]
