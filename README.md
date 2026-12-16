@@ -104,7 +104,10 @@ Après un changement de contenu : `python3 tools/build.py`, puis commit et push.
 
 - **Accueil** : palette de commande nocturne — fond encre `#07080B`, aurores cobalt/orange/
   vert, grille et grain, panneau en verre dépoli, accents lumineux par type (cobalt App, orange
-  Site, vert Business), animation de balayage au tirage.
+  Site, vert Business). Mouvement : entrée en cascade, parallaxe et spotlight au pointeur,
+  particules, bordure conique animée, placeholder machine à écrire, sortie de fiche, balayage
+  multi-étapes avec compteur/progressbar, révélation en cascade, compteurs MRR/score/mois et
+  anneau de score animés, micro-interactions sur chips/boutons/suggestions.
 - **Fiches & modal** : direction « preuve de vie / archive de presse » conservée — papier cassé
   `#F3EFE6`, encre `#14130F`, chiffres monumentaux, tampons et filets d’archive.
 - **Typographie** : Archivo variable (titres et UI), Instrument Serif italique (accroches),

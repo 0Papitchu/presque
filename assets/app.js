@@ -102,7 +102,7 @@
     query: '',
     draws: 0,
     hitsOpen: false, hitsList: [], hitIndex: -1,
-    scanSeq: 0, scanTimer: null,
+    scanSeq: 0, scanTimer: null, scanRaf: null, scanTimers: [],
     modalOpen: false, modalId: null, lastFocus: null,
     suppressHistory: false
   };
@@ -393,9 +393,9 @@
             '<p class="lx-res-tagline">' + esc(it.tagline) + '</p>' +
             '<p class="lx-res-pitch">' + esc(it.pitch) + '</p>' +
             '<div class="lx-eq">' +
-              '<div class="lx-eq-cell"><span class="lx-eq-lbl">Unités</span><b>' + esc(nfr(m.units)) + '</b><small>' + esc(m.unitsLabel) + '</small></div>' +
+              '<div class="lx-eq-cell"><span class="lx-eq-lbl">Unités</span><b data-anim-units="' + m.units + '">' + esc(nfr(m.units)) + '</b><small>' + esc(m.unitsLabel) + '</small></div>' +
               '<div class="lx-eq-cell"><span class="lx-eq-lbl">Tarif</span><b>' + esc(rp.big) + '</b><small>' + esc(rp.small) + '</small></div>' +
-              '<div class="lx-eq-cell lx-eq-mrr"><span class="lx-eq-lbl">MRR cible</span><b>' + esc(fmtMoney(mrr)) + '</b><small>' + esc(nfr(mrr)) + ' $ / mois</small></div>' +
+              '<div class="lx-eq-cell lx-eq-mrr"><span class="lx-eq-lbl">MRR cible</span><b data-anim-mrr="' + mrr + '">' + esc(fmtMoney(mrr)) + '</b><small>' + esc(nfr(mrr)) + ' $ / mois</small></div>' +
             '</div>' +
             '<div class="lx-breach"><span class="lx-breach-lbl">La brèche</span><p>' + esc(it.twist) + '</p></div>' +
             '<div class="lx-actions">' +
@@ -408,38 +408,93 @@
             '</div>' +
           '</div>' +
           '<aside class="lx-res-side" aria-label="Repères">' +
-            '<div class="lx-score-ring" style="--p:' + it.score + '"><div class="lx-score-in"><b>' + it.score + '</b><span>score</span></div></div>' +
-            '<div class="lx-months"><b>' + it.months + '</b><span>mois jusqu’à<br>1 M$ de MRR</span></div>' +
+            '<div class="lx-score-ring" style="--p:' + it.score + '"><div class="lx-score-in"><b data-anim-score="' + it.score + '">' + it.score + '</b><span>score</span></div></div>' +
+            '<div class="lx-months"><b data-anim-months="' + it.months + '">' + it.months + '</b><span>mois jusqu’à<br>1 M$ de MRR</span></div>' +
             '<div class="lx-side-tag">Fiche ' + esc(it.id) + ' / ' + IDEAS.length + '</div>' +
           '</aside>' +
         '</div>' +
       '</article>';
   }
 
+  function animateCount(el, target, formatter, duration) {
+    if (!el) return;
+    var start = null;
+    function step(ts) {
+      if (start === null) start = ts;
+      var p = Math.min(1, (ts - start) / duration);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = formatter(Math.round(target * eased));
+      if (p < 1) requestAnimationFrame(step);
+      else el.textContent = formatter(target);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function runResultAnimations(root, it) {
+    if (reduceMotion()) return;
+    var card = root.querySelector('.lx-result-card');
+    if (!card) return;
+    var m = it.math;
+    var unitsEl = card.querySelector('[data-anim-units]');
+    if (unitsEl) { unitsEl.textContent = '0'; animateCount(unitsEl, m.units, nfr, 760); }
+    var mrrEl = card.querySelector('[data-anim-mrr]');
+    if (mrrEl) { mrrEl.textContent = '0 $'; animateCount(mrrEl, mrrOf(it), fmtMoney, 820); }
+    var scoreEl = card.querySelector('[data-anim-score]');
+    if (scoreEl) { scoreEl.textContent = '0'; animateCount(scoreEl, it.score, String, 820); }
+    var monthsEl = card.querySelector('[data-anim-months]');
+    if (monthsEl) { monthsEl.textContent = '0'; animateCount(monthsEl, it.months, String, 900); }
+    var ring = card.querySelector('.lx-score-ring');
+    if (ring) {
+      ring.style.setProperty('--p', '0');
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () { ring.style.setProperty('--p', String(it.score)); });
+      });
+    }
+  }
+
+  function setPaletteType(type) {
+    var pal = $('.palette');
+    if (!pal) return;
+    if (type) pal.setAttribute('data-type', type);
+    else pal.removeAttribute('data-type');
+  }
+
   function renderResult(it, animate) {
     var res = $('#launcher-result');
     if (!res) return;
     res.removeAttribute('aria-busy');
+    setPaletteType(it.type);
     res.innerHTML = resultHTML(it);
+    var card = res.querySelector('.lx-result-card');
     if (animate === false) {
-      var card = res.querySelector('.lx-result-card');
-      if (card) card.style.animation = 'none';
+      if (card) card.classList.add('no-anim');
+    } else {
+      runResultAnimations(res, it);
     }
     syncSaveButtons();
   }
 
-  var SCAN_LINES = '<div class="lx-scan-lines" aria-hidden="true"><span></span><span></span><span></span><span></span></div>';
-
-  function renderScan() {
+  function renderScan(pool, pick) {
     var res = $('#launcher-result');
     if (!res) return;
     res.setAttribute('aria-busy', 'true');
+    var pills = '<span class="lx-pill">' + esc(state.genFormat === 'Tous' ? 'Tous formats' : state.genFormat) + '</span>' +
+      '<span class="lx-pill">' + esc(state.genYear === 'Toutes' ? '2027—2028' : state.genYear) + '</span>' +
+      (state.savedOnly ? '<span class="lx-pill">Enregistrées</span>' : '') +
+      '<span class="lx-pill">' + pool.length + (pool.length > 1 ? ' fiches' : ' fiche') + '</span>';
     res.innerHTML = '' +
-      '<div class="lx-scan" role="status">' +
-        '<div class="lx-scan-top"><i class="lx-scan-dot" aria-hidden="true"></i> Balayage du registre…</div>' +
-        '<div class="lx-scan-bar" aria-hidden="true"><i></i></div>' +
-        SCAN_LINES +
-        '<div class="lx-scan-note">Périmètre : <b>' + esc(filterLabel()) + '</b></div>' +
+      '<div class="lx-scan" role="status" aria-label="Génération en cours">' +
+        '<div class="lx-scan-visual" aria-hidden="true">' +
+          '<span class="lx-scan-orbit"></span><span class="lx-scan-orbit"></span><span class="lx-scan-orbit"></span>' +
+          '<div class="lx-scan-center"><b id="lx-scan-num">000</b><small>fiches</small></div>' +
+        '</div>' +
+        '<div class="lx-scan-info">' +
+          '<div class="lx-scan-top"><i class="lx-scan-dot"></i> <span id="lx-scan-stage">Lecture du registre…</span><span class="lx-scan-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>' +
+          '<div class="lx-scan-bar" aria-hidden="true"><i id="lx-scan-progress"></i></div>' +
+          '<div class="lx-scan-scope">' + pills + '</div>' +
+          '<div class="lx-scan-lines" aria-hidden="true"><span></span><span></span><span></span><span></span></div>' +
+          '<div class="lx-scan-note">Signature <b>unités × tarif = 1 M$+</b> · tirage <b>N° ' + esc(String(state.draws + 1).padStart(3, '0')) + '</b></div>' +
+        '</div>' +
       '</div>';
   }
 
@@ -447,6 +502,7 @@
     var res = $('#launcher-result');
     if (!res) return;
     res.removeAttribute('aria-busy');
+    setPaletteType(null);
     state.currentId = null;
     res.innerHTML = '' +
       '<div class="lx-empty">' +
@@ -461,6 +517,11 @@
   function cancelPending() {
     state.scanSeq += 1;
     if (state.scanTimer) { clearTimeout(state.scanTimer); state.scanTimer = null; }
+    if (state.scanRaf) { cancelAnimationFrame(state.scanRaf); state.scanRaf = null; }
+    state.scanTimers.forEach(function (t) { clearTimeout(t); });
+    state.scanTimers = [];
+    var pal = $('.palette');
+    if (pal) pal.classList.remove('is-scanning');
   }
 
   function pickRandom(pool, allowSame) {
@@ -470,6 +531,40 @@
       if (!candidates.length) candidates = pool;
     }
     return candidates[Math.floor(Math.random() * candidates.length)] || pool[0];
+  }
+
+  function startScan(pool, pick, opts, token) {
+    renderScan(pool, pick);
+    var pal = $('.palette');
+    if (pal) pal.classList.add('is-scanning');
+    var total = 820;
+    var stages = [
+      'Lecture du registre…',
+      'Filtrage — ' + filterLabel() + '…',
+      'Croisement unités × tarif…',
+      'Extraction de la brèche…'
+    ];
+    var numEl = $('#lx-scan-num');
+    var stageEl = $('#lx-scan-stage');
+    stages.forEach(function (label, i) {
+      if (i === 0) return;
+      state.scanTimers.push(setTimeout(function () {
+        if (token === state.scanSeq && stageEl) stageEl.textContent = label;
+      }, i * 205));
+    });
+    var start = null;
+    function frame(now) {
+      if (token !== state.scanSeq) return;
+      if (start === null) start = now;
+      var p = Math.min(1, (now - start) / total);
+      if (numEl) numEl.textContent = String(Math.round(pool.length * (1 - Math.pow(1 - p, 2)))).padStart(3, '0');
+      if (p < 1) state.scanRaf = requestAnimationFrame(frame);
+    }
+    state.scanRaf = requestAnimationFrame(frame);
+    state.scanTimer = setTimeout(function () {
+      if (token !== state.scanSeq) return;
+      finishDraw(pick, opts);
+    }, total);
   }
 
   function triggerDraw(opts) {
@@ -498,19 +593,36 @@
 
     cancelPending();
     var token = state.scanSeq;
-    renderScan();
+    setPaletteType(pick.type);
+    var card = document.querySelector('.lx-result-card');
+    var delay = 0;
+    if (card) {
+      card.classList.add('is-exiting');
+      delay = 120;
+    }
     state.scanTimer = setTimeout(function () {
       if (token !== state.scanSeq) return;
-      state.scanTimer = null;
-      finishDraw(pick, opts);
-    }, 360);
+      startScan(pool, pick, opts, token);
+    }, delay);
   }
 
   function finishDraw(pick, opts) {
+    if (state.scanRaf) { cancelAnimationFrame(state.scanRaf); state.scanRaf = null; }
+    if (state.scanTimer) { clearTimeout(state.scanTimer); state.scanTimer = null; }
+    state.scanTimers.forEach(function (t) { clearTimeout(t); });
+    state.scanTimers = [];
+    var pal = $('.palette');
+    if (pal) pal.classList.remove('is-scanning');
     state.currentId = pick.id;
     state.draws += 1;
     renderResult(pick, opts.animate !== false);
     updateCount();
+    var num = $('#draw-num');
+    if (num) {
+      num.classList.remove('is-pop');
+      void num.offsetWidth;
+      num.classList.add('is-pop');
+    }
     if (!opts.silent) {
       if (opts.push) setURL(pick, 'push');
       else if (opts.replace) setURL(pick, 'replace');
@@ -1036,7 +1148,114 @@
     state.suppressHistory = false;
   }
 
+  function resetTilt() {
+    var pal = $('.palette');
+    if (pal) pal.style.transform = '';
+    var bg = $('.lx-bg');
+    if (bg) { bg.style.setProperty('--px', '0'); bg.style.setProperty('--py', '0'); }
+  }
+
+  function initAmbient() {
+    if (reduceMotion()) return;
+    var particles = $('#lx-particles');
+    if (particles) {
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < 18; i++) {
+        var sp = document.createElement('span');
+        var size = (1.5 + Math.random() * 2.8).toFixed(1);
+        sp.style.setProperty('--x', (Math.random() * 100).toFixed(1) + '%');
+        sp.style.setProperty('--s', size + 'px');
+        sp.style.setProperty('--d', (12 + Math.random() * 16).toFixed(1) + 's');
+        sp.style.setProperty('--delay', (-Math.random() * 24).toFixed(1) + 's');
+        sp.style.setProperty('--dx', (Math.random() * 120 - 60).toFixed(0) + 'px');
+        frag.appendChild(sp);
+      }
+      particles.appendChild(frag);
+    }
+
+    var bg = $('.lx-bg');
+    var spot = $('#lx-spot');
+    var pal = $('.palette');
+    var raf = null, lastX = 0, lastY = 0;
+    function applyPointer() {
+      raf = null;
+      var nx = (lastX / window.innerWidth) - .5;
+      var ny = (lastY / window.innerHeight) - .5;
+      if (bg) {
+        bg.style.setProperty('--px', nx.toFixed(3));
+        bg.style.setProperty('--py', ny.toFixed(3));
+      }
+      if (spot) {
+        spot.style.setProperty('--mx', lastX.toFixed(1) + 'px');
+        spot.style.setProperty('--my', lastY.toFixed(1) + 'px');
+      }
+      if (pal && window.innerWidth > 760) {
+        var rx = (-ny * 1.7).toFixed(2);
+        var ry = (nx * 2.3).toFixed(2);
+        pal.style.transform = 'perspective(1400px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)';
+      }
+    }
+    window.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch') return;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      if (!raf) raf = requestAnimationFrame(applyPointer);
+    }, { passive: true });
+    document.addEventListener('mouseleave', resetTilt);
+    window.addEventListener('blur', resetTilt);
+  }
+
+  function initPlaceholder() {
+    var input = $('#launch-input');
+    if (!input || reduceMotion()) return;
+    var phrases = [
+      'Cliquez pour générer — ou tapez pour chercher…',
+      'Tapez « app mobile », « business », « 2027 »…',
+      'Un clic, une idée à 1 M$ de MRR.'
+    ];
+    var phrase = 0, char = 0, deleting = false, timer = null, paused = false;
+    function stop() { if (timer) { clearTimeout(timer); timer = null; } }
+    function tick() {
+      timer = null;
+      if (paused || document.activeElement === input || input.value) return;
+      var text = phrases[phrase];
+      if (!deleting) {
+        char += 1;
+        input.placeholder = text.slice(0, char);
+        if (char >= text.length) {
+          deleting = true;
+          timer = setTimeout(tick, 2200);
+          return;
+        }
+        timer = setTimeout(tick, 28 + Math.random() * 26);
+      } else {
+        char -= 1;
+        input.placeholder = text.slice(0, Math.max(0, char));
+        if (char <= 0) {
+          deleting = false;
+          phrase = (phrase + 1) % phrases.length;
+          timer = setTimeout(tick, 280);
+          return;
+        }
+        timer = setTimeout(tick, 14);
+      }
+    }
+    input.addEventListener('focus', function () { paused = true; stop(); });
+    input.addEventListener('blur', function () {
+      paused = false;
+      if (!input.value) {
+        phrase = 0; char = 0; deleting = false;
+        input.placeholder = phrases[0];
+        stop();
+        timer = setTimeout(tick, 700);
+      }
+    });
+    timer = setTimeout(tick, 1500);
+  }
+
   function init() {
+    initAmbient();
+    initPlaceholder();
     var input = $('#launch-input');
     if (input) {
       input.addEventListener('pointerdown', function () {
@@ -1102,7 +1321,7 @@
         state.suppressHistory = false;
       }
     } else {
-      triggerDraw({ scan: false, replace: true, initial: true, animate: false });
+      triggerDraw({ scan: false, replace: true, initial: true, animate: true });
     }
   }
 
