@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PRESQUE — générateur, catalogue, fiche complète, partage.
+   PRESQUE — palette de recherche / générateur, fiche complète, partage.
    Vanilla JS, aucune dépendance. Tout reste dans le navigateur.
    ========================================================================== */
 (function () {
@@ -15,6 +15,9 @@
   var TYPE_CLASS = { App: 't-app', Site: 't-site', Business: 't-business' };
   var TYPE_COLOR = { App: '#2643FF', Site: '#FF5B2E', Business: '#0E6B4F' };
   var TYPE_ONCOLOR = { App: '#FAF7F0', Site: '#14130F', Business: '#FAF7F0' };
+
+  var FORMATS = ['Tous', 'App', 'App mobile', 'App web', 'Site', 'Site web', 'Business'];
+  var YEARS = ['Toutes', '2027', '2028'];
 
   var BY_ID = {};
   IDEAS.forEach(function (it) { BY_ID[it.id] = it; });
@@ -37,12 +40,7 @@
   function fmtMoney(n) {
     n = Number(n);
     if (n >= 1e6) return trimDec((n / 1e6).toFixed(3)) + ' M$';
-    if (n >= 1e4) return nfr(n) + ' $';
     return nfr(n) + ' $';
-  }
-  function fmtRate(r) {
-    if (r < 1) return trimDec((r * 100).toFixed(2)) + ' %';
-    return nfr(r) + ' $';
   }
   function mrrOf(it) { return Math.round(it.math.units * it.math.rate); }
   function unitsText(it) { return nfr(it.math.units) + ' ' + it.math.unitsLabel; }
@@ -84,7 +82,7 @@
     }
     function write(arr) {
       mem = arr;
-      try { window.localStorage.setItem(KEY, JSON.stringify(arr)); } catch (e) { /* mode privé / sandbox : memoria seule */ }
+      try { window.localStorage.setItem(KEY, JSON.stringify(arr)); } catch (e) { /* mode privé / sandbox : mémoire seule */ }
     }
     return {
       list: function () { return read().filter(function (id) { return !!BY_ID[id]; }); },
@@ -100,10 +98,13 @@
 
   var state = {
     currentId: null,
-    genType: 'Tous', genYear: 'Toutes',
-    catType: 'Tous', catYear: 'Toutes', catQuery: '', savedOnly: false,
+    genFormat: 'Tous', genYear: 'Toutes', savedOnly: false,
+    query: '',
     draws: 0,
-    modalOpen: false, modalId: null, lastFocus: null
+    hitsOpen: false, hitsList: [], hitIndex: -1,
+    scanSeq: 0, scanTimer: null,
+    modalOpen: false, modalId: null, lastFocus: null,
+    suppressHistory: false
   };
 
   /* ------------------------------------------------------------ toast */
@@ -182,112 +183,338 @@
     return out.join('\n');
   }
 
-  /* ------------------------------------------------------------ fiche (spotlight) */
-  function spotlightHTML(it) {
-    var saved = store.has(it.id);
-    var m = it.math;
-    var rp = rateParts(it);
-    var mrr = mrrOf(it);
-    return '' +
-      '<article class="fiche ' + TYPE_CLASS[it.type] + '" style="--c:' + TYPE_COLOR[it.type] + ';--on-c:' + TYPE_ONCOLOR[it.type] + '" data-id="' + it.id + '">' +
-        '<div class="fiche-bar">' +
-          '<span class="fiche-no">N° ' + esc(it.id) + '</span>' +
-          '<span class="tag tag-type">' + esc(it.type) + '</span>' +
-          '<span class="tag">' + esc(it.format) + '</span>' +
-          '<span class="tag tag-ghost">' + it.year + '</span>' +
-          '<span class="tag tag-ghost">' + esc(it.sector) + '</span>' +
-          '<span class="tag tag-ghost">' + esc(it.market) + '</span>' +
-          '<span class="fiche-score">Score <b>' + it.score + '</b><span>/100</span></span>' +
-        '</div>' +
-        '<div class="fiche-main">' +
-          '<div class="fiche-copy">' +
-            '<div class="fiche-head">' +
-              '<h2 class="fiche-name">' + esc(it.name) + '</h2>' +
-              '<p class="fiche-tagline">' + esc(it.tagline) + '</p>' +
-            '</div>' +
-            '<p class="fiche-pitch">' + esc(it.pitch) + '</p>' +
-            '<div class="fiche-math">' +
-              '<div><span class="mono-lbl">Unités</span><b>' + esc(nfr(m.units)) + '</b><span>' + esc(m.unitsLabel) + '</span></div>' +
-              '<div><span class="mono-lbl">Tarif</span><b>' + esc(rp.big) + '</b><span>' + esc(rp.small) + '</span></div>' +
-              '<div class="mrr"><span class="mono-lbl">MRR cible</span><b>' + esc(fmtMoney(mrr)) + '</b><span>' + esc(nfr(mrr)) + ' $ / mois</span></div>' +
-            '</div>' +
-            '<div class="fiche-breach"><span class="mono-lbl">La brèche</span><p>' + esc(it.twist) + '</p></div>' +
-            '<div class="fiche-actions">' +
-              '<button type="button" class="btn btn-primary" data-open="' + it.id + '">Lire la fiche complète <span aria-hidden="true">→</span></button>' +
-              '<button type="button" class="btn btn-line" data-copy="' + it.id + '">Copier la fiche</button>' +
-              '<a class="btn btn-line" href="' + esc(xIntent(it)) + '" target="_blank" rel="noopener">Partager sur X ↗</a>' +
-              '<button type="button" class="btn btn-icon" data-download="' + it.id + '" aria-label="Télécharger l’image de cette fiche" title="Télécharger l’image">↓</button>' +
-              '<button type="button" class="btn btn-icon" data-save="' + it.id + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer cette fiche') + '" title="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer') + '">✦</button>' +
-            '</div>' +
-          '</div>' +
-          '<aside class="fiche-side" aria-label="Repères">' +
-            '<div class="stamp" aria-hidden="true">PRESQUE</div>' +
-            '<div class="fiche-side-fig"><b>' + it.months + '</b><span>mois jusqu’à<br>1 M$ de MRR</span></div>' +
-            '<div class="fiche-side-foot">Fiche ' + esc(it.id) + ' / ' + IDEAS.length + '</div>' +
-          '</aside>' +
-        '</div>' +
-      '</article>';
+  /* ------------------------------------------------------------ filtres & recherche */
+  function norm(s) {
+    return String(s).toLowerCase()
+      .replace(/œ/g, 'oe').replace(/æ/g, 'ae')
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   }
 
-  function poolFor(type, year) {
+  function matchFormat(it, f) {
+    switch (f) {
+      case 'Tous': return true;
+      case 'App': return it.type === 'App';
+      case 'App mobile': return it.type === 'App' && /mobile/i.test(it.format);
+      case 'App web': return it.type === 'App' && /web/i.test(it.format);
+      case 'Site': return it.type === 'Site';
+      case 'Site web': return it.type === 'Site' && /web/i.test(it.format);
+      case 'Business': return it.type === 'Business';
+      default: return true;
+    }
+  }
+
+  function haystack(it) {
+    return norm([
+      it.id, it.name, it.type, it.format, it.sector, it.market, it.year,
+      it.tagline, it.pitch, it.twist, it.model.motion, it.customer.who,
+      it.customer.trigger, it.moat
+    ].join(' '));
+  }
+
+  function poolFor() {
+    var q = norm(state.query.trim());
     return IDEAS.filter(function (it) {
-      return (type === 'Tous' || it.type === type) && (year === 'Toutes' || String(it.year) === year);
+      if (!matchFormat(it, state.genFormat)) return false;
+      if (state.genYear !== 'Toutes' && String(it.year) !== state.genYear) return false;
+      if (state.savedOnly && !store.has(it.id)) return false;
+      if (q && haystack(it).indexOf(q) < 0) return false;
+      return true;
     });
   }
 
-  function renderSpotlight(it, animate) {
-    var spot = $('#spotlight');
-    if (!spot) return;
-    spot.innerHTML = spotlightHTML(it);
-    if (animate) {
-      var fiche = spot.querySelector('.fiche');
-      if (fiche && !reduceMotion()) {
-        fiche.classList.add('is-dealing');
-      }
-    }
-    var pool = poolFor(state.genType, state.genYear);
+  function filterLabel() {
+    var bits = [];
+    bits.push(state.genFormat === 'Tous' ? 'Tous formats' : state.genFormat);
+    bits.push(state.genYear === 'Toutes' ? '2027—2028' : state.genYear);
+    if (state.savedOnly) bits.push('Enregistrées');
+    if (state.query.trim()) bits.push('« ' + state.query.trim() + ' »');
+    return bits.join(' · ');
+  }
+
+  function syncFilterUI() {
+    $$('#gen-formats [data-gen-format]').forEach(function (c) {
+      var on = c.getAttribute('data-gen-format') === state.genFormat;
+      c.classList.toggle('is-on', on);
+      c.setAttribute('aria-pressed', String(on));
+    });
+    $$('#gen-years [data-gen-year]').forEach(function (c) {
+      var on = c.getAttribute('data-gen-year') === state.genYear;
+      c.classList.toggle('is-on', on);
+      c.setAttribute('aria-pressed', String(on));
+    });
+    var gs = $('#gen-saved');
+    if (gs) gs.setAttribute('aria-pressed', String(state.savedOnly));
+    var sc = $('#saved-count');
+    if (sc) sc.textContent = String(store.list().length);
+  }
+
+  function updateCount() {
+    var pool = poolFor();
     var num = $('#draw-num');
     var pl = $('#draw-pool');
     if (num) num.textContent = String(state.draws).padStart(3, '0');
     if (pl) pl.textContent = '/ ' + pool.length + (pool.length > 1 ? ' fiches' : ' fiche');
   }
 
-  function drawIdea(opts) {
-    opts = opts || {};
-    var pool = poolFor(state.genType, state.genYear);
-    if (!pool.length) pool = IDEAS;
+  /* ------------------------------------------------------------ URL (deep link + tirage) */
+  function readURLState() {
+    var p = new URLSearchParams(location.search);
+    var format = p.get('format') || 'Tous';
+    if (FORMATS.indexOf(format) < 0) format = 'Tous';
+    var year = p.get('year') || 'Toutes';
+    if (YEARS.indexOf(year) < 0) year = 'Toutes';
+    var slug = p.get('idea');
+    var idea = null;
+    if (slug) {
+      for (var i = 0; i < IDEAS.length; i++) {
+        if (IDEAS[i].slug === slug) { idea = IDEAS[i]; break; }
+      }
+    }
+    return {
+      format: format, year: year, saved: p.get('saved') === '1',
+      idea: idea, fiche: p.get('fiche') === '1'
+    };
+  }
+
+  function currentIdea() {
+    return state.currentId ? BY_ID[state.currentId] : null;
+  }
+
+  function buildURL(it) {
+    var u = new URL(location.href);
+    u.search = '';
+    u.hash = '';
+    if (it) u.searchParams.set('idea', it.slug);
+    if (state.genFormat !== 'Tous') u.searchParams.set('format', state.genFormat);
+    if (state.genYear !== 'Toutes') u.searchParams.set('year', state.genYear);
+    if (state.savedOnly) u.searchParams.set('saved', '1');
+    if (state.modalOpen) u.searchParams.set('fiche', '1');
+    return u.pathname + (u.search ? '?' + u.searchParams.toString() : '');
+  }
+
+  function setURL(it, mode) {
+    if (state.suppressHistory) return;
+    try {
+      var url = buildURL(it);
+      var cur = location.pathname + location.search + location.hash;
+      if (url === cur) return;
+      if (mode === 'push') history.pushState({ presque: true }, '', url);
+      else history.replaceState({ presque: true }, '', url);
+    } catch (e) { /* ignore */ }
+  }
+
+  /* ------------------------------------------------------------ suggestions (recherche) */
+  function searchScore(it, q) {
+    var name = norm(it.name), tag = norm(it.tagline);
+    if (name.indexOf(q) === 0) return 0;
+    if (name.indexOf(q) >= 0) return 1;
+    if (tag.indexOf(q) >= 0) return 2;
+    return 3;
+  }
+
+  function hideHits() {
+    var el = $('#launch-hits');
+    if (el) { el.hidden = true; el.innerHTML = ''; }
+    state.hitsOpen = false;
+    state.hitsList = [];
+    state.hitIndex = -1;
+  }
+
+  function renderHits() {
+    var el = $('#launch-hits');
+    if (!el) return;
+    var q = norm(state.query.trim());
+    if (!q) { hideHits(); return; }
+    var list = poolFor().slice().sort(function (a, b) {
+      var d = searchScore(a, q) - searchScore(b, q);
+      if (d !== 0) return d;
+      var sc = (b.score || 0) - (a.score || 0);
+      if (sc !== 0) return sc;
+      return String(a.id).localeCompare(String(b.id));
+    });
+    state.hitsList = list.slice(0, 6);
+    state.hitIndex = -1;
+    if (!state.hitsList.length) {
+      el.innerHTML = '<div class="lx-hits-head"><span>Aucune fiche ne correspond</span><span>Échap pour effacer</span></div>';
+      el.hidden = false;
+      state.hitsOpen = true;
+      updateCount();
+      return;
+    }
+    var rows = state.hitsList.map(function (it, i) {
+      return '' +
+        '<button type="button" class="lx-hit ' + TYPE_CLASS[it.type] + '" data-pick="' + it.id + '" data-hit-index="' + i + '">' +
+          '<span class="lx-hit-dot" aria-hidden="true"></span>' +
+          '<span class="lx-hit-no">' + esc(it.id) + '</span>' +
+          '<span class="lx-hit-main">' +
+            '<span class="lx-hit-name">' + esc(it.name) + '</span>' +
+            '<span class="lx-hit-tag">' + esc(it.tagline) + '</span>' +
+          '</span>' +
+          '<span class="lx-hit-meta"><b>' + esc(fmtMoney(mrrOf(it))) + '</b>' + esc(it.type) + ' · ' + it.year + '</span>' +
+        '</button>';
+    }).join('');
+    var head = state.hitsList.length > 1
+      ? state.hitsList.length + ' fiches · Entrée pour tirer · clic pour choisir'
+      : '1 fiche · Entrée ou clic pour ouvrir';
+    el.innerHTML = '<div class="lx-hits-head"><span>' + esc(head) + '</span><span>Échap pour effacer</span></div>' + rows;
+    el.hidden = false;
+    state.hitsOpen = true;
+    updateCount();
+  }
+
+  function updateHitActive() {
+    $$('#launch-hits .lx-hit').forEach(function (b, i) {
+      var on = i === state.hitIndex;
+      b.classList.toggle('is-active', on);
+      if (on && b.scrollIntoView) b.scrollIntoView({ block: 'nearest' });
+    });
+  }
+
+  /* ------------------------------------------------------------ résultat */
+  function resultHTML(it) {
+    var saved = store.has(it.id);
+    var m = it.math;
+    var rp = rateParts(it);
+    var mrr = mrrOf(it);
+    return '' +
+      '<article class="lx-result-card ' + TYPE_CLASS[it.type] + '" data-id="' + it.id + '">' +
+        '<div class="lx-res-top">' +
+          '<span class="lx-res-no">N° ' + esc(it.id) + '</span>' +
+          '<span class="lx-pill lx-pill-type"><i class="lx-pill-dot" aria-hidden="true"></i>' + esc(it.type) + '</span>' +
+          '<span class="lx-pill">' + esc(it.format) + '</span>' +
+          '<span class="lx-pill">' + it.year + '</span>' +
+          '<span class="lx-pill">' + esc(it.sector) + '</span>' +
+          '<span class="lx-pill">' + esc(it.market) + '</span>' +
+          '<span class="lx-res-score">Score <b>' + it.score + '</b>/100</span>' +
+        '</div>' +
+        '<div class="lx-res-body">' +
+          '<div>' +
+            '<h2 class="lx-res-name">' + esc(it.name) + '</h2>' +
+            '<p class="lx-res-tagline">' + esc(it.tagline) + '</p>' +
+            '<p class="lx-res-pitch">' + esc(it.pitch) + '</p>' +
+            '<div class="lx-eq">' +
+              '<div class="lx-eq-cell"><span class="lx-eq-lbl">Unités</span><b>' + esc(nfr(m.units)) + '</b><small>' + esc(m.unitsLabel) + '</small></div>' +
+              '<div class="lx-eq-cell"><span class="lx-eq-lbl">Tarif</span><b>' + esc(rp.big) + '</b><small>' + esc(rp.small) + '</small></div>' +
+              '<div class="lx-eq-cell lx-eq-mrr"><span class="lx-eq-lbl">MRR cible</span><b>' + esc(fmtMoney(mrr)) + '</b><small>' + esc(nfr(mrr)) + ' $ / mois</small></div>' +
+            '</div>' +
+            '<div class="lx-breach"><span class="lx-breach-lbl">La brèche</span><p>' + esc(it.twist) + '</p></div>' +
+            '<div class="lx-actions">' +
+              '<button type="button" class="lx-btn lx-btn-primary" data-open="' + it.id + '">Lire la fiche complète <span aria-hidden="true">→</span></button>' +
+              '<button type="button" class="lx-btn" data-copy="' + it.id + '">Copier</button>' +
+              '<a class="lx-btn" href="' + esc(xIntent(it)) + '" target="_blank" rel="noopener">X ↗</a>' +
+              '<button type="button" class="lx-btn lx-btn-icon" data-download="' + it.id + '" aria-label="Télécharger l’image de cette fiche" title="Télécharger l’image">↓</button>' +
+              '<button type="button" class="lx-btn lx-btn-icon lx-save" data-save="' + it.id + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer cette fiche') + '" title="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer') + '">' + (saved ? '★' : '✦') + '</button>' +
+              '<a class="lx-btn lx-btn-subtle" href="idee/' + esc(it.slug) + '/">Page dédiée ↗</a>' +
+            '</div>' +
+          '</div>' +
+          '<aside class="lx-res-side" aria-label="Repères">' +
+            '<div class="lx-score-ring" style="--p:' + it.score + '"><div class="lx-score-in"><b>' + it.score + '</b><span>score</span></div></div>' +
+            '<div class="lx-months"><b>' + it.months + '</b><span>mois jusqu’à<br>1 M$ de MRR</span></div>' +
+            '<div class="lx-side-tag">Fiche ' + esc(it.id) + ' / ' + IDEAS.length + '</div>' +
+          '</aside>' +
+        '</div>' +
+      '</article>';
+  }
+
+  function renderResult(it, animate) {
+    var res = $('#launcher-result');
+    if (!res) return;
+    res.removeAttribute('aria-busy');
+    res.innerHTML = resultHTML(it);
+    if (animate === false) {
+      var card = res.querySelector('.lx-result-card');
+      if (card) card.style.animation = 'none';
+    }
+    syncSaveButtons();
+  }
+
+  var SCAN_LINES = '<div class="lx-scan-lines" aria-hidden="true"><span></span><span></span><span></span><span></span></div>';
+
+  function renderScan() {
+    var res = $('#launcher-result');
+    if (!res) return;
+    res.setAttribute('aria-busy', 'true');
+    res.innerHTML = '' +
+      '<div class="lx-scan" role="status">' +
+        '<div class="lx-scan-top"><i class="lx-scan-dot" aria-hidden="true"></i> Balayage du registre…</div>' +
+        '<div class="lx-scan-bar" aria-hidden="true"><i></i></div>' +
+        SCAN_LINES +
+        '<div class="lx-scan-note">Périmètre : <b>' + esc(filterLabel()) + '</b></div>' +
+      '</div>';
+  }
+
+  function renderEmpty() {
+    var res = $('#launcher-result');
+    if (!res) return;
+    res.removeAttribute('aria-busy');
+    state.currentId = null;
+    res.innerHTML = '' +
+      '<div class="lx-empty">' +
+        '<div class="lx-empty-mark" aria-hidden="true">∅</div>' +
+        '<p>Aucune fiche dans ce périmètre.</p>' +
+        '<small>Changez de format ou d’année, effacez la recherche, ou retirez le filtre « Enregistrées ».</small>' +
+        '<button type="button" class="lx-btn lx-btn-primary" data-reset-launch>Réinitialiser les filtres</button>' +
+      '</div>';
+    updateCount();
+  }
+
+  function cancelPending() {
+    state.scanSeq += 1;
+    if (state.scanTimer) { clearTimeout(state.scanTimer); state.scanTimer = null; }
+  }
+
+  function pickRandom(pool, allowSame) {
     var candidates = pool;
-    if (pool.length > 1 && state.currentId) {
+    if (!allowSame && pool.length > 1 && state.currentId) {
       candidates = pool.filter(function (it) { return it.id !== state.currentId; });
       if (!candidates.length) candidates = pool;
     }
-    var pick = candidates[Math.floor(Math.random() * candidates.length)] || IDEAS[0];
-    if (!pick) return;
-    state.currentId = pick.id;
-    state.draws += 1;
-    renderSpotlight(pick, true);
-    updateHash(pick);
-
-    if (opts.scroll) {
-      var spot = $('#spotlight');
-      if (spot) {
-        var rect = spot.getBoundingClientRect();
-        if (rect.top < 70 || rect.top > window.innerHeight - 180) {
-          var y = window.scrollY + rect.top - 86;
-          window.scrollTo({ top: Math.max(0, y), behavior: reduceMotion() ? 'auto' : 'smooth' });
-        }
-      }
-    }
+    return candidates[Math.floor(Math.random() * candidates.length)] || pool[0];
   }
 
-  function updateHash(it) {
-    // garde l'URL propre ; la fiche tirée n'est pas mise dans l'historique
-    if (!it || state.modalOpen) return;
-    try {
-      var u = new URL(location.href);
-      u.searchParams.delete('idea');
-      history.replaceState(null, '', u.pathname + (u.search ? u.search : '') + u.hash);
-    } catch (e) { /* ignore */ }
+  function triggerDraw(opts) {
+    opts = opts || {};
+    var pool = poolFor();
+    updateCount();
+    if (!pool.length) {
+      cancelPending();
+      renderEmpty();
+      if (!opts.silent) setURL(null, opts.push ? 'push' : 'replace');
+      return;
+    }
+    var pick = null;
+    if (opts.pickId) {
+      for (var i = 0; i < pool.length; i++) {
+        if (pool[i].id === opts.pickId) { pick = pool[i]; break; }
+      }
+    }
+    if (!pick) pick = pickRandom(pool, opts.allowSame || opts.initial);
+
+    if (opts.scan === false || reduceMotion()) {
+      cancelPending();
+      finishDraw(pick, opts);
+      return;
+    }
+
+    cancelPending();
+    var token = state.scanSeq;
+    renderScan();
+    state.scanTimer = setTimeout(function () {
+      if (token !== state.scanSeq) return;
+      state.scanTimer = null;
+      finishDraw(pick, opts);
+    }, 360);
+  }
+
+  function finishDraw(pick, opts) {
+    state.currentId = pick.id;
+    state.draws += 1;
+    renderResult(pick, opts.animate !== false);
+    updateCount();
+    if (!opts.silent) {
+      if (opts.push) setURL(pick, 'push');
+      else if (opts.replace) setURL(pick, 'replace');
+    }
   }
 
   /* ------------------------------------------------------------ fiche complète (modal) */
@@ -358,7 +585,8 @@
       '</article>';
   }
 
-  function openModal(id) {
+  function openModal(id, opts) {
+    opts = opts || {};
     var it = BY_ID[id];
     if (!it) return;
     var modal = $('#modal');
@@ -366,6 +594,11 @@
     if (!state.modalOpen) state.lastFocus = document.activeElement;
     state.modalOpen = true;
     state.modalId = id;
+    if (state.currentId !== id) {
+      state.currentId = id;
+      renderResult(it, false);
+      updateCount();
+    }
     var content = $('#modal-content');
     content.innerHTML = ficheFullHTML(it);
     content.scrollTop = 0;
@@ -373,26 +606,19 @@
     modal.hidden = false;
     document.body.classList.add('modal-open');
     var panel = $('.modal-panel', modal);
-    if (panel) panel.focus({ preventScroll: true });
-    try {
-      var u = new URL(location.href);
-      u.searchParams.set('idea', it.slug);
-      history.replaceState(null, '', u.pathname + '?' + u.searchParams.toString() + u.hash);
-    } catch (e) { /* ignore */ }
+    if (panel && opts.focus !== false) panel.focus({ preventScroll: true });
+    if (!opts.silent) setURL(it, 'replace');
   }
 
-  function closeModal() {
+  function closeModal(opts) {
+    opts = opts || {};
     if (!state.modalOpen) return;
     var modal = $('#modal');
     if (modal) modal.hidden = true;
     document.body.classList.remove('modal-open');
     state.modalOpen = false;
     state.modalId = null;
-    try {
-      var u = new URL(location.href);
-      u.searchParams.delete('idea');
-      history.replaceState(null, '', u.pathname + (u.searchParams.toString() ? '?' + u.searchParams.toString() : '') + u.hash);
-    } catch (e) { /* ignore */ }
+    if (!opts.silent) setURL(currentIdea(), 'replace');
     var back = state.lastFocus;
     state.lastFocus = null;
     if (back && typeof back.focus === 'function' && document.contains(back)) back.focus({ preventScroll: true });
@@ -426,12 +652,12 @@
       var id = b.getAttribute('data-save');
       var on = store.has(id);
       b.setAttribute('aria-pressed', String(on));
-      if (b.classList.contains('btn-icon')) {
+      if (b.classList.contains('lx-btn-icon')) {
+        b.textContent = on ? '★' : '✦';
         b.setAttribute('aria-label', on ? 'Retirer des enregistrées' : 'Enregistrer cette fiche');
         b.title = on ? 'Retirer des enregistrées' : 'Enregistrer';
-      } else if (b.classList.contains('cat-save')) {
-        var it = BY_ID[id];
-        b.setAttribute('aria-label', (on ? 'Retirer ' : 'Enregistrer ') + (it ? it.name : ''));
+      } else if (b.classList.contains('btn-icon')) {
+        b.setAttribute('aria-label', on ? 'Retirer des enregistrées' : 'Enregistrer cette fiche');
         b.title = on ? 'Retirer des enregistrées' : 'Enregistrer';
       } else if (b.classList.contains('btn')) {
         b.textContent = on ? '★ Enregistrée' : '✦ Enregistrer';
@@ -446,79 +672,12 @@
     if (!BY_ID[id]) return;
     var added = store.toggle(id);
     syncSaveButtons();
-    renderCatalogue();
-    showToast(added ? 'Enregistrée — filtre « Enregistrées » pour la retrouver.' : 'Retirée de votre collection.');
-  }
-
-  /* ------------------------------------------------------------ catalogue */
-  function norm(s) {
-    return String(s).toLowerCase()
-      .replace(/œ/g, 'oe').replace(/æ/g, 'ae')
-      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  }
-
-  function filteredIdeas() {
-    var q = norm(state.catQuery.trim());
-    return IDEAS.filter(function (it) {
-      if (state.catType !== 'Tous' && it.type !== state.catType) return false;
-      if (state.catYear !== 'Toutes' && String(it.year) !== state.catYear) return false;
-      if (state.savedOnly && !store.has(it.id)) return false;
-      if (q) {
-        var hay = norm([it.id, it.name, it.type, it.year, it.sector, it.market, it.format,
-          it.tagline, it.pitch, it.twist, it.model.motion, it.customer.who].join(' '));
-        if (hay.indexOf(q) < 0) return false;
-      }
-      return true;
-    });
-  }
-
-  function catCardHTML(it) {
-    var saved = store.has(it.id);
-    return '' +
-      '<article class="cat-card ' + TYPE_CLASS[it.type] + '" style="--c:' + TYPE_COLOR[it.type] + '">' +
-        '<button type="button" class="cat-hit" data-open="' + it.id + '" aria-label="Ouvrir la fiche ' + esc(it.name) + ', ' + esc(it.type) + ' ' + it.year + '">' +
-          '<span class="cat-top"><span class="cat-no">N° ' + esc(it.id) + '</span><span class="tag tag-type">' + esc(it.type) + '</span><span class="cat-year">' + it.year + ' · ' + esc(it.sector) + '</span></span>' +
-          '<span class="cat-name">' + esc(it.name) + '</span>' +
-          '<span class="cat-tag">' + esc(it.tagline) + '</span>' +
-          '<span class="cat-bot">' +
-            '<span class="cat-mrr">' + esc(fmtMoney(mrrOf(it))) + '<small>MRR cible / mois</small></span>' +
-            '<span class="cat-score">score <b>' + it.score + '</b>/100</span>' +
-          '</span>' +
-        '</button>' +
-        '<button type="button" class="cat-save" data-save="' + it.id + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Retirer ' : 'Enregistrer ') + esc(it.name) + '" title="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer') + '">✦</button>' +
-      '</article>';
-  }
-
-  function renderCatalogue() {
-    var grid = $('#cat-grid');
-    var empty = $('#cat-empty');
-    var meta = $('#cat-meta');
-    if (!grid) return;
-    var list = filteredIdeas();
-    grid.innerHTML = list.map(catCardHTML).join('');
-    if (empty) empty.hidden = list.length > 0;
-    if (meta) {
-      var shown = list.length === IDEAS.length ? IDEAS.length + ' fiches' : list.length + ' fiche' + (list.length > 1 ? 's' : '') + ' sur ' + IDEAS.length;
-      var bits = [shown];
-      if (state.catType !== 'Tous') bits.push('format : ' + state.catType);
-      if (state.catYear !== 'Toutes') bits.push('année : ' + state.catYear);
-      if (state.savedOnly) bits.push('enregistrées uniquement');
-      if (state.catQuery.trim()) bits.push('recherche : « ' + state.catQuery.trim() + ' »');
-      meta.innerHTML = '<span>' + esc(bits.join(' · ')) + '</span><span>classées par numéro</span>';
+    if (state.savedOnly && !added && state.currentId === id) {
+      triggerDraw({ scan: true, push: true });
+    } else if (state.hitsOpen) {
+      renderHits();
     }
-    // boutons de filtre
-    $$('#cat-types .chip').forEach(function (c) {
-      var on = c.getAttribute('data-cat-type') === state.catType;
-      c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', String(on));
-    });
-    $$('#cat-years .chip').forEach(function (c) {
-      var on = c.getAttribute('data-cat-year') === state.catYear;
-      c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', String(on));
-    });
-    var cs = $('#cat-saved');
-    if (cs) cs.setAttribute('aria-pressed', String(state.savedOnly));
-    var sc = $('#saved-count');
-    if (sc) sc.textContent = String(store.list().length);
+    showToast(added ? 'Enregistrée — filtre « Enregistrées » pour la retrouver.' : 'Retirée de votre collection.');
   }
 
   /* ------------------------------------------------------------ image de partage (canvas) */
@@ -531,7 +690,6 @@
         lines.push(cur);
         cur = words[i];
         if (maxLines && lines.length === maxLines - 1) {
-          // dernière ligne : on garde le reste et on élude
           cur = words.slice(i).join(' ');
           break;
         }
@@ -564,13 +722,10 @@
         var ink = '#14130F', paper = '#F3EFE6';
 
         g.fillStyle = paper; g.fillRect(0, 0, W, H);
-        // trame papier très légère
         g.strokeStyle = 'rgba(20,19,15,.045)'; g.lineWidth = 1;
         for (var y = 40; y < H; y += 39) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
-        // cadre
         g.strokeStyle = ink; g.lineWidth = 2.5; g.strokeRect(22, 22, W - 44, H - 44);
 
-        // en-tête
         g.fillStyle = ink; g.textBaseline = 'alphabetic'; g.textAlign = 'left';
         g.font = '500 16px "DM Mono", monospace';
         g.fillText('PRESQUE — LE CATALOGUE DE CE QUI N’EXISTE PAS ENCORE', 48, 66);
@@ -579,7 +734,6 @@
         g.textAlign = 'left';
         g.fillRect(48, 82, W - 96, 1.5);
 
-        // étiquette de type
         g.font = '500 17px "DM Mono", monospace';
         var typeTxt = it.type.toUpperCase();
         var tw = g.measureText(typeTxt).width;
@@ -592,7 +746,6 @@
         g.fillText(it.year + ' · ' + it.format + ' · ' + it.sector + ' · ' + it.market, 48 + chipW + 14, 123);
         g.textBaseline = 'alphabetic';
 
-        // tampon
         g.save();
         g.translate(1048, 176);
         g.rotate(0.19);
@@ -606,7 +759,6 @@
         g.fillText('N° ' + it.id + ' · 2027—28', 0, 22);
         g.restore();
 
-        // nom
         var name = it.name.toUpperCase();
         var maxNameW = 860;
         var size = 118;
@@ -618,7 +770,6 @@
         g.fillStyle = ink; g.textAlign = 'left';
         g.fillText(name, 44, 258);
 
-        // tagline
         var tSize = it.tagline.length <= 56 ? 38 : 32;
         g.fillStyle = ink;
         g.font = 'italic 400 ' + tSize + 'px "Instrument Serif", Georgia, serif';
@@ -627,7 +778,6 @@
           g.fillText(line, 48, 318 + i * Math.round(tSize * 1.12));
         });
 
-        // pied
         g.fillRect(48, 514, W - 96, 1.5);
         var mrr = fmtMoney(mrrOf(it));
         g.fillStyle = color;
@@ -640,7 +790,8 @@
         g.fillText(eq, 48 + mrrW + 18, 560);
         g.fillText('MRR visé · 1 M$ / mois en ' + it.months + ' mois', 48 + mrrW + 18, 582);
         g.textAlign = 'right';
-        g.fillText('0papitchu.github.io/presque', W - 48, 582);
+        var host = BASE.replace(/^https?:\/\//, '').replace(/\/$/, '');
+        g.fillText(host, W - 48, 582);
 
         c.toBlob(function (blob) {
           if (!blob) { showToast('Image impossible à générer.'); return; }
@@ -661,6 +812,31 @@
   }
 
   /* ------------------------------------------------------------ événements */
+  var inputWasFocused = false;
+
+  function resetLaunch() {
+    state.genFormat = 'Tous';
+    state.genYear = 'Toutes';
+    state.savedOnly = false;
+    state.query = '';
+    state.hitIndex = -1;
+    var input = $('#launch-input');
+    if (input) input.value = '';
+    hideHits();
+    syncFilterUI();
+    triggerDraw({ scan: true, push: true });
+  }
+
+  function pickIdea(id) {
+    var it = BY_ID[id];
+    if (!it) return;
+    var input = $('#launch-input');
+    if (input) { input.value = ''; input.blur(); }
+    state.query = '';
+    hideHits();
+    triggerDraw({ pickId: id, scan: true, push: true, allowSame: true });
+  }
+
   document.addEventListener('click', function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
@@ -668,7 +844,13 @@
     var hit;
 
     hit = t.closest('[data-draw]');
-    if (hit) { e.preventDefault(); drawIdea({ scroll: true }); return; }
+    if (hit) {
+      e.preventDefault();
+      var inp = $('#launch-input');
+      if (inp && document.activeElement !== inp) inp.focus({ preventScroll: true });
+      triggerDraw({ scan: true, push: true });
+      return;
+    }
 
     hit = t.closest('[data-open]');
     if (hit) { openModal(hit.getAttribute('data-open')); return; }
@@ -703,54 +885,58 @@
       return;
     }
 
-    hit = t.closest('[data-gen-type]');
+    hit = t.closest('[data-pick]');
+    if (hit) { pickIdea(hit.getAttribute('data-pick')); return; }
+
+    hit = t.closest('[data-reset-launch]');
+    if (hit) { resetLaunch(); return; }
+
+    hit = t.closest('[data-gen-format]');
     if (hit) {
-      state.genType = hit.getAttribute('data-gen-type');
-      $$('#gen-types .chip').forEach(function (c) {
-        var on = c === hit; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', String(on));
-      });
-      drawIdea({ scroll: false });
+      state.genFormat = hit.getAttribute('data-gen-format');
+      syncFilterUI();
+      hideHits();
+      triggerDraw({ scan: true, push: true, allowSame: true });
       return;
     }
+
     hit = t.closest('[data-gen-year]');
     if (hit) {
       state.genYear = hit.getAttribute('data-gen-year');
-      $$('#gen-years .chip').forEach(function (c) {
-        var on = c === hit; c.classList.toggle('is-on', on); c.setAttribute('aria-pressed', String(on));
-      });
-      drawIdea({ scroll: false });
+      syncFilterUI();
+      hideHits();
+      triggerDraw({ scan: true, push: true, allowSame: true });
       return;
     }
 
-    hit = t.closest('[data-cat-type]');
-    if (hit) { state.catType = hit.getAttribute('data-cat-type'); renderCatalogue(); return; }
-    hit = t.closest('[data-cat-year]');
-    if (hit) { state.catYear = hit.getAttribute('data-cat-year'); renderCatalogue(); return; }
-
-    hit = t.closest('#cat-saved');
+    hit = t.closest('[data-gen-saved]');
     if (hit) {
       state.savedOnly = !state.savedOnly;
-      renderCatalogue();
-      if (state.savedOnly && !filteredIdeas().length) {
+      syncFilterUI();
+      hideHits();
+      triggerDraw({ scan: true, push: true, allowSame: true });
+      if (state.savedOnly && !poolFor().length) {
         showToast('Aucune fiche enregistrée pour l’instant — touchez ✦ sur une fiche.');
       }
       return;
     }
+  });
 
-    hit = t.closest('#cat-reset');
-    if (hit) {
-      state.catType = 'Tous'; state.catYear = 'Toutes'; state.catQuery = ''; state.savedOnly = false;
-      var si = $('#cat-search');
-      if (si) si.value = '';
-      renderCatalogue();
-      return;
-    }
+  // clic en dehors des suggestions : on referme la liste
+  document.addEventListener('click', function (e) {
+    if (!state.hitsOpen) return;
+    var t = e.target;
+    if (!t || !t.closest) return;
+    if (t.closest('#launch-hits') || t.closest('#launch-form')) return;
+    hideHits();
   });
 
   document.addEventListener('input', function (e) {
-    if (e.target && e.target.id === 'cat-search') {
-      state.catQuery = e.target.value || '';
-      renderCatalogue();
+    if (e.target && e.target.id === 'launch-input') {
+      state.query = e.target.value || '';
+      state.hitIndex = -1;
+      renderHits();
+      updateCount();
     }
   });
 
@@ -767,39 +953,156 @@
       return;
     }
     if (e.defaultPrevented) return;
+
     var el = e.target;
+    var inInput = !!(el && el.closest && el.closest('input, textarea, select, [contenteditable="true"]'));
+
+    if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+      e.preventDefault();
+      var inp = $('#launch-input');
+      if (inp) { inp.focus(); inp.select(); }
+      return;
+    }
+
+    if (e.key === '/' && !inInput) {
+      e.preventDefault();
+      var inp2 = $('#launch-input');
+      if (inp2) inp2.focus();
+      return;
+    }
+
+    if (state.hitsOpen && el && el.id === 'launch-input') {
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        if (state.hitsList.length) {
+          state.hitIndex = (state.hitIndex + 1) % state.hitsList.length;
+          updateHitActive();
+        }
+        return;
+      }
+      if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (state.hitsList.length) {
+          state.hitIndex = state.hitIndex <= 0 ? state.hitsList.length - 1 : state.hitIndex - 1;
+          updateHitActive();
+        }
+        return;
+      }
+    }
+
+    if (e.key === 'Escape') {
+      if (inInput && (state.query || state.hitsOpen)) {
+        e.preventDefault();
+        var inp3 = $('#launch-input');
+        if (inp3) { inp3.value = ''; inp3.focus(); }
+        state.query = '';
+        hideHits();
+        updateCount();
+        return;
+      }
+      return;
+    }
+
     if (el && el.closest && el.closest('button, a, input, textarea, select, [contenteditable="true"], summary')) return;
     if (e.code === 'Space' || e.key === ' ') {
       e.preventDefault();
-      drawIdea({ scroll: true });
+      triggerDraw({ scan: true, push: true });
     }
   });
 
   /* ------------------------------------------------------------ démarrage */
+  function onPopState() {
+    state.suppressHistory = true;
+    var s = readURLState();
+    state.genFormat = s.format;
+    state.genYear = s.year;
+    state.savedOnly = s.saved;
+    state.query = '';
+    state.hitIndex = -1;
+    var input = $('#launch-input');
+    if (input) input.value = '';
+    hideHits();
+    syncFilterUI();
+    if (state.modalOpen) closeModal({ silent: true });
+    if (s.idea) {
+      state.currentId = s.idea.id;
+      if (state.draws === 0) state.draws = 1;
+      renderResult(s.idea, false);
+      updateCount();
+      if (s.fiche) openModal(s.idea.id, { silent: true });
+    } else {
+      triggerDraw({ scan: false, silent: true, initial: true });
+    }
+    state.suppressHistory = false;
+  }
+
   function init() {
+    var input = $('#launch-input');
+    if (input) {
+      input.addEventListener('pointerdown', function () {
+        inputWasFocused = document.activeElement === input;
+      });
+      input.addEventListener('click', function () {
+        if (!inputWasFocused && input.value.trim() === '') {
+          inputWasFocused = true;
+          input.focus({ preventScroll: true });
+          triggerDraw({ scan: true, push: true });
+        }
+      });
+      input.addEventListener('focus', function () {
+        if (state.query.trim() && !state.hitsOpen) renderHits();
+      });
+    }
+
+    var icon = $('.lx-search-icon');
+    if (icon) {
+      icon.addEventListener('click', function () {
+        var inp = $('#launch-input');
+        if (inp) inp.focus({ preventScroll: true });
+        triggerDraw({ scan: true, push: true });
+      });
+    }
+
+    var form = $('#launch-form');
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (state.hitsOpen && state.hitIndex >= 0 && state.hitsList[state.hitIndex]) {
+          pickIdea(state.hitsList[state.hitIndex].id);
+          return;
+        }
+        hideHits();
+        triggerDraw({ scan: true, push: true });
+      });
+    }
+
+    window.addEventListener('popstate', onPopState);
+
     if (!IDEAS.length) {
-      var spot = $('#spotlight');
-      if (spot) spot.innerHTML = '<p style="font-family:var(--mono);padding:20px">Données indisponibles : relancez le build.</p>';
+      var res = $('#launcher-result');
+      if (res) res.innerHTML = '<div class="lx-empty"><p>Données indisponibles : relancez le build.</p></div>';
       return;
     }
-    // si l'utilisateur arrive par un lien avec ?idea=slug, on ouvre la fiche
-    var params = new URLSearchParams(location.search);
-    var ideaParam = params.get('idea');
-    var target = null;
-    if (ideaParam) {
-      target = IDEAS.filter(function (x) { return x.slug === ideaParam; })[0] || null;
-    }
 
-    renderCatalogue();
+    var s = readURLState();
+    state.genFormat = s.format;
+    state.genYear = s.year;
+    state.savedOnly = s.saved;
+    syncFilterUI();
     syncSaveButtons();
 
-    if (target) {
-      state.currentId = target.id;
+    if (s.idea) {
+      state.currentId = s.idea.id;
       state.draws = 1;
-      renderSpotlight(target, false);
-      openModal(target.id);
+      renderResult(s.idea, false);
+      updateCount();
+      if (s.fiche) {
+        state.suppressHistory = true;
+        openModal(s.idea.id, { silent: true });
+        state.suppressHistory = false;
+      }
     } else {
-      drawIdea({ scroll: false });
+      triggerDraw({ scan: false, replace: true, initial: true, animate: false });
     }
   }
 

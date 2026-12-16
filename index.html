@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PRESQUE — Le catalogue de ce qui n’existe pas encore</title>
-<meta name="description" content="48 idées d’apps, de sites et de business crédibles pour 2027—2028, chacune chiffrée à plus de 1 M$ de revenus mensuels. Tirez-en une au hasard, lisez la fiche, partagez-la.">
+<meta name="description" content="48 idées d’apps, de sites et de business crédibles pour 2027—2028, chacune chiffrée à plus de 1 M$ de revenus mensuels. Une barre, un clic : générez une idée, filtrez par format et par année, lisez la fiche.">
 <link rel="canonical" href="https://0papitchu.github.io/presque/">
-<meta name="theme-color" content="#F3EFE6">
+<meta name="theme-color" content="#07080B">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PRESQUE">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="PRESQUE — Le catalogue de ce qui n’existe pas encore">
-<meta property="og:description" content="48 idées d’apps, de sites et de business crédibles pour 2027—2028, à 1 M$+ de MRR. Tirez-en une au hasard.">
+<meta property="og:description" content="48 idées d’apps, de sites et de business crédibles pour 2027—2028, à 1 M$+ de MRR. Un clic, une idée.">
 <meta property="og:url" content="https://0papitchu.github.io/presque/">
 <meta property="og:image" content="https://0papitchu.github.io/presque/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PRESQUE — Le catalogue de ce qui n’existe pas encore">
-<meta name="twitter:description" content="48 idées d’apps, de sites et de business crédibles pour 2027—2028, à 1 M$+ de MRR. Tirez-en une au hasard.">
+<meta name="twitter:description" content="48 idées d’apps, de sites et de business crédibles pour 2027—2028, à 1 M$+ de MRR. Un clic, une idée.">
 <meta name="twitter:image" content="https://0papitchu.github.io/presque/assets/og.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -30,217 +30,92 @@
 </script>
 </head>
 <body class="home">
-<a class="skip" href="#generateur">Aller au générateur</a>
+<a class="skip" href="#launch">Aller à la recherche</a>
+
+<div class="lx-bg" aria-hidden="true">
+  <div class="lx-aurora"><i class="orb orb-a"></i><i class="orb orb-b"></i><i class="orb orb-c"></i></div>
+  <div class="lx-grid"></div>
+  <div class="lx-ghost">PRESQUE</div>
+</div>
 <div class="grain" aria-hidden="true"></div>
 
-<header class="masthead" id="top">
-  <a class="wordmark" href="#top" aria-label="PRESQUE, retour en haut">PRESQUE<span class="wordmark-star">*</span></a>
-  <nav aria-label="Navigation principale">
-    <a href="#generateur">Générateur</a>
-    <a href="#catalogue">Catalogue</a>
-    <a href="#methode">Méthode</a>
-  </nav>
-  <button class="btn btn-ghost btn-sm" id="nav-random" type="button" data-draw>Au hasard <kbd>Espace</kbd></button>
+<header class="lx-top">
+  <a class="lx-brand" href="./" aria-label="PRESQUE, accueil">PRESQUE<span class="wordmark-star">*</span></a>
+  <div class="lx-top-meta">
+    <span class="lx-live"><i></i> 48 fiches · 2027—2028</span>
+    <a class="lx-top-link" href="https://github.com/0Papitchu/presque" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
 </header>
 
-<main>
-  <!-- ============================================================ GÉNÉRATEUR -->
-  <section class="hero" id="generateur" aria-labelledby="hero-title">
-    <div class="topline">
-      <span>N° 001—048</span><span class="dot"></span>
-      <span>Édition 2027—2028</span><span class="dot"></span>
-      <span>Français</span>
-      <span class="topline-push">Registre des hypothèses · 16.12.2026</span>
+<main class="lx-main">
+  <div class="lx-hero">
+    <p class="lx-kicker"><span class="lx-rule"></span> N° 001—048 · Édition 01 · Le hasard choisit, vous vérifiez</p>
+    <h1 class="lx-title">Un clic. Une idée <em>presque</em> prête.</h1>
+  </div>
+
+  <section class="palette" id="launch" aria-label="Chercher et générer une idée">
+    <form class="lx-search" id="launch-form" role="search" autocomplete="off">
+      <span class="lx-search-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="10.5" cy="10.5" r="6.5"/>
+          <path d="M15.4 15.4 20.5 20.5"/>
+          <path d="M10.5 7.4v6.2M7.4 10.5h6.2"/>
+        </svg>
+      </span>
+      <label class="visually-hidden" for="launch-input">Rechercher une idée ou cliquer pour en générer une</label>
+      <input id="launch-input" type="text" name="q" placeholder="Cliquez pour générer — ou tapez pour chercher…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+      <kbd class="lx-kbd" aria-hidden="true">⌘K</kbd>
+      <button type="submit" class="lx-go" id="launch-go">
+        Générer <span class="lx-go-key" aria-hidden="true">↵</span>
+      </button>
+    </form>
+
+    <div class="lx-hits" id="launch-hits" hidden></div>
+
+    <div class="lx-filters">
+      <div class="lx-filter-row">
+        <span class="lx-filter-lbl">Format</span>
+        <div class="lx-chips" id="gen-formats" role="group" aria-label="Filtrer par format">
+          <button type="button" class="lx-chip is-on" data-gen-format="Tous" aria-pressed="true">Tous</button>
+          <button type="button" class="lx-chip k-app" data-gen-format="App" aria-pressed="false"><i></i>App</button>
+          <button type="button" class="lx-chip k-app" data-gen-format="App mobile" aria-pressed="false"><i></i>App mobile</button>
+          <button type="button" class="lx-chip k-app" data-gen-format="App web" aria-pressed="false"><i></i>App web</button>
+          <button type="button" class="lx-chip k-site" data-gen-format="Site" aria-pressed="false"><i></i>Site</button>
+          <button type="button" class="lx-chip k-site" data-gen-format="Site web" aria-pressed="false"><i></i>Site web</button>
+          <button type="button" class="lx-chip k-biz" data-gen-format="Business" aria-pressed="false"><i></i>Business</button>
+        </div>
+      </div>
+      <div class="lx-filter-row">
+        <span class="lx-filter-lbl">Année</span>
+        <div class="lx-chips" id="gen-years" role="group" aria-label="Filtrer par année">
+          <button type="button" class="lx-chip is-on" data-gen-year="Toutes" aria-pressed="true">Toutes</button>
+          <button type="button" class="lx-chip" data-gen-year="2027" aria-pressed="false">2027</button>
+          <button type="button" class="lx-chip" data-gen-year="2028" aria-pressed="false">2028</button>
+        </div>
+        <span class="lx-filter-sep" aria-hidden="true"></span>
+        <button type="button" class="lx-chip lx-chip-save" id="gen-saved" data-gen-saved aria-pressed="false"><span aria-hidden="true">✦</span> Enregistrées <b id="saved-count">0</b></button>
+      </div>
     </div>
 
-    <div class="hero-grid">
-      <div class="hero-main">
-        <p class="kicker"><span class="rule"></span> Le hasard choisit, vous vérifiez</p>
-        <h1 class="hero-title" id="hero-title">48 idées<br><em>presque</em> prêtes<br>à exister.</h1>
-        <p class="hero-sub">Des apps, des sites et des business crédibles pour 2027—2028, chacun chiffré à plus d’un million de dollars de revenus mensuels. Pas des tendances : des fiches, des chiffres, un déclencheur, une brèche.</p>
-        <div class="hero-cta">
-          <button class="btn btn-primary btn-xl" id="draw-main" type="button" data-draw>
-            Générer une idée <span class="btn-arrow">→</span>
-          </button>
-          <span class="hero-hint">ou appuyez sur <kbd>Espace</kbd></span>
-        </div>
-        <dl class="hero-stats">
-          <div><dt>Fiches</dt><dd>48</dd></div>
-          <div><dt>Formats</dt><dd>3</dd></div>
-          <div><dt>Années</dt><dd>27—28</dd></div>
-          <div><dt>MRR visé</dt><dd>1 M$+</dd></div>
-        </dl>
-      </div>
+    <div class="lx-result" id="launcher-result" aria-live="polite" aria-atomic="true"></div>
 
-      <aside class="hero-side" aria-label="Radar des signaux faibles">
-        <div class="radar-card">
-          <div class="radar-head"><span class="mono-lbl">RADAR</span><span class="radar-live"><i></i> signaux 2027/2028</span></div>
-          <svg class="radar" viewBox="0 0 240 240" role="img" aria-label="Radar animé : signaux faibles en veille">
-            <g class="radar-rings" fill="none" stroke="currentColor" stroke-width="1">
-              <circle cx="120" cy="120" r="112" opacity=".25"/>
-              <circle cx="120" cy="120" r="82" opacity=".22"/>
-              <circle cx="120" cy="120" r="52" opacity=".2"/>
-              <circle cx="120" cy="120" r="22" opacity=".18"/>
-            </g>
-            <g class="radar-cross" stroke="currentColor" stroke-width="1" opacity=".2">
-              <line x1="120" y1="8" x2="120" y2="232"/>
-              <line x1="8" y1="120" x2="232" y2="120"/>
-            </g>
-            <g class="radar-sweep">
-              <path d="M120 120 L120 8 A112 112 0 0 1 197 42 Z" fill="url(#radar-grad)"/>
-            </g>
-            <defs>
-              <linearGradient id="radar-grad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#2643FF" stop-opacity=".36"/>
-                <stop offset="1" stop-color="#2643FF" stop-opacity="0"/>
-              </linearGradient>
-            </defs>
-            <g class="radar-blips">
-              <circle cx="165" cy="66" r="4" fill="#2643FF"/>
-              <circle cx="74" cy="98" r="3.4" fill="#FF5B2E"/>
-              <circle cx="138" cy="160" r="3.8" fill="#0E6B4F"/>
-              <circle cx="64" cy="152" r="3" fill="#2643FF"/>
-              <circle cx="181" cy="134" r="3" fill="#FF5B2E"/>
-            </g>
-            <circle cx="120" cy="120" r="3" fill="#121210"/>
-          </svg>
-          <p class="radar-note">Chaque idée part d’un déclencheur réel, d’un verrou technique ou réglementaire qui saute, et d’une équation vérifiable : unités × tarif.</p>
-          <div class="radar-foot"><span>Veille</span><span>2026 → 2028</span></div>
-        </div>
-      </aside>
-    </div>
-
-    <!-- filtres + fiche tirée -->
-    <div class="draw-zone" id="draw-zone">
-      <div class="draw-bar">
-        <div class="draw-filters">
-          <div class="filter-group" role="group" aria-label="Filtrer le tirage par format">
-            <span class="mono-lbl">Format</span>
-            <div class="chips" id="gen-types">
-              <button type="button" class="chip is-on" data-gen-type="Tous" aria-pressed="true">Tous</button>
-              <button type="button" class="chip" data-gen-type="App" aria-pressed="false">App</button>
-              <button type="button" class="chip" data-gen-type="Site" aria-pressed="false">Site</button>
-              <button type="button" class="chip" data-gen-type="Business" aria-pressed="false">Business</button>
-            </div>
-          </div>
-          <div class="filter-group" role="group" aria-label="Filtrer le tirage par année">
-            <span class="mono-lbl">Année</span>
-            <div class="chips" id="gen-years">
-              <button type="button" class="chip is-on" data-gen-year="Toutes" aria-pressed="true">Toutes</button>
-              <button type="button" class="chip" data-gen-year="2027" aria-pressed="false">2027</button>
-              <button type="button" class="chip" data-gen-year="2028" aria-pressed="false">2028</button>
-            </div>
-          </div>
-        </div>
-        <div class="draw-count" aria-hidden="true"><span class="mono-lbl">Tirage</span> <b id="draw-num">001</b> <span id="draw-pool">/ 48 fiches</span></div>
-      </div>
-
-      <div id="spotlight" class="spotlight" aria-live="polite" aria-atomic="true"></div>
+    <div class="lx-foot">
+      <span class="lx-foot-count"><span class="mono-lbl">Tirage</span> <b id="draw-num">000</b> <span id="draw-pool">/ 48 fiches</span></span>
+      <span class="lx-foot-keys"><kbd>↵</kbd> Générer <span class="lx-foot-dot"></span> <kbd>Espace</kbd> aussi <span class="lx-foot-dot"></span> <kbd>Échap</kbd> effacer</span>
     </div>
   </section>
 
-  <!-- ============================================================ CATALOGUE -->
-  <section class="catalogue" id="catalogue" aria-labelledby="cat-title">
-    <div class="section-head">
-      <div>
-        <p class="kicker"><span class="rule"></span> Le registre complet</p>
-        <h2 class="section-title" id="cat-title">Le catalogue</h2>
-      </div>
-      <p class="section-intro">48 fiches classées, filtrables et cherchables. Chaque ligne est une hypothèse de travail, pas une promesse : le nom est un nom de code, le chiffre une intention.</p>
-    </div>
-
-    <div class="cat-tools">
-      <label class="search">
-        <span class="search-icon" aria-hidden="true">⌕</span>
-        <span class="visually-hidden">Rechercher dans le catalogue</span>
-        <input type="search" id="cat-search" placeholder="Chercher un nom, un secteur, un mot-clé…" autocomplete="off" spellcheck="false">
-      </label>
-      <div class="chips" id="cat-types" role="group" aria-label="Filtrer par format">
-        <button type="button" class="chip is-on" data-cat-type="Tous" aria-pressed="true">Tous</button>
-        <button type="button" class="chip" data-cat-type="App" aria-pressed="false">App</button>
-        <button type="button" class="chip" data-cat-type="Site" aria-pressed="false">Site</button>
-        <button type="button" class="chip" data-cat-type="Business" aria-pressed="false">Business</button>
-      </div>
-      <div class="chips" id="cat-years" role="group" aria-label="Filtrer par année">
-        <button type="button" class="chip is-on" data-cat-year="Toutes" aria-pressed="true">Toutes</button>
-        <button type="button" class="chip" data-cat-year="2027" aria-pressed="false">2027</button>
-        <button type="button" class="chip" data-cat-year="2028" aria-pressed="false">2028</button>
-      </div>
-      <button type="button" class="chip chip-save" id="cat-saved" aria-pressed="false"><span aria-hidden="true">✦</span> Enregistrées <b id="saved-count">0</b></button>
-    </div>
-
-    <div class="cat-meta" id="cat-meta" aria-live="polite"></div>
-    <div class="cat-grid" id="cat-grid"></div>
-    <div class="cat-empty" id="cat-empty" hidden>
-      <p class="serif-i">Aucune fiche ne correspond à cette recherche.</p>
-      <button class="btn btn-line btn-sm" type="button" id="cat-reset">Réinitialiser les filtres</button>
-    </div>
-  </section>
-
-  <!-- ============================================================ MÉTHODE -->
-  <section class="methode" id="methode" aria-labelledby="meth-title">
-    <div class="section-head">
-      <div>
-        <p class="kicker"><span class="rule"></span> Comment c’est fait</p>
-        <h2 class="section-title" id="meth-title">La méthode</h2>
-      </div>
-      <p class="section-intro">Une idée PRESQUE n’est pas une prédiction. C’est une hypothèse qu’on peut démonter en trente jours, chiffrée par le bas.</p>
-    </div>
-
-    <div class="meth-grid">
-      <article class="meth-card">
-        <span class="meth-num">01</span>
-        <h3>Partir du déclencheur</h3>
-        <p>Pas du marché : du moment précis où quelqu’un a mal et paie pour arrêter d’avoir mal. Un sinistre, un refus de permis, un impayé, une entrée en maison de retraite. Le client zéro a un nom, une situation, une date.</p>
-      </article>
-      <article class="meth-card">
-        <span class="meth-num">02</span>
-        <h3>Chercher le verrou qui saute</h3>
-        <p>Chaque fiche dit pourquoi ça n’existe pas encore : un modèle trop cher, une loi trop floue, un matériel trop rare. En 2027—2028, ce verrou est en train de céder. C’est là que se tient la fenêtre.</p>
-      </article>
-      <article class="meth-card">
-        <span class="meth-num">03</span>
-        <h3>Chiffrer par le bas</h3>
-        <p>Une seule équation, lisible : unités × tarif = revenu mensuel. Jamais « 1 % d’un marché de 100 milliards ». On préfère 8 000 entreprises à 130 $ qu’un pourcentage abstrait, puis on vérifie que la part de marché reste crédible.</p>
-      </article>
-      <article class="meth-card">
-        <span class="meth-num">04</span>
-        <h3>Noter ce qui peut échouer</h3>
-        <p>Le score sur 100 n’est pas une note d’enthousiasme : il mélange la force du déclencheur, la taille du marché accessible, le pouvoir de prix, la vitesse d’exécution et la concurrence. Les deux risques principaux sont écrits noir sur blanc.</p>
-      </article>
-      <article class="meth-card">
-        <span class="meth-num">05</span>
-        <h3>Entrer par la brèche</h3>
-        <p>La « brèche » est l’angle d’entrée contre-intuitif : le canal que les acteurs installés ne prendront pas, le segment que tout le monde trouve trop petit. C’est souvent là que tient toute la fiche.</p>
-      </article>
-      <article class="meth-card meth-card-disclaim">
-        <span class="meth-num">06</span>
-        <h3>Ce que PRESQUE n’est pas</h3>
-        <p>Un conseil d’investissement, une étude de marché ou un catalogue de vrais produits. Les noms sont des noms de travail, à vérifier avant toute utilisation. Les chiffres sont des ordres de grandeur pour tester une idée, pas des prévisions.</p>
-      </article>
-    </div>
-
-    <div class="colophon">
-      <div class="colophon-title">Colophon</div>
-      <div class="colophon-grid">
-        <p><span class="mono-lbl">MATIÈRE</span> Papier cassé, encre noire, un cobalt et un orange de signal, un vert profond pour les business.</p>
-        <p><span class="mono-lbl">CARACTÈRES</span> Archivo (variable), Instrument Serif italique, DM Mono — auto-hébergés sous licence SIL Open Font License.</p>
-        <p><span class="mono-lbl">FABRICATION</span> Site statique sans framework, données compilées par un script, polices locales, aucune requête vers un tiers. Rien que vous faites ici ne quitte votre navigateur.</p>
-        <p><span class="mono-lbl">ÉDITION</span> Édition 01 · 16 décembre 2026 · 48 fiches · 3 formats · 2 années.</p>
-      </div>
-    </div>
-  </section>
+  <p class="lx-note">Exercice de prospective et de design. Noms de travail, chiffres d’intention, aucun conseil d’investissement. Aucune de ces sociétés n’existe — c’est le principe.</p>
 </main>
 
-<footer class="site-foot">
-  <div class="foot-row">
-    <a class="wordmark wordmark-sm" href="#top">PRESQUE<span class="wordmark-star">*</span></a>
-    <span class="foot-tag serif-i">Le catalogue de ce qui n’existe pas encore.</span>
-    <span class="foot-links"><a href="https://github.com/0Papitchu/presque" target="_blank" rel="noopener">Le code sur GitHub ↗</a></span>
-  </div>
-  <p class="foot-note">Exercice de prospective et de design. Noms de travail, chiffres d’intention, aucun conseil d’investissement. Aucune de ces sociétés n’existe — c’est le principe. <span class="foot-date">Édition 01 · 2026</span></p>
+<footer class="lx-footer">
+  <span>PRESQUE<span class="wordmark-star">*</span> — Le catalogue de ce qui n’existe pas encore.</span>
+  <span class="lx-footer-links">
+    <a href="sitemap.xml">Plan des 48 fiches</a>
+    <a href="https://github.com/0Papitchu/presque" target="_blank" rel="noopener">Code source ↗</a>
+  </span>
   <noscript>
-    <p class="foot-note">JavaScript est désactivé : le générateur et les filtres ne fonctionnent pas, mais chaque fiche reste lisible ici : <a href="idee/contre-enquete/">N° 01</a>, <a href="idee/cap/">N° 09</a>, <a href="idee/explication/">N° 17</a>, <a href="idee/auteur/">N° 25</a>, <a href="idee/trace/">N° 33</a>, <a href="idee/rechange/">N° 41</a> — et le <a href="sitemap.xml">plan complet</a>.</p>
+    <p>JavaScript est désactivé : la palette ne peut pas tirer d’idée, mais chaque fiche reste lisible ici : <a href="idee/contre-enquete/">N° 01</a>, <a href="idee/cap/">N° 09</a>, <a href="idee/explication/">N° 17</a>, <a href="idee/auteur/">N° 25</a>, <a href="idee/trace/">N° 33</a>, <a href="idee/rechange/">N° 41</a> — et le <a href="sitemap.xml">plan complet</a>.</p>
   </noscript>
 </footer>
 

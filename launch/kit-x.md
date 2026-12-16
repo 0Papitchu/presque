@@ -71,11 +71,10 @@ Liens à utiliser :
 
 **6 / Le générateur**
 
-> Le site tire une idée au hasard : bouton, ou touche Espace.
+> Le site est une barre de recherche façon Raycast : cliquez, tapez, filtrez — une idée sort.
 >
-> Vous pouvez filtrer par format (App / Site / Business) et par année (2027 / 2028),
-> parcourir les 48 fiches du catalogue, enregistrer vos préférées et télécharger une image
-> pour les partager.
+> Vous pouvez filtrer par format (App, App mobile, App web, Site, Site web, Business) et par
+> année (2027 / 2028), enregistrer vos préférées et télécharger une image pour les partager.
 >
 > 48 idées, 51,3 M$ de MRR cumulé visé, aucun compte à créer.
 > https://0papitchu.github.io/presque/
@@ -109,7 +108,7 @@ Liens à utiliser :
 > 48 idées d’apps, de sites et de business pour 2027—2028. Chacune chiffrée à 1 M$+ de
 > revenus mensuels : unités × tarif, l’équation est sur la fiche.
 >
-> Un bouton pour en tirer une au hasard.
+> Une barre, un clic : une idée au hasard.
 > https://0papitchu.github.io/presque/
 
 **Variante B — la question**

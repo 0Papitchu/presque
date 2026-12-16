@@ -1,11 +1,11 @@
 # PRESQUE — Le catalogue de ce qui n’existe pas encore
 
 48 idées d’apps, de sites et de business crédibles pour 2027—2028, chacune chiffrée à plus de
-1 M$ de revenus mensuels (MRR). Un générateur au hasard, un catalogue filtrable, 48 fiches
-statiques partageables, un kit X/Twitter.
+1 M$ de revenus mensuels (MRR). Une page d’accueil en forme de palette de recherche façon
+Raycast : on tape, on filtre, on clique — une idée sort. Plus 48 fiches complètes et
+partageables.
 
 - **En ligne (GitHub Pages)** : https://0papitchu.github.io/presque/
-- **Miroir Harness** : https://gbpbot-vps.tailfa9d88.ts.net/presque/
 - **Code** : https://github.com/0Papitchu/presque
 
 > Exercice de prospective et de design. Les noms sont des noms de travail, les chiffres des
@@ -16,28 +16,28 @@ statiques partageables, un kit X/Twitter.
 
 | Fonction | Détail |
 | --- | --- |
-| Générateur | Tire une idée au hasard (bouton ou touche **Espace**), filtres format (App / Site / Business) et année (2027 / 2028) |
-| Fiche tirée | Accroche, pitch, équation `unités × tarif = MRR`, la brèche, score, mois jusqu’à 1 M$ |
-| Fiche complète | 10 sections : pourquoi maintenant, pourquoi pas encore, client zéro, modèle, équation + trajectoire, protection, concurrence, MVP 30 jours, risques, brèche ; navigation ← → au clavier (Échap pour fermer) |
-| Catalogue | 48 fiches, recherche insensible aux accents, filtres format / année, filtre « Enregistrées » |
+| Palette d’accueil | Barre de recherche sombre et vitrée, façon Raycast : cliquer dans la barre (ou sur « Générer » / touche **Espace**) tire une idée ; **⌘K** ou **/** donnent le focus au champ |
+| Filtres | Format : Tous, App, App mobile, App web, Site, Site web, Business — Année : Toutes, 2027, 2028 — Enregistrées ; un filtre relance un tirage dans le périmètre |
+| Recherche | Saisie libre (nom, secteur, pitch, mot-clé…), suggestions en direct (jusqu’à 6 fiches), flèches ↑ ↓ puis Entrée, ou clic pour ouvrir une fiche précise |
+| Résultat | Fiche synthétique : nom, accroche, pitch, équation `unités × tarif = MRR`, brèche, score, mois jusqu’à 1 M$, actions (lire, copier, X, image, enregistrer, page dédiée) |
+| URL dynamique | Chaque tirage met l’URL à jour (`?idea=<slug>`, plus `format`, `year`, `saved` si actifs) ; `&fiche=1` quand la fiche complète est ouverte, pour des liens partageables |
+| Fiche complète | Modal 10 sections : pourquoi maintenant, pourquoi pas encore, client zéro, modèle, équation + trajectoire, protection, concurrence, MVP 30 jours, risques, brèche ; navigation ← → (Échap pour fermer) |
 | Collection | Enregistrement local des fiches (localStorage, avec repli en mémoire si le stockage est bloqué) |
 | Partage | X (intent), copie de la fiche en texte, téléchargement d’une image PNG générée au canvas, page statique par fiche avec carte OG dédiée (`og.jpg`) |
 | Pages statiques | `idee/<slug>/` pré-rendue à la compilation : titre, meta OG/Twitter, JSON-LD, fiche complète lisible sans JavaScript, pagination entre fiches |
-| Méthode | Protocole en 6 points + colophon + avertissement |
-| Accessibilité | `prefers-reduced-motion`, focus visible, lien d’évitement, `aria-live` sur le tirage, piège de focus dans le modal |
+| Accessibilité | `prefers-reduced-motion`, focus visible, lien d’évitement, `aria-live` sur le résultat, piège de focus dans le modal, libellés ARIA sur les filtres |
 
 100 % statique, sans framework ni CDN : polices auto-hébergées, aucune requête vers un tiers.
-Compatible sous-chemin (`/presque/` sur GitHub Pages comme sur le miroir Harness) grâce aux
-chemins relatifs.
+Compatible sous-chemin (`/presque/` sur GitHub Pages) grâce aux chemins relatifs.
 
 ## Structure
 
 ```
 .
-├── index.html               # application (générateur + catalogue + méthode)
+├── index.html               # palette d’accueil (recherche, filtres, résultat, modal)
 ├── assets/
-│   ├── styles.css           # design system éditorial complet
-│   ├── app.js               # tirage, catalogue, modal, collection, canvas, clavier
+│   ├── styles.css           # thème nuit du launcher + design éditorial des fiches
+│   ├── app.js               # tirage, filtres, recherche, URL, modal, collection, canvas, clavier
 │   ├── static.js            # pages statiques : copie du lien
 │   ├── fonts/               # Archivo, Instrument Serif, DM Mono (woff2, OFL)
 │   ├── favicon.svg, apple-touch-icon.png, og.jpg
@@ -66,6 +66,10 @@ Règle de chiffrage : `MRR = units × rate`, doit être ≥ 1 000 000 $. Quand `
 d’une commission (`units` = volume mensuel en $, `rate` = taux). Répartition : 16 App, 16 Site,
 16 Business ; 8 par format et par année (2027 et 2028).
 
+Les filtres fins de la palette s’appuient sur le champ `format` : `App` (16), `App mobile` (13,
+dont les apps mobiles & web), `App web` (5), `Site` (16), `Site web` (12, dont « Plateforme
+web »), `Business` (16).
+
 Le build **refuse** de compiler si une clé manque, si un id/slug/name est en double, si une
 liste n’a pas le bon nombre d’éléments ou si un MRR passe sous 1 M$.
 
@@ -92,20 +96,19 @@ python3 -m http.server 8765
 
 - **GitHub Pages** : dépôt public `0Papitchu/presque`, branche `main`, racine `/` — le site est
   publié à `https://0papitchu.github.io/presque/`. `.nojekyll` évite le traitement Jekyll.
-- **Miroir Harness** : `maxxing infra site add presque --dir <dossier>` (chemin
-  `/presque/`, sandbox CSP sans stockage — le site gère l’absence de localStorage).
+- **Miroir Harness** : non activé (l’ajout d’un chemin exige un domaine servi par Caddy).
 
 Après un changement de contenu : `python3 tools/build.py`, puis commit et push.
 
 ## Design
 
-- **Direction** : « preuve de vie / archive de presse » — papier cassé `#F3EFE6`, encre
-  `#14130F`, cobalt `#2643FF` (App), orange `#FF5B2E` (Site), vert profond `#0E6B4F`
-  (Business).
+- **Accueil** : palette de commande nocturne — fond encre `#07080B`, aurores cobalt/orange/
+  vert, grille et grain, panneau en verre dépoli, accents lumineux par type (cobalt App, orange
+  Site, vert Business), animation de balayage au tirage.
+- **Fiches & modal** : direction « preuve de vie / archive de presse » conservée — papier cassé
+  `#F3EFE6`, encre `#14130F`, chiffres monumentaux, tampons et filets d’archive.
 - **Typographie** : Archivo variable (titres et UI), Instrument Serif italique (accroches),
   DM Mono (labels et chiffres).
-- **Détails** : grain de papier, tampon circulaire, numéros de fiche, filets d’archive, radar
-  animé, ombres dures décalées, animations sobres respectant `prefers-reduced-motion`.
 - **Polices** : Archivo, Instrument Serif, DM Mono — SIL Open Font License 1.1, auto-hébergées
   dans `assets/fonts/`.
 

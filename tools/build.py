@@ -25,6 +25,7 @@ IDEE = ROOT / "idee"
 BASE_URL = os.environ.get("PRESQUE_BASE_URL", "https://0papitchu.github.io/presque/")
 if not BASE_URL.endswith("/"):
     BASE_URL += "/"
+HOST = BASE_URL.replace("https://", "").replace("http://", "").rstrip("/")
 
 CHROME = "/var/lib/claude-maxxing/tools/browsers/chromium-1248/chrome-linux64/chrome"
 
@@ -413,13 +414,13 @@ def og_html(it: dict | None) -> str:
 @font-face{{font-family:"DM Mono";src:url("{fonts}/dm-mono-400.woff2") format("woff2");font-weight:400;}}
 """
     if it is None:
-        body = """
+        body = f"""
   <div class="top"><span>LE CATALOGUE DE CE QUI N’EXISTE PAS ENCORE</span><span>N° 001—048 · ÉDITION 2027—2028</span></div>
   <div class="mid">
     <div class="word">PRESQUE<span class="star">*</span></div>
     <div class="tag">48 idées d’apps, de sites et de business<br>crédibles pour 2027—2028, <em>chacune à 1 M$+ de MRR.</em></div>
   </div>
-  <div class="bottom"><span>Le hasard choisit. Vous vérifiez.</span><span>0papitchu.github.io/presque</span></div>
+  <div class="bottom"><span>Le hasard choisit. Vous vérifiez.</span><span>{HOST}</span></div>
   <div class="postmark">PRESQUE<br>FR · 2026</div>"""
         return og_wrap(font_css, body, "#2643FF")
     t = it["type"]
@@ -437,7 +438,7 @@ def og_html(it: dict | None) -> str:
   </div>
   <div class="bottom">
     <span class="mrr"><b style="color:{c}">{esc(fmt_money(mrr_of(it)))}</b><span>MRR visé · {esc(units_text(it))} × {esc(tariff_text(it))}</span></span>
-    <span class="url">0papitchu.github.io/presque</span>
+    <span class="url">{HOST}</span>
   </div>
   <div class="postmark" style="border-color:{c};color:{c}">PRESQUE<br>N° {it['id']}</div>"""
     return og_wrap(font_css, body, c)
