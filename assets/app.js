@@ -335,7 +335,7 @@
     state.hitsList = list.slice(0, 6);
     state.hitIndex = -1;
     if (!state.hitsList.length) {
-      el.innerHTML = '<div class="lx-hits-head"><span>Aucune fiche ne correspond</span><span>Échap pour effacer</span></div>';
+      el.innerHTML = '<div class="pr-hits-head"><span>Aucune fiche ne correspond</span><span>Échap pour effacer</span></div>';
       el.hidden = false;
       state.hitsOpen = true;
       updateCount();
@@ -343,27 +343,27 @@
     }
     var rows = state.hitsList.map(function (it, i) {
       return '' +
-        '<button type="button" class="lx-hit ' + TYPE_CLASS[it.type] + '" data-pick="' + it.id + '" data-hit-index="' + i + '">' +
-          '<span class="lx-hit-dot" aria-hidden="true"></span>' +
-          '<span class="lx-hit-no">' + esc(it.id) + '</span>' +
-          '<span class="lx-hit-main">' +
-            '<span class="lx-hit-name">' + esc(it.name) + '</span>' +
-            '<span class="lx-hit-tag">' + esc(it.tagline) + '</span>' +
+        '<button type="button" class="pr-hit ' + TYPE_CLASS[it.type] + '" data-pick="' + it.id + '" data-hit-index="' + i + '">' +
+          '<span class="pr-hit-dot" aria-hidden="true"></span>' +
+          '<span class="pr-hit-no">' + esc(it.id) + '</span>' +
+          '<span class="pr-hit-main">' +
+            '<span class="pr-hit-name">' + esc(it.name) + '</span>' +
+            '<span class="pr-hit-tag">' + esc(it.tagline) + '</span>' +
           '</span>' +
-          '<span class="lx-hit-meta"><b>' + esc(fmtMoney(mrrOf(it))) + '</b>' + esc(it.type) + ' · ' + it.year + '</span>' +
+          '<span class="pr-hit-meta"><b>' + esc(fmtMoney(mrrOf(it))) + '</b>' + esc(it.type) + ' · ' + it.year + '</span>' +
         '</button>';
     }).join('');
     var head = state.hitsList.length > 1
       ? state.hitsList.length + ' fiches · Entrée pour tirer · clic pour choisir'
       : '1 fiche · Entrée ou clic pour ouvrir';
-    el.innerHTML = '<div class="lx-hits-head"><span>' + esc(head) + '</span><span>Échap pour effacer</span></div>' + rows;
+    el.innerHTML = '<div class="pr-hits-head"><span>' + esc(head) + '</span><span>Échap pour effacer</span></div>' + rows;
     el.hidden = false;
     state.hitsOpen = true;
     updateCount();
   }
 
   function updateHitActive() {
-    $$('#launch-hits .lx-hit').forEach(function (b, i) {
+    $$('#launch-hits .pr-hit').forEach(function (b, i) {
       var on = i === state.hitIndex;
       b.classList.toggle('is-active', on);
       if (on && b.scrollIntoView) b.scrollIntoView({ block: 'nearest' });
@@ -377,40 +377,41 @@
     var rp = rateParts(it);
     var mrr = mrrOf(it);
     return '' +
-      '<article class="lx-result-card ' + TYPE_CLASS[it.type] + '" data-id="' + it.id + '">' +
-        '<div class="lx-res-top">' +
-          '<span class="lx-res-no">N° ' + esc(it.id) + '</span>' +
-          '<span class="lx-pill lx-pill-type"><i class="lx-pill-dot" aria-hidden="true"></i>' + esc(it.type) + '</span>' +
-          '<span class="lx-pill">' + esc(it.format) + '</span>' +
-          '<span class="lx-pill">' + it.year + '</span>' +
-          '<span class="lx-pill">' + esc(it.sector) + '</span>' +
-          '<span class="lx-pill">' + esc(it.market) + '</span>' +
-          '<span class="lx-res-score">Score <b>' + it.score + '</b>/100</span>' +
+      '<article class="pr-card ' + TYPE_CLASS[it.type] + '" data-id="' + it.id + '">' +
+        '<div class="pr-card-bar">' +
+          '<span class="pr-card-no">N° ' + esc(it.id) + '</span>' +
+          '<span class="tag tag-type">' + esc(it.type) + '</span>' +
+          '<span class="tag">' + esc(it.format) + '</span>' +
+          '<span class="tag tag-ghost">' + it.year + '</span>' +
+          '<span class="tag tag-ghost">' + esc(it.sector) + '</span>' +
+          '<span class="tag tag-ghost">' + esc(it.market) + '</span>' +
+          '<span class="pr-card-score">Score <b>' + it.score + '</b>/100</span>' +
         '</div>' +
-        '<div class="lx-res-body">' +
+        '<div class="pr-card-main">' +
           '<div>' +
-            '<h2 class="lx-res-name">' + esc(it.name) + '</h2>' +
-            '<p class="lx-res-tagline">' + esc(it.tagline) + '</p>' +
-            '<p class="lx-res-pitch">' + esc(it.pitch) + '</p>' +
-            '<div class="lx-eq">' +
-              '<div class="lx-eq-cell"><span class="lx-eq-lbl">Unités</span><b data-anim-units="' + m.units + '">' + esc(nfr(m.units)) + '</b><small>' + esc(m.unitsLabel) + '</small></div>' +
-              '<div class="lx-eq-cell"><span class="lx-eq-lbl">Tarif</span><b>' + esc(rp.big) + '</b><small>' + esc(rp.small) + '</small></div>' +
-              '<div class="lx-eq-cell lx-eq-mrr"><span class="lx-eq-lbl">MRR cible</span><b data-anim-mrr="' + mrr + '">' + esc(fmtMoney(mrr)) + '</b><small>' + esc(nfr(mrr)) + ' $ / mois</small></div>' +
+            '<h2 class="pr-name">' + esc(it.name) + '</h2>' +
+            '<p class="pr-tagline">' + esc(it.tagline) + '</p>' +
+            '<p class="pr-pitch">' + esc(it.pitch) + '</p>' +
+            '<div class="pr-eq">' +
+              '<div class="pr-eq-cell"><span class="pr-eq-lbl">Unités</span><b data-anim-units="' + m.units + '">' + esc(nfr(m.units)) + '</b><small>' + esc(m.unitsLabel) + '</small></div>' +
+              '<div class="pr-eq-cell"><span class="pr-eq-lbl">Tarif</span><b>' + esc(rp.big) + '</b><small>' + esc(rp.small) + '</small></div>' +
+              '<div class="pr-eq-cell pr-eq-mrr"><span class="pr-eq-lbl">MRR cible</span><b data-anim-mrr="' + mrr + '">' + esc(fmtMoney(mrr)) + '</b><small>' + esc(nfr(mrr)) + ' $ / mois</small></div>' +
             '</div>' +
-            '<div class="lx-breach"><span class="lx-breach-lbl">La brèche</span><p>' + esc(it.twist) + '</p></div>' +
-            '<div class="lx-actions">' +
-              '<button type="button" class="lx-btn lx-btn-primary" data-open="' + it.id + '">Lire la fiche complète <span aria-hidden="true">→</span></button>' +
-              '<button type="button" class="lx-btn" data-copy="' + it.id + '">Copier</button>' +
-              '<a class="lx-btn" href="' + esc(xIntent(it)) + '" target="_blank" rel="noopener">X ↗</a>' +
-              '<button type="button" class="lx-btn lx-btn-icon" data-download="' + it.id + '" aria-label="Télécharger l’image de cette fiche" title="Télécharger l’image">↓</button>' +
-              '<button type="button" class="lx-btn lx-btn-icon lx-save" data-save="' + it.id + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer cette fiche') + '" title="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer') + '">' + (saved ? '★' : '✦') + '</button>' +
-              '<a class="lx-btn lx-btn-subtle" href="idee/' + esc(it.slug) + '/">Page dédiée ↗</a>' +
+            '<div class="pr-breach"><span class="mono-lbl">La brèche</span><p>' + esc(it.twist) + '</p></div>' +
+            '<div class="pr-actions">' +
+              '<button type="button" class="btn btn-primary" data-open="' + it.id + '">Lire la fiche complète <span aria-hidden="true">→</span></button>' +
+              '<button type="button" class="btn btn-line" data-copy="' + it.id + '">Copier</button>' +
+              '<a class="btn btn-line" href="' + esc(xIntent(it)) + '" target="_blank" rel="noopener">X ↗</a>' +
+              '<button type="button" class="btn btn-line btn-icon" data-download="' + it.id + '" aria-label="Télécharger l’image de cette fiche" title="Télécharger l’image">↓</button>' +
+              '<button type="button" class="btn btn-line btn-icon" data-save="' + it.id + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer cette fiche') + '" title="' + (saved ? 'Retirer des enregistrées' : 'Enregistrer') + '">' + (saved ? '★' : '✦') + '</button>' +
+              '<a class="pr-link" href="idee/' + esc(it.slug) + '/">Page dédiée ↗</a>' +
             '</div>' +
           '</div>' +
-          '<aside class="lx-res-side" aria-label="Repères">' +
-            '<div class="lx-score-ring" style="--p:' + it.score + '"><div class="lx-score-in"><b data-anim-score="' + it.score + '">' + it.score + '</b><span>score</span></div></div>' +
-            '<div class="lx-months"><b data-anim-months="' + it.months + '">' + it.months + '</b><span>mois jusqu’à<br>1 M$ de MRR</span></div>' +
-            '<div class="lx-side-tag">Fiche ' + esc(it.id) + ' / ' + IDEAS.length + '</div>' +
+          '<aside class="pr-card-side" aria-label="Repères">' +
+            '<div class="pr-stamp" aria-hidden="true"><span>PRESQUE</span><small>N° ' + esc(it.id) + ' · Éd. 01</small></div>' +
+            '<div class="pr-side-fig"><b data-anim-score="' + it.score + '">' + it.score + '</b><span>score / 100</span></div>' +
+            '<div class="pr-side-fig"><b data-anim-months="' + it.months + '">' + it.months + '</b><span>mois jusqu’à<br>1 M$ de MRR</span></div>' +
+            '<div class="pr-side-foot">Fiche ' + esc(it.id) + ' / ' + IDEAS.length + '</div>' +
           '</aside>' +
         '</div>' +
       '</article>';
@@ -432,24 +433,17 @@
 
   function runResultAnimations(root, it) {
     if (reduceMotion()) return;
-    var card = root.querySelector('.lx-result-card');
+    var card = root.querySelector('.pr-card');
     if (!card) return;
     var m = it.math;
     var unitsEl = card.querySelector('[data-anim-units]');
-    if (unitsEl) { unitsEl.textContent = '0'; animateCount(unitsEl, m.units, nfr, 760); }
+    if (unitsEl) { unitsEl.textContent = '0'; animateCount(unitsEl, m.units, nfr, 520); }
     var mrrEl = card.querySelector('[data-anim-mrr]');
-    if (mrrEl) { mrrEl.textContent = '0 $'; animateCount(mrrEl, mrrOf(it), fmtMoney, 820); }
+    if (mrrEl) { mrrEl.textContent = '0 $'; animateCount(mrrEl, mrrOf(it), fmtMoney, 640); }
     var scoreEl = card.querySelector('[data-anim-score]');
-    if (scoreEl) { scoreEl.textContent = '0'; animateCount(scoreEl, it.score, String, 820); }
+    if (scoreEl) { scoreEl.textContent = '0'; animateCount(scoreEl, it.score, String, 560); }
     var monthsEl = card.querySelector('[data-anim-months]');
-    if (monthsEl) { monthsEl.textContent = '0'; animateCount(monthsEl, it.months, String, 900); }
-    var ring = card.querySelector('.lx-score-ring');
-    if (ring) {
-      ring.style.setProperty('--p', '0');
-      requestAnimationFrame(function () {
-        requestAnimationFrame(function () { ring.style.setProperty('--p', String(it.score)); });
-      });
-    }
+    if (monthsEl) { monthsEl.textContent = '0'; animateCount(monthsEl, it.months, String, 620); }
   }
 
   function setPaletteType(type) {
@@ -465,7 +459,7 @@
     res.removeAttribute('aria-busy');
     setPaletteType(it.type);
     res.innerHTML = resultHTML(it);
-    var card = res.querySelector('.lx-result-card');
+    var card = res.querySelector('.pr-card');
     if (animate === false) {
       if (card) card.classList.add('no-anim');
     } else {
@@ -474,26 +468,33 @@
     syncSaveButtons();
   }
 
-  function renderScan(pool, pick) {
+  function scanRowHTML(it) {
+    return '<span class="pr-scan-no">' + esc(it.id) + '</span>' +
+      '<b class="pr-scan-name">' + esc(it.name) + '</b>' +
+      '<span class="pr-scan-meta">' + esc(it.type) + ' · ' + it.year + '</span>';
+  }
+
+  function renderScan(pool) {
     var res = $('#launcher-result');
     if (!res) return;
     res.setAttribute('aria-busy', 'true');
-    var pills = '<span class="lx-pill">' + esc(state.genFormat === 'Tous' ? 'Tous formats' : state.genFormat) + '</span>' +
-      '<span class="lx-pill">' + esc(state.genYear === 'Toutes' ? '2027—2028' : state.genYear) + '</span>' +
-      (state.savedOnly ? '<span class="lx-pill">Enregistrées</span>' : '') +
-      '<span class="lx-pill">' + pool.length + (pool.length > 1 ? ' fiches' : ' fiche') + '</span>';
+    var rowsN = 5;
+    var seed = (pool.length ? pool : IDEAS);
+    var rows = '';
+    for (var i = 0; i < rowsN; i++) {
+      var it = seed[i % seed.length];
+      rows += '<div class="pr-scan-row">' + scanRowHTML(it) + '</div>';
+    }
     res.innerHTML = '' +
-      '<div class="lx-scan" role="status" aria-label="Génération en cours">' +
-        '<div class="lx-scan-visual" aria-hidden="true">' +
-          '<span class="lx-scan-orbit"></span><span class="lx-scan-orbit"></span><span class="lx-scan-orbit"></span>' +
-          '<div class="lx-scan-center"><b id="lx-scan-num">000</b><small>fiches</small></div>' +
+      '<div class="pr-scan" role="status" aria-label="Feuilletage du registre">' +
+        '<div class="pr-scan-head">' +
+          '<span>Feuilletage du registre</span>' +
+          '<span>N° <b id="lx-scan-num">000</b> / ' + esc(String(IDEAS.length).padStart(3, '0')) + '</span>' +
         '</div>' +
-        '<div class="lx-scan-info">' +
-          '<div class="lx-scan-top"><i class="lx-scan-dot"></i> <span id="lx-scan-stage">Lecture du registre…</span><span class="lx-scan-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>' +
-          '<div class="lx-scan-bar" aria-hidden="true"><i id="lx-scan-progress"></i></div>' +
-          '<div class="lx-scan-scope">' + pills + '</div>' +
-          '<div class="lx-scan-lines" aria-hidden="true"><span></span><span></span><span></span><span></span></div>' +
-          '<div class="lx-scan-note">Signature <b>unités × tarif = 1 M$+</b> · tirage <b>N° ' + esc(String(state.draws + 1).padStart(3, '0')) + '</b></div>' +
+        '<div class="pr-scan-list" aria-hidden="true">' + rows + '</div>' +
+        '<div class="pr-scan-foot">' +
+          '<span class="pr-scan-stage" id="lx-scan-stage">Lecture du registre…</span>' +
+          '<span class="pr-scan-prog" aria-hidden="true"><i id="lx-scan-progress"></i></span>' +
         '</div>' +
       '</div>';
   }
@@ -505,11 +506,11 @@
     setPaletteType(null);
     state.currentId = null;
     res.innerHTML = '' +
-      '<div class="lx-empty">' +
-        '<div class="lx-empty-mark" aria-hidden="true">∅</div>' +
+      '<div class="pr-empty">' +
+        '<div class="pr-empty-mark" aria-hidden="true">∅</div>' +
         '<p>Aucune fiche dans ce périmètre.</p>' +
         '<small>Changez de format ou d’année, effacez la recherche, ou retirez le filtre « Enregistrées ».</small>' +
-        '<button type="button" class="lx-btn lx-btn-primary" data-reset-launch>Réinitialiser les filtres</button>' +
+        '<button type="button" class="btn btn-primary" data-reset-launch>Réinitialiser les filtres</button>' +
       '</div>';
     updateCount();
   }
@@ -534,10 +535,10 @@
   }
 
   function startScan(pool, pick, opts, token) {
-    renderScan(pool, pick);
+    renderScan(pool);
     var pal = $('.palette');
     if (pal) pal.classList.add('is-scanning');
-    var total = 820;
+    var total = 760;
     var stages = [
       'Lecture du registre…',
       'Filtrage — ' + filterLabel() + '…',
@@ -546,18 +547,34 @@
     ];
     var numEl = $('#lx-scan-num');
     var stageEl = $('#lx-scan-stage');
-    stages.forEach(function (label, i) {
-      if (i === 0) return;
-      state.scanTimers.push(setTimeout(function () {
-        if (token === state.scanSeq && stageEl) stageEl.textContent = label;
-      }, i * 205));
-    });
-    var start = null;
+    var progEl = $('#lx-scan-progress');
+    var rows = $$('.pr-scan-row');
+    var seed = pool.length ? pool : IDEAS;
+    var start = null, lastTick = -1, lastStage = -1;
     function frame(now) {
       if (token !== state.scanSeq) return;
       if (start === null) start = now;
-      var p = Math.min(1, (now - start) / total);
-      if (numEl) numEl.textContent = String(Math.round(pool.length * (1 - Math.pow(1 - p, 2)))).padStart(3, '0');
+      var elapsed = now - start;
+      var p = Math.min(1, elapsed / total);
+      if (progEl) progEl.style.transform = 'scaleX(' + p.toFixed(3) + ')';
+      var stageIdx = Math.min(stages.length - 1, Math.floor(p * stages.length));
+      if (stageIdx !== lastStage) {
+        lastStage = stageIdx;
+        if (stageEl) stageEl.textContent = stages[stageIdx];
+      }
+      var tick = Math.floor(elapsed / 68);
+      if (tick !== lastTick) {
+        lastTick = tick;
+        var active = tick % rows.length;
+        var offset = Math.floor(Math.random() * seed.length);
+        rows.forEach(function (row, ri) {
+          var it = seed[(offset + ri) % seed.length];
+          row.innerHTML = scanRowHTML(it);
+          var on = ri === active;
+          row.classList.toggle('is-on', on);
+          if (on && numEl) numEl.textContent = String(it.id).padStart(3, '0');
+        });
+      }
       if (p < 1) state.scanRaf = requestAnimationFrame(frame);
     }
     state.scanRaf = requestAnimationFrame(frame);
@@ -594,11 +611,11 @@
     cancelPending();
     var token = state.scanSeq;
     setPaletteType(pick.type);
-    var card = document.querySelector('.lx-result-card');
+    var card = document.querySelector('.pr-card');
     var delay = 0;
     if (card) {
       card.classList.add('is-exiting');
-      delay = 120;
+      delay = 130;
     }
     state.scanTimer = setTimeout(function () {
       if (token !== state.scanSeq) return;
@@ -619,9 +636,9 @@
     updateCount();
     var num = $('#draw-num');
     if (num) {
-      num.classList.remove('is-pop');
+      num.classList.remove('is-roll');
       void num.offsetWidth;
-      num.classList.add('is-pop');
+      num.classList.add('is-roll');
     }
     if (!opts.silent) {
       if (opts.push) setURL(pick, 'push');
@@ -764,11 +781,8 @@
       var id = b.getAttribute('data-save');
       var on = store.has(id);
       b.setAttribute('aria-pressed', String(on));
-      if (b.classList.contains('lx-btn-icon')) {
+      if (b.classList.contains('btn-icon')) {
         b.textContent = on ? '★' : '✦';
-        b.setAttribute('aria-label', on ? 'Retirer des enregistrées' : 'Enregistrer cette fiche');
-        b.title = on ? 'Retirer des enregistrées' : 'Enregistrer';
-      } else if (b.classList.contains('btn-icon')) {
         b.setAttribute('aria-label', on ? 'Retirer des enregistrées' : 'Enregistrer cette fiche');
         b.title = on ? 'Retirer des enregistrées' : 'Enregistrer';
       } else if (b.classList.contains('btn')) {
@@ -1148,114 +1162,7 @@
     state.suppressHistory = false;
   }
 
-  function resetTilt() {
-    var pal = $('.palette');
-    if (pal) pal.style.transform = '';
-    var bg = $('.lx-bg');
-    if (bg) { bg.style.setProperty('--px', '0'); bg.style.setProperty('--py', '0'); }
-  }
-
-  function initAmbient() {
-    if (reduceMotion()) return;
-    var particles = $('#lx-particles');
-    if (particles) {
-      var frag = document.createDocumentFragment();
-      for (var i = 0; i < 18; i++) {
-        var sp = document.createElement('span');
-        var size = (1.5 + Math.random() * 2.8).toFixed(1);
-        sp.style.setProperty('--x', (Math.random() * 100).toFixed(1) + '%');
-        sp.style.setProperty('--s', size + 'px');
-        sp.style.setProperty('--d', (12 + Math.random() * 16).toFixed(1) + 's');
-        sp.style.setProperty('--delay', (-Math.random() * 24).toFixed(1) + 's');
-        sp.style.setProperty('--dx', (Math.random() * 120 - 60).toFixed(0) + 'px');
-        frag.appendChild(sp);
-      }
-      particles.appendChild(frag);
-    }
-
-    var bg = $('.lx-bg');
-    var spot = $('#lx-spot');
-    var pal = $('.palette');
-    var raf = null, lastX = 0, lastY = 0;
-    function applyPointer() {
-      raf = null;
-      var nx = (lastX / window.innerWidth) - .5;
-      var ny = (lastY / window.innerHeight) - .5;
-      if (bg) {
-        bg.style.setProperty('--px', nx.toFixed(3));
-        bg.style.setProperty('--py', ny.toFixed(3));
-      }
-      if (spot) {
-        spot.style.setProperty('--mx', lastX.toFixed(1) + 'px');
-        spot.style.setProperty('--my', lastY.toFixed(1) + 'px');
-      }
-      if (pal && window.innerWidth > 760) {
-        var rx = (-ny * 1.7).toFixed(2);
-        var ry = (nx * 2.3).toFixed(2);
-        pal.style.transform = 'perspective(1400px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)';
-      }
-    }
-    window.addEventListener('pointermove', function (e) {
-      if (e.pointerType === 'touch') return;
-      lastX = e.clientX;
-      lastY = e.clientY;
-      if (!raf) raf = requestAnimationFrame(applyPointer);
-    }, { passive: true });
-    document.addEventListener('mouseleave', resetTilt);
-    window.addEventListener('blur', resetTilt);
-  }
-
-  function initPlaceholder() {
-    var input = $('#launch-input');
-    if (!input || reduceMotion()) return;
-    var phrases = [
-      'Cliquez pour générer — ou tapez pour chercher…',
-      'Tapez « app mobile », « business », « 2027 »…',
-      'Un clic, une idée à 1 M$ de MRR.'
-    ];
-    var phrase = 0, char = 0, deleting = false, timer = null, paused = false;
-    function stop() { if (timer) { clearTimeout(timer); timer = null; } }
-    function tick() {
-      timer = null;
-      if (paused || document.activeElement === input || input.value) return;
-      var text = phrases[phrase];
-      if (!deleting) {
-        char += 1;
-        input.placeholder = text.slice(0, char);
-        if (char >= text.length) {
-          deleting = true;
-          timer = setTimeout(tick, 2200);
-          return;
-        }
-        timer = setTimeout(tick, 28 + Math.random() * 26);
-      } else {
-        char -= 1;
-        input.placeholder = text.slice(0, Math.max(0, char));
-        if (char <= 0) {
-          deleting = false;
-          phrase = (phrase + 1) % phrases.length;
-          timer = setTimeout(tick, 280);
-          return;
-        }
-        timer = setTimeout(tick, 14);
-      }
-    }
-    input.addEventListener('focus', function () { paused = true; stop(); });
-    input.addEventListener('blur', function () {
-      paused = false;
-      if (!input.value) {
-        phrase = 0; char = 0; deleting = false;
-        input.placeholder = phrases[0];
-        stop();
-        timer = setTimeout(tick, 700);
-      }
-    });
-    timer = setTimeout(tick, 1500);
-  }
-
   function init() {
-    initAmbient();
-    initPlaceholder();
     var input = $('#launch-input');
     if (input) {
       input.addEventListener('pointerdown', function () {
@@ -1273,7 +1180,7 @@
       });
     }
 
-    var icon = $('.lx-search-icon');
+    var icon = $('.pr-search-mark');
     if (icon) {
       icon.addEventListener('click', function () {
         var inp = $('#launch-input');
@@ -1299,7 +1206,7 @@
 
     if (!IDEAS.length) {
       var res = $('#launcher-result');
-      if (res) res.innerHTML = '<div class="lx-empty"><p>Données indisponibles : relancez le build.</p></div>';
+      if (res) res.innerHTML = '<div class="pr-empty"><p>Données indisponibles : relancez le build.</p></div>';
       return;
     }
 

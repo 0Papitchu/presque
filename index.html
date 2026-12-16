@@ -6,7 +6,7 @@
 <title>PRESQUE — Le catalogue de ce qui n’existe pas encore</title>
 <meta name="description" content="48 idées d’apps, de sites et de business crédibles pour 2027—2028, chacune chiffrée à plus de 1 M$ de revenus mensuels. Une barre, un clic : générez une idée, filtrez par format et par année, lisez la fiche.">
 <link rel="canonical" href="https://0papitchu.github.io/presque/">
-<meta name="theme-color" content="#07080B">
+<meta name="theme-color" content="#F3EFE6">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PRESQUE">
 <meta property="og:locale" content="fr_FR">
@@ -24,96 +24,107 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/styles.css?v=motion1">
+<link rel="stylesheet" href="assets/styles.css?v=presse1">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"PRESQUE","url":"https://0papitchu.github.io/presque/","description":"Le catalogue de ce qui n’existe pas encore : 48 idées d’apps, de sites et de business pour 2027—2028 à 1 M$+ de MRR.","inLanguage":"fr"}
 </script>
 </head>
 <body class="home">
 <a class="skip" href="#launch">Aller à la recherche</a>
-
-<div class="lx-bg" aria-hidden="true">
-  <div class="lx-aurora"><i class="orb orb-a"></i><i class="orb orb-b"></i><i class="orb orb-c"></i></div>
-  <div class="lx-grid"></div>
-  <div class="lx-beam"></div>
-  <div class="lx-spot" id="lx-spot"></div>
-  <div class="lx-particles" id="lx-particles"></div>
-  <div class="lx-ghost">PRESQUE</div>
-</div>
 <div class="grain" aria-hidden="true"></div>
 
-<header class="lx-top">
-  <a class="lx-brand" href="./" aria-label="PRESQUE, accueil">PRESQUE<span class="wordmark-star">*</span></a>
-  <div class="lx-top-meta">
-    <span class="lx-live"><i></i> 48 fiches · 2027—2028</span>
-    <a class="lx-top-link" href="https://github.com/0Papitchu/presque" target="_blank" rel="noopener">GitHub ↗</a>
-  </div>
+<header class="press-head">
+  <a class="press-brand" href="./" aria-label="PRESQUE, accueil">PRESQUE<span class="wordmark-star">*</span></a>
+  <p class="press-tagline">Le catalogue de ce qui n’existe pas encore</p>
+  <nav class="press-meta" aria-label="Informations">
+    <span>Édition 01</span>
+    <span>48 fiches</span>
+    <span>2027—2028</span>
+    <a href="https://github.com/0Papitchu/presque" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
 </header>
 
-<main class="lx-main">
-  <div class="lx-hero">
-    <p class="lx-kicker"><span class="lx-rule"></span> N° 001—048 · Édition 01 · Le hasard choisit, vous vérifiez</p>
-    <h1 class="lx-title">Un clic. Une idée <em>presque</em> prête.</h1>
-  </div>
+<main class="press-main">
+  <section class="press-hero" aria-labelledby="press-title">
+    <div class="press-hero-main">
+      <p class="press-kicker">
+        <span class="press-kicker-no">N° 001—048</span>
+        <i aria-hidden="true"></i>
+        <span>Le hasard choisit, vous vérifiez</span>
+      </p>
+      <h1 class="press-title" id="press-title">
+        <span class="press-title-l1">Un clic.</span>
+        <span class="press-title-l2">Une idée <em>presque</em> prête<span class="press-star" aria-hidden="true">*</span></span>
+      </h1>
+    </div>
+    <aside class="press-hero-side" aria-label="Mode d’emploi">
+      <p class="press-side-head">Mode d’emploi</p>
+      <ol class="press-steps">
+        <li><span class="press-step-no">01</span><p>Cliquez la barre : une fiche sort du registre.</p></li>
+        <li><span class="press-step-no">02</span><p>Tapez un mot, ou filtrez par format et par année.</p></li>
+        <li><span class="press-step-no">03</span><p>Chaque idée est chiffrée : unités × tarif = 1 M$+ de MRR.</p></li>
+      </ol>
+    </aside>
+  </section>
 
   <section class="palette" id="launch" aria-label="Chercher et générer une idée">
-    <form class="lx-search" id="launch-form" role="search" autocomplete="off">
-      <span class="lx-search-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="10.5" cy="10.5" r="6.5"/>
-          <path d="M15.4 15.4 20.5 20.5"/>
+    <form class="pr-search" id="launch-form" role="search" autocomplete="off">
+      <button type="button" class="pr-search-mark" aria-label="Tirer une fiche au hasard">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.2"/>
+          <path d="M15.2 15.2 20.5 20.5"/>
           <path d="M10.5 7.4v6.2M7.4 10.5h6.2"/>
         </svg>
-      </span>
+      </button>
       <label class="visually-hidden" for="launch-input">Rechercher une idée ou cliquer pour en générer une</label>
-      <input id="launch-input" type="text" name="q" placeholder="Cliquez pour générer — ou tapez pour chercher…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
-      <kbd class="lx-kbd" aria-hidden="true">⌘K</kbd>
-      <button type="submit" class="lx-go" id="launch-go">
-        Générer <span class="lx-go-key" aria-hidden="true">↵</span>
+      <input id="launch-input" type="text" name="q" placeholder="Cliquez pour tirer une fiche — ou tapez un mot-clé…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+      <kbd class="pr-search-kbd" aria-hidden="true">⌘K</kbd>
+      <button type="submit" class="pr-go" id="launch-go">
+        Tirer une fiche <span class="pr-go-key" aria-hidden="true">↵</span>
       </button>
     </form>
 
-    <div class="lx-hits" id="launch-hits" hidden></div>
+    <div class="pr-hits" id="launch-hits" hidden></div>
 
-    <div class="lx-filters">
-      <div class="lx-filter-row">
-        <span class="lx-filter-lbl">Format</span>
-        <div class="lx-chips" id="gen-formats" role="group" aria-label="Filtrer par format">
-          <button type="button" class="lx-chip is-on" data-gen-format="Tous" aria-pressed="true">Tous</button>
-          <button type="button" class="lx-chip k-app" data-gen-format="App" aria-pressed="false"><i></i>App</button>
-          <button type="button" class="lx-chip k-app" data-gen-format="App mobile" aria-pressed="false"><i></i>App mobile</button>
-          <button type="button" class="lx-chip k-app" data-gen-format="App web" aria-pressed="false"><i></i>App web</button>
-          <button type="button" class="lx-chip k-site" data-gen-format="Site" aria-pressed="false"><i></i>Site</button>
-          <button type="button" class="lx-chip k-site" data-gen-format="Site web" aria-pressed="false"><i></i>Site web</button>
-          <button type="button" class="lx-chip k-biz" data-gen-format="Business" aria-pressed="false"><i></i>Business</button>
+    <div class="pr-filters">
+      <div class="pr-filter-row">
+        <span class="pr-filter-lbl">Format</span>
+        <div class="pr-tabs" id="gen-formats" role="group" aria-label="Filtrer par format">
+          <button type="button" class="pr-tab is-on" data-gen-format="Tous" aria-pressed="true">Tous</button>
+          <button type="button" class="pr-tab k-app" data-gen-format="App" aria-pressed="false"><i></i>App</button>
+          <button type="button" class="pr-tab k-app" data-gen-format="App mobile" aria-pressed="false"><i></i>App mobile</button>
+          <button type="button" class="pr-tab k-app" data-gen-format="App web" aria-pressed="false"><i></i>App web</button>
+          <button type="button" class="pr-tab k-site" data-gen-format="Site" aria-pressed="false"><i></i>Site</button>
+          <button type="button" class="pr-tab k-site" data-gen-format="Site web" aria-pressed="false"><i></i>Site web</button>
+          <button type="button" class="pr-tab k-biz" data-gen-format="Business" aria-pressed="false"><i></i>Business</button>
         </div>
       </div>
-      <div class="lx-filter-row">
-        <span class="lx-filter-lbl">Année</span>
-        <div class="lx-chips" id="gen-years" role="group" aria-label="Filtrer par année">
-          <button type="button" class="lx-chip is-on" data-gen-year="Toutes" aria-pressed="true">Toutes</button>
-          <button type="button" class="lx-chip" data-gen-year="2027" aria-pressed="false">2027</button>
-          <button type="button" class="lx-chip" data-gen-year="2028" aria-pressed="false">2028</button>
+      <div class="pr-filter-row">
+        <span class="pr-filter-lbl">Année</span>
+        <div class="pr-tabs" id="gen-years" role="group" aria-label="Filtrer par année">
+          <button type="button" class="pr-tab is-on" data-gen-year="Toutes" aria-pressed="true">Toutes</button>
+          <button type="button" class="pr-tab" data-gen-year="2027" aria-pressed="false">2027</button>
+          <button type="button" class="pr-tab" data-gen-year="2028" aria-pressed="false">2028</button>
         </div>
-        <span class="lx-filter-sep" aria-hidden="true"></span>
-        <button type="button" class="lx-chip lx-chip-save" id="gen-saved" data-gen-saved aria-pressed="false"><span aria-hidden="true">✦</span> Enregistrées <b id="saved-count">0</b></button>
+        <span class="pr-filter-rule" aria-hidden="true"></span>
+        <button type="button" class="pr-tab pr-tab-save" id="gen-saved" data-gen-saved aria-pressed="false"><span aria-hidden="true">✦</span> Enregistrées <b id="saved-count">0</b></button>
       </div>
     </div>
 
-    <div class="lx-result" id="launcher-result" aria-live="polite" aria-atomic="true"></div>
+    <div class="pr-result" id="launcher-result" aria-live="polite" aria-atomic="true"></div>
 
-    <div class="lx-foot">
-      <span class="lx-foot-count"><span class="mono-lbl">Tirage</span> <b id="draw-num">000</b> <span id="draw-pool">/ 48 fiches</span></span>
-      <span class="lx-foot-keys"><kbd>↵</kbd> Générer <span class="lx-foot-dot"></span> <kbd>Espace</kbd> aussi <span class="lx-foot-dot"></span> <kbd>Échap</kbd> effacer</span>
+    <div class="pr-bar">
+      <span class="pr-draw"><span class="mono-lbl">Tirage</span> <b id="draw-num">000</b> <span id="draw-pool">/ 48 fiches</span></span>
+      <span class="pr-keys"><kbd>↵</kbd> Tirer <i aria-hidden="true"></i> <kbd>Espace</kbd> aussi <i aria-hidden="true"></i> <kbd>Échap</kbd> effacer</span>
     </div>
   </section>
 
-  <p class="lx-note">Exercice de prospective et de design. Noms de travail, chiffres d’intention, aucun conseil d’investissement. Aucune de ces sociétés n’existe — c’est le principe.</p>
+  <p class="press-note">Exercice de prospective et de design. Noms de travail, chiffres d’intention, aucun conseil d’investissement. Aucune de ces sociétés n’existe — c’est le principe.</p>
 </main>
 
-<footer class="lx-footer">
+<footer class="press-footer">
   <span>PRESQUE<span class="wordmark-star">*</span> — Le catalogue de ce qui n’existe pas encore.</span>
-  <span class="lx-footer-links">
+  <span class="press-footer-links">
     <a href="sitemap.xml">Plan des 48 fiches</a>
     <a href="https://github.com/0Papitchu/presque" target="_blank" rel="noopener">Code source ↗</a>
   </span>
@@ -142,6 +153,6 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="data/ideas.js"></script>
-<script src="assets/app.js?v=motion1"></script>
+<script src="assets/app.js?v=presse1"></script>
 </body>
 </html>

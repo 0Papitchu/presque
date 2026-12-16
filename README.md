@@ -1,8 +1,8 @@
 # PRESQUE — Le catalogue de ce qui n’existe pas encore
 
 48 idées d’apps, de sites et de business crédibles pour 2027—2028, chacune chiffrée à plus de
-1 M$ de revenus mensuels (MRR). Une page d’accueil en forme de palette de recherche façon
-Raycast : on tape, on filtre, on clique — une idée sort. Plus 48 fiches complètes et
+1 M$ de revenus mensuels (MRR). Une page d’accueil en forme de registre imprimé : une seule
+barre, on tape, on filtre, on clique — une fiche sort du catalogue. Plus 48 fiches complètes et
 partageables.
 
 - **En ligne (GitHub Pages)** : https://0papitchu.github.io/presque/
@@ -16,7 +16,7 @@ partageables.
 
 | Fonction | Détail |
 | --- | --- |
-| Palette d’accueil | Barre de recherche sombre et vitrée, façon Raycast : cliquer dans la barre (ou sur « Générer » / touche **Espace**) tire une idée ; **⌘K** ou **/** donnent le focus au champ |
+| Palette d’accueil | Registre éditorial papier/encre : cliquer dans la barre (ou sur « Tirer une fiche » / touche **Espace**) tire une idée ; **⌘K** ou **/** donnent le focus au champ. Le tirage feuillette le registre puis pose la fiche avec son tampon |
 | Filtres | Format : Tous, App, App mobile, App web, Site, Site web, Business — Année : Toutes, 2027, 2028 — Enregistrées ; un filtre relance un tirage dans le périmètre |
 | Recherche | Saisie libre (nom, secteur, pitch, mot-clé…), suggestions en direct (jusqu’à 6 fiches), flèches ↑ ↓ puis Entrée, ou clic pour ouvrir une fiche précise |
 | Résultat | Fiche synthétique : nom, accroche, pitch, équation `unités × tarif = MRR`, brèche, score, mois jusqu’à 1 M$, actions (lire, copier, X, image, enregistrer, page dédiée) |
@@ -36,7 +36,7 @@ Compatible sous-chemin (`/presque/` sur GitHub Pages) grâce aux chemins relatif
 .
 ├── index.html               # palette d’accueil (recherche, filtres, résultat, modal)
 ├── assets/
-│   ├── styles.css           # thème nuit du launcher + design éditorial des fiches
+│   ├── styles.css           # accueil « registre » papier/encre + design éditorial des fiches
 │   ├── app.js               # tirage, filtres, recherche, URL, modal, collection, canvas, clavier
 │   ├── static.js            # pages statiques : copie du lien
 │   ├── fonts/               # Archivo, Instrument Serif, DM Mono (woff2, OFL)
@@ -102,14 +102,14 @@ Après un changement de contenu : `python3 tools/build.py`, puis commit et push.
 
 ## Design
 
-- **Accueil** : palette de commande nocturne — fond encre `#07080B`, aurores cobalt/orange/
-  vert, grille et grain, panneau en verre dépoli, accents lumineux par type (cobalt App, orange
-  Site, vert Business). Mouvement : entrée en cascade, parallaxe et spotlight au pointeur,
-  particules, bordure conique animée, placeholder machine à écrire, sortie de fiche, balayage
-  multi-étapes avec compteur/progressbar, révélation en cascade, compteurs MRR/score/mois et
-  anneau de score animés, micro-interactions sur chips/boutons/suggestions.
-- **Fiches & modal** : direction « preuve de vie / archive de presse » conservée — papier cassé
-  `#F3EFE6`, encre `#14130F`, chiffres monumentaux, tampons et filets d’archive.
+- **Accueil** : « le registre » — même langage que les fiches, en plein papier : papier cassé
+  `#F3EFE6`, encre `#14130F`, filets, angles droits, ombres dures, tampon circulaire et
+  accents par type (cobalt App, orange Site, vert Business). Aucun dégradé, aucun halo, aucun
+  verre dépoli. Mouvement mécanique et bref : la fiche sort, le registre feuillette ses lignes
+  (numéros et noms défilent, curseur encre, barre de progression), puis la fiche se pose,
+  son nom se découpe, les compteurs MRR/score/mois défilent et le tampon s’abat.
+- **Fiches & modal** : même direction « archive de presse » — papier, encre, chiffres
+  monumentaux, tampons et filets d’archive, cohérente avec l’accueil.
 - **Typographie** : Archivo variable (titres et UI), Instrument Serif italique (accroches),
   DM Mono (labels et chiffres).
 - **Polices** : Archivo, Instrument Serif, DM Mono — SIL Open Font License 1.1, auto-hébergées
